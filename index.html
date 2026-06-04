@@ -1,0 +1,1905 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>El 1% invisible — Auditoría social del gasto público en Colombia</title>
+  <meta name="description" content="Una investigación visual sobre la concentración, las redes y los desequilibrios en la contratación pública del SECOP II.">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="El 1% invisible — Auditoría social del gasto público en Colombia">
+  <meta property="og:description" content="Cómo fluye el dinero del Estado en SECOP II: concentración, redes de proveedores y desequilibrios territoriales.">
+  <meta property="og:type" content="article">
+
+  <!-- Tipografías editoriales -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,600;9..144,700;9..144,900&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- D3.js + complementos -->
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+  <script src="https://unpkg.com/d3-sankey@0.12"></script>
+
+  <style>
+    /* =========================================================================
+     * TOKENS DE DISEÑO — paleta editorial, espaciado, tipografía
+     * ========================================================================= */
+    :root {
+      /* Superficies — paleta clara, cálida, minimalista */
+      --bg:           #fbfaf7;
+      --bg-elevated:  #f7f4ec;
+      --surface:      #f3efe7;
+      --surface-alt:  #e8e2d5;
+      --hairline:     #ede8dc;
+
+      /* Tinta */
+      --ink:          #1f1d1a;
+      --ink-muted:    #555048;
+      --ink-subtle:   #8e887e;
+      --ink-soft:     #d6d1c5;
+
+      /* Acentos pastel */
+      --primary:      #6b8db4;
+      --primary-deep: #3e5a7d;
+      --primary-light:#9eb8d4;
+      --accent:       #c79968;
+      --accent-light: #e0b988;
+      --accent-deep:  #8c6a3f;
+      --positive:     #6a9b81;
+      --negative:     #b86a4f;
+      --negative-light:#dba896;
+
+      /* Tipografía */
+      --font-display: 'Fraunces', 'Times New Roman', serif;
+      --font-body:    'Source Serif 4', Georgia, serif;
+      --font-ui:      'Inter', system-ui, sans-serif;
+
+      /* Espaciado */
+      --container-max: 1400px;
+      --reading-max:   620px;
+      --gutter:        clamp(1rem, 3vw, 3rem);
+
+      /* Radios */
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+    }
+
+    /* =========================================================================
+     * RESET + base
+     * ========================================================================= */
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    body {
+      margin: 0;
+      background:
+        radial-gradient(ellipse 1400px 800px at 15% -5%, rgba(158, 184, 212, 0.18) 0%, transparent 55%),
+        radial-gradient(ellipse 1200px 900px at 95% 30%, rgba(224, 185, 136, 0.14) 0%, transparent 50%),
+        radial-gradient(ellipse 1000px 700px at 50% 110%, rgba(122, 166, 140, 0.10) 0%, transparent 55%),
+        var(--bg);
+      background-attachment: fixed;
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-size: 19px;
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    img, svg { max-width: 100%; height: auto; }
+    a { color: var(--primary-deep); text-decoration: none; border-bottom: 1px solid currentColor; transition: opacity 0.2s; }
+    a:hover { opacity: 0.7; }
+
+    /* =========================================================================
+     * BARRA DE PROGRESO DE LECTURA
+     * ========================================================================= */
+    .progress-bar {
+      position: fixed;
+      top: 0; left: 0;
+      height: 3px;
+      width: 0;
+      background: linear-gradient(90deg, var(--primary), var(--accent));
+      z-index: 100;
+      transition: width 0.1s linear;
+    }
+
+    /* =========================================================================
+     * MASTHEAD — cabecera editorial
+     * ========================================================================= */
+    .masthead {
+      padding: 4rem var(--gutter) 6rem;
+      max-width: var(--container-max);
+      margin: 0 auto;
+      position: relative;
+    }
+
+    .masthead__kicker {
+      font-family: var(--font-ui);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent-deep);
+      margin-bottom: 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .masthead__kicker::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: var(--hairline);
+      max-width: 240px;
+    }
+
+    .masthead__headline {
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: clamp(2.5rem, 7vw, 6rem);
+      line-height: 0.95;
+      letter-spacing: -0.03em;
+      margin: 0 0 1.5rem;
+      color: var(--ink);
+      max-width: 14ch;
+    }
+
+    .masthead__headline em {
+      font-style: italic;
+      font-weight: 400;
+      color: var(--accent);
+    }
+
+    .masthead__deck {
+      font-family: var(--font-body);
+      font-style: italic;
+      font-size: clamp(1.1rem, 1.8vw, 1.5rem);
+      line-height: 1.5;
+      color: var(--ink-muted);
+      max-width: 50ch;
+      font-weight: 400;
+    }
+
+    .masthead__byline {
+      margin-top: 3rem;
+      font-family: var(--font-ui);
+      font-size: 0.82rem;
+      color: var(--ink-subtle);
+      letter-spacing: 0.05em;
+      display: flex;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    .masthead__byline strong { color: var(--ink-muted); font-weight: 500; }
+
+    /* =========================================================================
+     * INTRO — lede + cifras grandes
+     * ========================================================================= */
+    .intro {
+      padding: 4rem var(--gutter) 8rem;
+      max-width: var(--container-max);
+      margin: 0 auto;
+      border-top: 1px solid var(--hairline);
+    }
+
+    .intro__lede {
+      max-width: var(--reading-max);
+      margin: 0 0 5rem;
+      font-size: 1.4rem;
+      line-height: 1.6;
+      color: var(--ink);
+    }
+
+    .intro__lede::first-letter {
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: 4.5em;
+      float: left;
+      line-height: 0.85;
+      padding: 0.05em 0.08em 0 0;
+      color: var(--accent);
+    }
+
+    .figures {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 2rem;
+      max-width: 1100px;
+    }
+
+    .figure {
+      border-top: 2px solid var(--accent);
+      padding-top: 1.25rem;
+    }
+
+    .figure__label {
+      font-family: var(--font-ui);
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      margin-bottom: 0.4rem;
+    }
+
+    .figure__value {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: clamp(2rem, 4vw, 3.2rem);
+      line-height: 1;
+      color: var(--ink);
+      letter-spacing: -0.02em;
+    }
+
+    .figure__value sup {
+      font-size: 0.5em;
+      font-weight: 500;
+      color: var(--accent-deep);
+      vertical-align: top;
+      margin-left: 0.15em;
+    }
+
+    .figure__note {
+      font-family: var(--font-body);
+      font-style: italic;
+      font-size: 0.92rem;
+      color: var(--ink-muted);
+      margin-top: 0.6rem;
+      line-height: 1.4;
+    }
+
+    /* =========================================================================
+     * CAPÍTULOS — separadores narrativos
+     * ========================================================================= */
+    .chapter-divider {
+      max-width: var(--container-max);
+      margin: 6rem auto 2rem;
+      padding: 0 var(--gutter);
+      text-align: center;
+    }
+
+    .chapter-divider__number {
+      font-family: var(--font-ui);
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.3em;
+      color: var(--accent-deep);
+      margin-bottom: 0.8rem;
+    }
+
+    .chapter-divider__title {
+      font-family: var(--font-display);
+      font-style: italic;
+      font-weight: 400;
+      font-size: clamp(1.6rem, 3.5vw, 2.6rem);
+      color: var(--ink);
+      margin: 0;
+      letter-spacing: -0.01em;
+    }
+
+    .chapter-divider__rule {
+      width: 60px;
+      height: 1px;
+      background: var(--accent);
+      margin: 1.5rem auto 0;
+    }
+
+    /* =========================================================================
+     * SCROLLYTELLING — patrón sticky + scroll
+     * ========================================================================= */
+    .scrolly {
+      position: relative;
+      max-width: var(--container-max);
+      margin: 0 auto;
+      padding: 2rem var(--gutter) 4rem;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: start;
+    }
+
+    .scrolly--reversed .scrolly__figure { order: 2; }
+    .scrolly--reversed .scrolly__steps  { order: 1; }
+
+    .scrolly__figure {
+      position: sticky;
+      top: 8vh;
+      height: 84vh;
+      align-self: start;
+      background: transparent;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: none;
+      transition: opacity 0.6s ease, transform 0.6s ease;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .scrolly__figure-toolbar {
+      flex: 0 0 auto;
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.55rem 0.9rem;
+      background: rgba(255, 253, 247, 0.7);
+      backdrop-filter: blur(14px) saturate(140%);
+      -webkit-backdrop-filter: blur(14px) saturate(140%);
+      border-bottom: 1px solid var(--hairline);
+      min-height: 0;
+      z-index: 5;
+    }
+
+    .scrolly__figure[data-loaded="false"] {
+      opacity: 0.35;
+    }
+
+    .scrolly__figure[data-loaded="true"] {
+      opacity: 1;
+    }
+
+    .scrolly__figure-inner {
+      flex: 1 1 auto;
+      min-height: 0;
+      width: 100%;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .scrolly__figure-loading {
+      position: absolute;
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      font-family: var(--font-ui);
+      font-size: 0.75rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--ink-subtle);
+      pointer-events: none;
+      transition: opacity 0.4s;
+    }
+
+    .scrolly__figure[data-loaded="true"] .scrolly__figure-loading {
+      opacity: 0;
+    }
+
+    .scrolly__steps {
+      display: flex;
+      flex-direction: column;
+      gap: 60vh;
+      padding-top: 20vh;
+      padding-bottom: 20vh;
+    }
+
+    .scrolly__steps > :first-child { padding-top: 0; }
+
+    .step {
+      max-width: 460px;
+      background: rgba(255, 253, 247, 0.85);
+      backdrop-filter: blur(14px) saturate(140%);
+      -webkit-backdrop-filter: blur(14px) saturate(140%);
+      padding: 1.75rem 2rem;
+      border: 1px solid rgba(232, 226, 213, 0.7);
+      border-radius: var(--radius-md);
+      box-shadow: 0 10px 30px rgba(60, 50, 30, 0.06), 0 2px 6px rgba(60, 50, 30, 0.04);
+      transition: opacity 0.6s ease, transform 0.6s ease, box-shadow 0.6s ease;
+      opacity: 0.5;
+      transform: translateY(8px);
+    }
+
+    .step.is-active {
+      opacity: 1;
+      transform: translateY(0);
+      box-shadow: 0 18px 44px rgba(60, 50, 30, 0.10), 0 4px 10px rgba(60, 50, 30, 0.05);
+    }
+
+    .step__label {
+      font-family: var(--font-ui);
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--accent-deep);
+      margin-bottom: 0.85rem;
+    }
+
+    .step__title {
+      font-family: var(--font-display);
+      font-weight: 600;
+      font-size: 1.6rem;
+      line-height: 1.2;
+      letter-spacing: -0.01em;
+      margin: 0 0 0.9rem;
+      color: var(--ink);
+    }
+
+    .step p {
+      font-family: var(--font-body);
+      font-size: 1.05rem;
+      line-height: 1.6;
+      color: var(--ink);
+      margin: 0 0 0.9rem;
+    }
+
+    .step p:last-child { margin-bottom: 0; }
+
+    .step strong {
+      color: var(--primary-deep);
+      font-weight: 600;
+    }
+
+    .step em {
+      font-style: italic;
+      color: var(--ink-muted);
+    }
+
+    /* Cita destacada dentro de un paso */
+    .step__pull {
+      margin: 1.2rem 0 0;
+      padding-left: 1rem;
+      border-left: 2px solid var(--surface-alt);
+      font-family: var(--font-display);
+      font-style: italic;
+      font-size: 1.15rem;
+      color: var(--ink-muted);
+      line-height: 1.4;
+    }
+
+    /* =========================================================================
+     * PULL QUOTE — entre capítulos
+     * ========================================================================= */
+    .pullquote {
+      max-width: 880px;
+      margin: 6rem auto;
+      padding: 0 var(--gutter);
+      text-align: center;
+    }
+
+    .pullquote__text {
+      font-family: var(--font-display);
+      font-style: italic;
+      font-weight: 400;
+      font-size: clamp(1.6rem, 3vw, 2.4rem);
+      line-height: 1.3;
+      color: var(--accent);
+      margin: 0;
+      letter-spacing: -0.01em;
+    }
+
+    .pullquote__attribution {
+      margin-top: 1.5rem;
+      font-family: var(--font-ui);
+      font-size: 0.82rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--ink-subtle);
+    }
+
+    /* =========================================================================
+     * OUTRO + LLAMADA A LA ACCIÓN
+     * ========================================================================= */
+    .outro {
+      max-width: 880px;
+      margin: 8rem auto 4rem;
+      padding: 0 var(--gutter);
+    }
+
+    .outro h2 {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: clamp(2rem, 4.5vw, 3.5rem);
+      letter-spacing: -0.02em;
+      margin: 0 0 1.5rem;
+      max-width: 18ch;
+    }
+
+    .outro p {
+      font-size: 1.15rem;
+      line-height: 1.7;
+      color: var(--ink-muted);
+      max-width: var(--reading-max);
+      margin: 0 0 1.2rem;
+    }
+
+    .outro p strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    /* =========================================================================
+     * FOOTER + FUENTES
+     * ========================================================================= */
+    footer {
+      border-top: 1px solid var(--hairline);
+      padding: 4rem var(--gutter) 5rem;
+      max-width: var(--container-max);
+      margin: 6rem auto 0;
+      font-family: var(--font-ui);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 3rem;
+      margin-bottom: 3rem;
+    }
+
+    .footer-grid h3 {
+      font-family: var(--font-ui);
+      font-size: 0.72rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent-deep);
+      margin: 0 0 1rem;
+      font-weight: 700;
+    }
+
+    .footer-grid p, .footer-grid li {
+      font-size: 0.92rem;
+      line-height: 1.6;
+      color: var(--ink-muted);
+    }
+
+    .footer-grid ul { list-style: none; padding: 0; margin: 0; }
+    .footer-grid li { margin-bottom: 0.4rem; }
+
+    .footer-grid a {
+      color: var(--ink);
+      border-bottom: 1px dotted var(--ink-subtle);
+    }
+
+    .footer-bottom {
+      padding-top: 2rem;
+      border-top: 1px solid var(--hairline);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+      font-size: 0.78rem;
+      color: var(--ink-subtle);
+      letter-spacing: 0.05em;
+    }
+
+    /* =========================================================================
+     * BOTÓN FLOTANTE DE METODOLOGÍA
+     * ========================================================================= */
+    .methodology-fab {
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      background: var(--bg);
+      color: var(--primary-deep);
+      border: 1px solid var(--surface-alt);
+      padding: 0.85rem 1.4rem;
+      border-radius: 999px;
+      font-family: var(--font-ui);
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      cursor: pointer;
+      box-shadow: 0 10px 30px rgba(60, 50, 30, 0.10), 0 2px 6px rgba(60, 50, 30, 0.06);
+      transition: transform 0.2s, background 0.2s, box-shadow 0.2s;
+      z-index: 50;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .methodology-fab::before {
+      content: '◆';
+      color: var(--accent-deep);
+      font-size: 0.7em;
+    }
+
+    .methodology-fab:hover {
+      background: var(--surface);
+      transform: translateY(-2px);
+      box-shadow: 0 14px 38px rgba(60, 50, 30, 0.14), 0 3px 8px rgba(60, 50, 30, 0.08);
+    }
+
+    /* =========================================================================
+     * MODAL DE METODOLOGÍA
+     * ========================================================================= */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(31, 29, 26, 0.45);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      z-index: 200;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.4s;
+      overflow-y: auto;
+      padding: 4vh 2rem;
+    }
+
+    .modal-backdrop.is-open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .modal {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--bg);
+      border: 1px solid var(--hairline);
+      border-radius: var(--radius-lg);
+      padding: 3rem;
+      position: relative;
+      box-shadow: 0 30px 80px rgba(60, 50, 30, 0.18);
+    }
+
+    .modal__close {
+      position: absolute;
+      top: 1.5rem;
+      right: 1.5rem;
+      background: transparent;
+      border: 1px solid var(--hairline);
+      color: var(--ink-muted);
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      cursor: pointer;
+      font-size: 1.1rem;
+      line-height: 1;
+      transition: all 0.2s;
+    }
+
+    .modal__close:hover {
+      background: var(--surface);
+      color: var(--ink);
+    }
+
+    .modal h2 {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 2rem;
+      margin: 0 0 0.5rem;
+      letter-spacing: -0.01em;
+    }
+
+    .modal__lead {
+      font-style: italic;
+      color: var(--ink-muted);
+      margin-bottom: 2rem;
+    }
+
+    .modal h3 {
+      font-family: var(--font-ui);
+      font-size: 0.78rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent-deep);
+      margin: 2rem 0 0.8rem;
+      font-weight: 700;
+    }
+
+    .modal p, .modal li {
+      font-size: 0.98rem;
+      line-height: 1.65;
+      color: var(--ink);
+    }
+
+    .modal ul { padding-left: 1.2rem; }
+    .modal li { margin-bottom: 0.5rem; }
+    .modal code {
+      font-family: 'Courier New', monospace;
+      font-size: 0.88em;
+      background: var(--surface);
+      padding: 0.1em 0.4em;
+      border-radius: 4px;
+      color: var(--primary-deep);
+    }
+
+    /* =========================================================================
+     * RESPONSIVE
+     * ========================================================================= */
+    @media (max-width: 980px) {
+      .scrolly {
+        grid-template-columns: 1fr;
+        gap: 0;
+      }
+      .scrolly--reversed .scrolly__figure,
+      .scrolly--reversed .scrolly__steps {
+        order: unset;
+      }
+      .scrolly__figure {
+        height: 65vh;
+        top: 8vh;
+        margin-bottom: 2rem;
+      }
+      .scrolly__steps {
+        gap: 45vh;
+        padding-top: 10vh;
+        padding-bottom: 10vh;
+      }
+      .step {
+        max-width: 100%;
+        background: rgba(255, 253, 247, 0.94);
+      }
+      .modal {
+        padding: 2rem 1.5rem;
+      }
+      .methodology-fab {
+        bottom: 1rem;
+        right: 1rem;
+        padding: 0.7rem 1.1rem;
+        font-size: 0.75rem;
+      }
+    }
+
+    @media (max-width: 560px) {
+      body { font-size: 17px; }
+      .scrolly__figure { height: 55vh; }
+      .step { padding: 1.4rem 1.6rem; }
+      .step__title { font-size: 1.35rem; }
+      .figure__value { font-size: 2rem; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+      html { scroll-behavior: auto; }
+    }
+    /* =========================================================================
+     * CONTROLES INTERACTIVOS DE GRÁFICAS (selectores, filtros)
+     * Se inyectan en .scrolly__figure-toolbar (NO se superponen sobre los datos)
+     * ========================================================================= */
+    .viz-control {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+      align-items: center;
+      font-family: var(--font-ui);
+    }
+
+    .viz-control label {
+      font-size: 0.66rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+
+    .viz-control select {
+      background: #ffffff;
+      color: var(--ink);
+      border: 1px solid var(--surface-alt);
+      border-radius: 10px;
+      padding: 0.38rem 0.8rem;
+      font-family: var(--font-ui);
+      font-size: 0.82rem;
+      cursor: pointer;
+      outline: none;
+      max-width: 260px;
+      transition: background 0.2s, border-color 0.2s, box-shadow 0.2s;
+    }
+
+    .viz-control select:hover,
+    .viz-control select:focus {
+      background: rgba(158, 184, 212, 0.10);
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(107, 141, 180, 0.14);
+    }
+
+    /* Bordes globalmente más suaves y consistentes */
+    .scrolly__figure { border-radius: var(--radius-lg); }
+    .step            { border-radius: var(--radius-md); }
+    .modal           { border-radius: var(--radius-lg); }
+
+  </style>
+</head>
+<body>
+
+  <!-- Barra de progreso de lectura -->
+  <div class="progress-bar" id="progress-bar" role="progressbar" aria-label="Progreso de lectura"></div>
+
+  <!-- ========================================================================
+       MASTHEAD
+       ======================================================================== -->
+  <header class="masthead">
+    <div class="masthead__kicker">Investigación · Auditoría social</div>
+    <h1 class="masthead__headline">El <em>1%</em> invisible</h1>
+    <p class="masthead__deck">
+      Más de <strong>124 billones de pesos</strong> en contratos públicos, repartidos
+      entre 88 mil proveedores. Esta es una lectura visual del SECOP&nbsp;II
+      sobre cómo se concentra el dinero del Estado, qué territorios reciben más
+      por habitante y qué sector se lleva las banderas rojas más grandes
+      del sistema de contratación colombiano.
+    </p>
+    <div class="masthead__byline">
+      <span><strong>Reportaje de datos</strong> · Auditoría social</span>
+      <span><strong>Datos</strong> · SECOP II, DANE 2018, UNSPSC</span>
+      <span><strong>Período</strong> · 2024–2025</span>
+    </div>
+  </header>
+
+  <!-- ========================================================================
+       INTRO
+       ======================================================================== -->
+  <section class="intro">
+    <p class="intro__lede">
+      En 2024 y 2025, el Estado colombiano firmó cientos de miles de contratos
+      públicos por un valor superior a los <strong>124 billones de pesos</strong>.
+      La mayoría son rutina administrativa: papelería, transporte, alimentos
+      escolares. Otros no lo son. Esta es la historia, contada con datos
+      oficiales, de cómo se distribuye —y se concentra— el dinero de todos los
+      colombianos en el sistema de compras del Estado.
+    </p>
+
+    <div class="figures">
+      <div class="figure">
+        <div class="figure__label">Valor adjudicado</div>
+        <div class="figure__value" data-stat="total-valor">—</div>
+        <div class="figure__note">Recursos públicos comprometidos en contratación durante el período analizado.</div>
+      </div>
+      <div class="figure">
+        <div class="figure__label">Contratos firmados</div>
+        <div class="figure__value" data-stat="total-contratos">—</div>
+        <div class="figure__note">Procesos efectivamente adjudicados, sin contar declarados desiertos.</div>
+      </div>
+      <div class="figure">
+        <div class="figure__label">Proveedores activos</div>
+        <div class="figure__value" data-stat="total-proveedores">—</div>
+        <div class="figure__note">Empresas y personas naturales que recibieron al menos un contrato.</div>
+      </div>
+      <div class="figure">
+        <div class="figure__label">Concentración 80/20</div>
+        <div class="figure__value" data-stat="pct-para-80-display">—<sup>%</sup></div>
+        <div class="figure__note">de las empresas se quedó con el 80% del valor adjudicado durante el período.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       CAPÍTULO I — La concentración (Pareto)
+       ======================================================================== -->
+  <div class="chapter-divider">
+    <div class="chapter-divider__number">CAPÍTULO I</div>
+    <h2 class="chapter-divider__title">Un puñado de empresas, casi todo el dinero</h2>
+    <div class="chapter-divider__rule"></div>
+  </div>
+
+  <section class="scrolly" data-scene="pareto" data-render="renderPareto">
+    <figure class="scrolly__figure" data-loaded="false">
+      <div class="scrolly__figure-loading">Cargando análisis…</div>
+      <div class="scrolly__figure-inner" id="scene-pareto-viz"></div>
+    </figure>
+    <div class="scrolly__steps">
+      <div class="step">
+        <div class="step__label">El principio de Pareto</div>
+        <h3 class="step__title">Lo que parece reparto es, en realidad, embudo.</h3>
+        <p>
+          Si ordenamos a los <strong data-stat="n-proveedores">88.626</strong>
+          proveedores del Estado de mayor a menor según el valor que recibieron,
+          no hace falta avanzar mucho en la lista para ver concentrarse el grueso
+          del dinero.
+        </p>
+        <p>
+          La <strong>diagonal punteada</strong> representaría un reparto equitativo:
+          cada porcentaje de proveedores recibiría exactamente el mismo porcentaje
+          del gasto. La realidad, dibujada en oro, se desvía sin compasión.
+        </p>
+      </div>
+
+      <div class="step">
+        <div class="step__label">El 80/20, llevado a la práctica</div>
+        <h3 class="step__title">El <strong data-stat="pct-para-80">12,6%</strong> de las empresas recibe el 80% del presupuesto.</h3>
+        <p>
+          La economía clásica acuñó el principio 80/20 como una observación
+          curiosa. En la contratación pública colombiana, el principio se
+          confirma con precisión casi quirúrgica: apenas
+          <strong data-stat="n-provs-para-80">11.127</strong> proveedores
+          —de los más de 88 mil registrados— concentran cuatro quintas partes
+          del valor adjudicado.
+        </p>
+        <p class="step__pull">
+          “Cuando el reparto se concentra tanto, la pregunta deja de ser
+          cuánto gasta el Estado, y pasa a ser quién recibe.”
+        </p>
+      </div>
+
+      <div class="step">
+        <div class="step__label">La élite del sistema</div>
+        <h3 class="step__title">El 1% de proveedores se lleva casi <strong>un tercio</strong> (<span data-stat="top1-pct">32%</span>) del valor total.</h3>
+        <p>
+          Llevado al extremo, el patrón sigue siendo severo: apenas
+          una de cada cien empresas captura cerca de la tercera parte del
+          flujo de dinero público. <strong>Más de 39 billones de pesos
+          en manos de menos de 900 proveedores</strong>, mientras que los
+          80 mil más pequeños se reparten una fracción comparativamente
+          modesta.
+        </p>
+        <p>
+          La curva no miente: aquí no hay distribución, hay <em>captura
+          escalonada</em>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <div class="pullquote">
+    <p class="pullquote__text">
+      “Una distribución no es justa porque sea legal.
+      Es solo legal.”
+    </p>
+    <div class="pullquote__attribution">Reflexión editorial</div>
+  </div>
+
+  <!-- ========================================================================
+       CAPÍTULO II — El flujo del dinero (Sankey)
+       ======================================================================== -->
+  <div class="chapter-divider">
+    <div class="chapter-divider__number">CAPÍTULO II</div>
+    <h2 class="chapter-divider__title">El mapa de las relaciones</h2>
+    <div class="chapter-divider__rule"></div>
+  </div>
+
+  <section class="scrolly scrolly--reversed" data-scene="sankey" data-render="renderSankey">
+    <figure class="scrolly__figure" data-loaded="false">
+      <div class="scrolly__figure-loading">Cargando flujos…</div>
+      <div class="scrolly__figure-inner" id="scene-sankey-viz"></div>
+    </figure>
+    <div class="scrolly__steps">
+      <div class="step">
+        <div class="step__label">Las arterias del gasto</div>
+        <h3 class="step__title">A la izquierda, las entidades. A la derecha, los proveedores.</h3>
+        <p>
+          Entre ambos lados corren <em>cintas</em> de distinta gruesura. Cada
+          una es la suma de los contratos que una entidad le adjudicó a una
+          empresa durante el período observado.
+        </p>
+        <p>
+          Las cintas más anchas son las que más deberían llamar nuestra
+          atención: cuando una organización pública dirige reiteradamente
+          recursos hacia el mismo proveedor, la relación deja de ser anecdótica.
+        </p>
+      </div>
+
+      <div class="step">
+        <div class="step__label">Los contratadores favoritos</div>
+        <h3 class="step__title">No todos los proveedores caminan los mismos pasillos.</h3>
+        <p>
+          Observe cómo algunas <strong>entidades del Estado concentran su gasto</strong>
+          en un grupo muy reducido de proveedores, mientras que otras lo
+          distribuyen entre muchos. Pase el ratón sobre una cinta para ver el
+          flujo exacto. Use rueda del ratón o pellizque para hacer zoom.
+        </p>
+        <p>
+          La concentración no es por sí misma indicio de irregularidad, pero
+          sí es <em>la condición previa</em> bajo la cual cualquier
+          irregularidad puede florecer.
+        </p>
+      </div>
+
+      <div class="step">
+        <div class="step__label">Mirar más allá del flujo</div>
+        <h3 class="step__title">¿Quién decide la ruta del río?</h3>
+        <p>
+          Cada cinta representa decisiones administrativas: pliegos de
+          condiciones, criterios de evaluación, modalidades de selección.
+          El gráfico no muestra las decisiones, pero sí su resultado
+          acumulado: <strong>el dibujo de las dependencias</strong>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       CAPÍTULO III — Las redes ocultas (Grafo + Arc)
+       ======================================================================== -->
+  <div class="chapter-divider">
+    <div class="chapter-divider__number">CAPÍTULO III</div>
+    <h2 class="chapter-divider__title">Los amigos de los amigos</h2>
+    <div class="chapter-divider__rule"></div>
+  </div>
+
+  <section class="scrolly" data-scene="network" data-render="renderNetwork">
+    <figure class="scrolly__figure" data-loaded="false">
+      <div class="scrolly__figure-loading">Construyendo la red…</div>
+      <div class="scrolly__figure-inner" id="scene-network-viz"></div>
+    </figure>
+    <div class="scrolly__steps">
+      <div class="step">
+        <div class="step__label">La cartografía secreta del mercado</div>
+        <h3 class="step__title">Cada punto es una empresa. Cada línea, un puente.</h3>
+        <p>
+          Conectamos dos proveedores cuando comparten al menos una
+          <em>entidad contratante</em> en común. Lo que aparece no es una
+          lista, sino un tejido: una red con barrios, con caminos y con
+          ciertas islas.
+        </p>
+        <p>
+          Los colores agrupan a los proveedores en <strong>comunidades</strong>:
+          conjuntos de empresas que tienden a aparecer en los mismos
+          procesos. El algoritmo no juzga; solo encuentra patrones.
+        </p>
+      </div>
+
+      <div class="step">
+        <div class="step__label">Las constelaciones de poder</div>
+        <h3 class="step__title">Algunas comunidades son extensas. Otras, sospechosamente compactas.</h3>
+        <p>
+          Una constelación pequeña y densa puede significar especialización:
+          empresas que se concentran en un mismo nicho. También puede
+          indicar otra cosa: <strong>grupos que orbitan repetidamente alrededor
+          de las mismas instituciones</strong>, sin que ninguna empresa nueva
+          logre entrar.
+        </p>
+        <p class="step__pull">
+          La concentración tiene rostro. Y a veces, varios apellidos.
+        </p>
+      </div>
+
+      <div class="step">
+        <div class="step__label">Lo que la red no cuenta</div>
+        <h3 class="step__title">Una conexión no es una culpa.</h3>
+        <p>
+          Compartir una entidad no implica colusión ni preferencia indebida.
+          Pero la repetición sí construye un mapa: el de quiénes están dentro
+          del sistema, y quiénes —por capacidad técnica, por relaciones, por
+          oportunidad— quedan fuera.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="scrolly scrolly--reversed" data-scene="arc" data-render="renderArc">
+    <figure class="scrolly__figure" data-loaded="false">
+      <div class="scrolly__figure-loading">Trazando cruces…</div>
+      <div class="scrolly__figure-inner" id="scene-arc-viz"></div>
+    </figure>
+    <div class="scrolly__steps">
+      <div class="step">
+        <div class="step__label">Cuando los caminos se cruzan</div>
+        <h3 class="step__title">Las entidades, ahora, en línea recta.</h3>
+        <p>
+          Cambiamos el ángulo. Las organizaciones públicas se alinean en la
+          base; un arco las une cuando comparten proveedores.
+        </p>
+        <p>
+          Cuanto más grueso el arco, <strong>más proveedores en común</strong>
+          tienen ambas entidades. Es una forma de leer la red por su otro
+          extremo: no quién recibe, sino quién entrega.
+        </p>
+      </div>
+
+      <div class="step">
+        <div class="step__label">Los proveedores ubicuos</div>
+        <h3 class="step__title">Hay empresas que circulan entre múltiples organismos del Estado.</h3>
+        <p>
+          Cuando aparecen muchos arcos conectando una misma entidad con otras,
+          esa entidad está participando en un mercado <em>donde varias casas
+          del Estado se cruzan</em>. Algunas son grandes ministerios; otras,
+          alcaldías. La pregunta que persiste: ¿qué tan permeable es el
+          sistema a competidores nuevos?
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       CAPÍTULO IV — La geografía del gasto (Cartograma Dorling)
+       ======================================================================== -->
+  <div class="chapter-divider">
+    <div class="chapter-divider__number">CAPÍTULO IV</div>
+    <h2 class="chapter-divider__title">El mapa que la cifra esconde</h2>
+    <div class="chapter-divider__rule"></div>
+  </div>
+
+  <section class="scrolly" data-scene="cartograma" data-render="renderCartograma">
+    <figure class="scrolly__figure" data-loaded="false">
+      <div class="scrolly__figure-loading">Trazando el territorio…</div>
+      <div class="scrolly__figure-inner" id="scene-cartograma-viz"></div>
+    </figure>
+    <div class="scrolly__steps">
+      <div class="step">
+        <div class="step__label">Una geografía de burbujas</div>
+        <h3 class="step__title">El tamaño cuenta una historia. El color, otra.</h3>
+        <p>
+          Cada círculo es un departamento. <strong>Su tamaño representa el
+          dinero público total adjudicado allí</strong>. La silueta del país
+          al fondo sirve solo de referencia: aquí no nos interesa la geografía,
+          nos interesan los pesos.
+        </p>
+        <p>
+          Como cabría esperar, <strong>Bogotá concentra casi 48 billones de pesos</strong>
+          y aparece como la burbuja dominante. Antioquia y Valle del Cauca
+          siguen en magnitud. Pero la cifra bruta engaña.
+        </p>
+      </div>
+
+      <div class="step">
+        <div class="step__label">Per cápita: la verdad incómoda</div>
+        <h3 class="step__title">El caso Boyacá rompe el ranking.</h3>
+        <p>
+          El color codifica el gasto <em>por persona</em>. Y aquí aparece la
+          gran sorpresa del análisis: <strong>Boyacá, con menos de un millón
+          de habitantes, registra un gasto per cápita de 4,4 millones de pesos</strong>,
+          comparable al de Bogotá ($8,1 M) y muy por encima de departamentos
+          mucho más grandes como Atlántico ($1,2 M per cápita) o Bolívar
+          ($2,0 M).
+        </p>
+        <p>
+          No todos los desequilibrios son injustos —algunos territorios
+          requieren inversión extraordinaria por costos logísticos o emergencias—.
+          Pero todos exigen una explicación pública. Boyacá la exige.
+        </p>
+      </div>
+
+      <div class="step">
+        <div class="step__label">Los olvidados del mapa</div>
+        <h3 class="step__title">Y mientras tanto, en la periferia.</h3>
+        <p>
+          Pase el cursor por las burbujas más pálidas. Departamentos como
+          <strong>Sucre, Risaralda, Quindío y Córdoba</strong> aparecen con
+          gastos per cápita significativamente menores. Algunas zonas
+          fronterizas registran tan pocos contratos que su presencia en el
+          mapa de la contratación pública es casi simbólica.
+        </p>
+        <p>
+          <em>Esa diferencia entre lo que un departamento recibe en cifra
+          absoluta y lo que recibe por habitante es la auditoría social más
+          simple que existe.</em>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       CAPÍTULO V — Las modalidades y la competencia (Dot Density)
+       ======================================================================== -->
+  <div class="chapter-divider">
+    <div class="chapter-divider__number">CAPÍTULO V</div>
+    <h2 class="chapter-divider__title">Las reglas del juego no son iguales</h2>
+    <div class="chapter-divider__rule"></div>
+  </div>
+
+  <section class="scrolly scrolly--reversed" data-scene="dots" data-render="renderDotDensity">
+    <figure class="scrolly__figure" data-loaded="false">
+      <div class="scrolly__figure-loading">Mapeando modalidades…</div>
+      <div class="scrolly__figure-inner" id="scene-dots-viz"></div>
+    </figure>
+    <div class="scrolly__steps">
+      <div class="step">
+        <div class="step__label">Volumen × competencia</div>
+        <h3 class="step__title">Cada burbuja: un departamento, una modalidad.</h3>
+        <p>
+          Las filas son los departamentos; las columnas, las modalidades de
+          contratación que el sistema permite —licitación pública, mínima
+          cuantía, contratación directa, régimen especial—.
+        </p>
+        <p>
+          <strong>El tamaño indica cuántos contratos se firman</strong> bajo
+          esa modalidad en ese territorio. <strong>El color indica qué tan
+          competida fue cada contratación</strong>: cuántos oferentes
+          respondieron por cada invitado.
+        </p>
+      </div>
+
+      <div class="step">
+        <div class="step__label">Los rojos importan</div>
+        <h3 class="step__title">Muchos contratos. Pocos oferentes. Bandera roja.</h3>
+        <p>
+          Una burbuja grande y <strong>de color terracota</strong> significa
+          alta actividad con baja competencia: muchos procesos con pocos
+          oferentes interesados. No siempre es señal de problema, pero
+          sí <em>de un mercado capturado</em>.
+        </p>
+        <p>
+          Las modalidades de contratación directa, por su propia naturaleza,
+          tienden a registrar menos competencia. La pregunta legítima es:
+          ¿por qué se eligió esa modalidad en ese territorio para ese tipo
+          de bien?
+        </p>
+      </div>
+
+      <div class="step">
+        <div class="step__label">Las modalidades silenciadas</div>
+        <h3 class="step__title">Algunas modalidades simplemente no registran competencia.</h3>
+        <p>
+          Existen modalidades en las que el formulario administrativo no
+          captura el número de oferentes invitados. En esos casos, calculamos
+          una aproximación —proveedores únicos por contrato— para que ninguna
+          modalidad quede invisibilizada en el análisis.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       CAPÍTULO VI — El antes y después (Slope)
+       ======================================================================== -->
+  <div class="chapter-divider">
+    <div class="chapter-divider__number">CAPÍTULO VI</div>
+    <h2 class="chapter-divider__title">El antes y el después de cada peso</h2>
+    <div class="chapter-divider__rule"></div>
+  </div>
+
+  <section class="scrolly" data-scene="slope" data-render="renderSlope">
+    <figure class="scrolly__figure" data-loaded="false">
+      <div class="scrolly__figure-loading">Comparando años…</div>
+      <div class="scrolly__figure-inner" id="scene-slope-viz"></div>
+    </figure>
+    <div class="scrolly__steps">
+      <div class="step">
+        <div class="step__label">Dos columnas, una historia</div>
+        <h3 class="step__title">Lo que se contrató en 2024 a un lado. Lo del 2025, al otro.</h3>
+        <p>
+          Cada línea diagonal representa un sector económico, clasificado
+          según el estándar internacional UNSPSC. La pendiente revela
+          qué pasó entre un año y el siguiente: <strong>verde si el sector
+          creció</strong>, <strong>terracota si decreció</strong>.
+        </p>
+      </div>
+
+      <div class="step">
+        <div class="step__label">La contracción que más duele</div>
+        <h3 class="step__title">Salud cayó un 31,8% entre un año y el siguiente.</h3>
+        <p>
+          La línea más pronunciada hacia abajo pertenece a
+          <strong>Servicios de Salud</strong>: una contracción de
+          $576 mil millones en 2024 a $393 mil millones en 2025. Servicios
+          de Transporte también retrocedió, pero el desplome sanitario es
+          el más visible del análisis.
+        </p>
+        <p>
+          Una caída de esa magnitud puede explicarse por reformas, por
+          una emergencia que terminó, o por el cambio de prioridades del
+          gobierno. <em>Pero cuando el sector que se contrae es la salud
+          pública, la pregunta deja de ser técnica</em>.
+        </p>
+      </div>
+
+      <div class="step">
+        <div class="step__label">Las expansiones llamativas</div>
+        <h3 class="step__title">Vehículos militares: +82,5%. Servicios públicos: +76,3%.</h3>
+        <p>
+          En la otra dirección, varios sectores crecieron con fuerza. La
+          contratación de <strong>vehículos comerciales, militares y
+          particulares</strong> casi se duplicó. <strong>Servicios públicos
+          y servicios educativos</strong> también registraron expansiones
+          superiores al 50%.
+        </p>
+        <p>
+          Aumentos abruptos pueden reflejar planes de inversión legítimos
+          o cumplimiento de metas presupuestales. <strong>El gasto cambia
+          de orientación; la pregunta legítima es si lo hace con
+          justificación pública o por inercia administrativa</strong>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       CAPÍTULO VII — Mundos de poder (Packed Circles)
+       ======================================================================== -->
+  <div class="chapter-divider">
+    <div class="chapter-divider__number">CAPÍTULO VII</div>
+    <h2 class="chapter-divider__title">Cada entidad, un universo</h2>
+    <div class="chapter-divider__rule"></div>
+  </div>
+
+  <section class="scrolly scrolly--reversed" data-scene="packed" data-render="renderPackedCircles">
+    <figure class="scrolly__figure" data-loaded="false">
+      <div class="scrolly__figure-loading">Componiendo galaxias…</div>
+      <div class="scrolly__figure-inner" id="scene-packed-viz"></div>
+    </figure>
+    <div class="scrolly__steps">
+      <div class="step">
+        <div class="step__label">Galaxias de gasto</div>
+        <h3 class="step__title">Los círculos más grandes son las entidades que más contratan.</h3>
+        <p>
+          Cada círculo grande es una institución del Estado. <strong>Dentro
+          de cada uno</strong>, las burbujas doradas son los sectores
+          económicos donde esa entidad concentra su presupuesto.
+        </p>
+        <p>
+          Aquí cada entidad se vuelve un pequeño universo, con su propia
+          gravedad y sus propias prioridades. Pase el cursor para ver los
+          principales proveedores en cada sector.
+        </p>
+      </div>
+
+      <div class="step">
+        <div class="step__label">Las prioridades reales</div>
+        <h3 class="step__title">El presupuesto es el espejo más sincero de un gobierno.</h3>
+        <p>
+          Los discursos prometen muchas cosas; los contratos firmados
+          revelan a qué se le da realmente importancia. <strong>Cuando un
+          ministerio destina la mayoría de su gasto a un único sector</strong>,
+          ese sector se vuelve el corazón de su política, sin importar lo
+          que diga su plan estratégico.
+        </p>
+      </div>
+
+      <div class="step">
+        <div class="step__label">Las sorpresas</div>
+        <h3 class="step__title">A veces, lo más revelador son las entidades pequeñas.</h3>
+        <p>
+          Un organismo modesto que concentra la totalidad de su gasto en
+          un solo proveedor o un solo sector merece atención. No por su
+          tamaño, sino por la <em>especialización extrema</em> que ese
+          patrón sugiere.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       CAPÍTULO VIII — Anomalías (Beeswarm)
+       ======================================================================== -->
+  <div class="chapter-divider">
+    <div class="chapter-divider__number">CAPÍTULO VIII</div>
+    <h2 class="chapter-divider__title">Los contratos que no encajan</h2>
+    <div class="chapter-divider__rule"></div>
+  </div>
+
+  <section class="scrolly" data-scene="anomalias" data-render="renderAnomalias">
+    <figure class="scrolly__figure" data-loaded="false">
+      <div class="scrolly__figure-loading">Detectando atípicos…</div>
+      <div class="scrolly__figure-inner" id="scene-anomalias-viz"></div>
+    </figure>
+    <div class="scrolly__steps">
+      <div class="step">
+        <div class="step__label">El método del enjambre</div>
+        <h3 class="step__title">Identificamos los contratos que rompen el patrón de sus pares.</h3>
+        <p>
+          Para cada modalidad de contratación, calculamos qué tan típico es
+          un contrato en cuatro dimensiones: <strong>desviación del precio
+          base</strong>, <strong>nivel de competencia</strong>,
+          <strong>tiempo de tramitación</strong> y <strong>gasto per cápita
+          territorial</strong>.
+        </p>
+        <p>
+          Los contratos que se alejan más de dos desviaciones estándar
+          de la media de su propia modalidad —los que rompen el ritmo de
+          sus pares— quedan marcados. <strong data-stat="anomalias-total">15.168</strong>
+          procesos fueron señalados: el 3,3% del total adjudicado en el período.
+        </p>
+      </div>
+
+      <div class="step">
+        <div class="step__label">El patrón que no se ve a simple vista</div>
+        <h3 class="step__title">Los diez contratos atípicos más grandes son, todos, de seguridad privada.</h3>
+        <p>
+          Al ordenar los contratos atípicos por valor, emerge un patrón
+          que ningún funcionario anunció: <strong>los diez procesos más
+          grandes señalados por el modelo corresponden a empresas de
+          seguridad y vigilancia privada</strong>. Aparecen nombres como
+          <em>Seguridad Atlas, Deltahc, Neostar Seguridad, Detección
+          Seguridad Privada</em> y varias uniones temporales especializadas
+          en el sector.
+        </p>
+        <p>
+          Las entidades contratantes son diversas: la Alcaldía de Cali, la
+          Unidad para las Víctimas, la Unidad Nacional de Protección, la
+          Alcaldía de Cartagena, el SENA Caldas, la CVC, el DAPRE. Pero
+          el rubro adjudicado se repite con insistencia: <strong>vigilancia</strong>.
+        </p>
+      </div>
+
+      <div class="step">
+        <div class="step__label">El peso del enjambre</div>
+        <h3 class="step__title">Lo atípico no es marginal: vale casi 18 billones de pesos.</h3>
+        <p>
+          Aunque los contratos señalados son apenas el 3,3% de los procesos,
+          su valor agregado supera los <strong>$18 billones de pesos</strong>.
+          La concentración más visible está en la dimensión de
+          <em>gasto per cápita territorial atípico</em>: 7.237 contratos
+          que mueven $14,8 billones, distribuidos en 483 entidades.
+        </p>
+        <p>
+          <strong>Atípico no es sinónimo de irregular.</strong> Pero es la
+          lista corta más rigurosa que un órgano de control puede recibir
+          como punto de partida. Una auditoría seria empieza por lo que
+          sale del promedio, no por la opinión de quien audita.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       OUTRO — Llamada a la acción
+       ======================================================================== -->
+  <section class="outro">
+    <h2>Lo que esta historia <em>no</em> cierra.</h2>
+    <p>
+      Esta investigación no es una acusación. Es <strong>un mapa</strong>:
+      un dispositivo para que ciudadanos, periodistas, académicos y órganos
+      de control puedan navegar los 124 billones de pesos del SECOP&nbsp;II
+      con preguntas mejor formuladas.
+    </p>
+    <p>
+      Los hallazgos están sobre la mesa: <strong>una concentración real</strong>
+      —el 12,6% de los proveedores se queda con el 80% del valor—,
+      <strong>desequilibrios territoriales</strong> que la cifra absoluta
+      esconde, <strong>contracciones notables en sectores sensibles</strong>
+      como la salud, y un <strong>patrón claro de anomalías en la
+      contratación de seguridad privada</strong> que merece una segunda
+      mirada institucional.
+    </p>
+    <p>
+      Los datos del SECOP II son públicos. La metodología, los archivos
+      intermedios y el código de procesamiento están disponibles para
+      replicación. La auditoría social no es un acto puntual: <strong>es un
+      hábito</strong>.
+    </p>
+    <p>
+      <em>Mirar, una y otra vez, cómo se reparte el dinero de todos. Y
+      preguntar.</em>
+    </p>
+  </section>
+
+  <!-- ========================================================================
+       FOOTER
+       ======================================================================== -->
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <h3>Fuentes oficiales</h3>
+        <ul>
+          <li><a href="https://www.datos.gov.co/" target="_blank" rel="noopener">SECOP II — datos.gov.co</a></li>
+          <li><a href="https://www.dane.gov.co/" target="_blank" rel="noopener">DANE — Censo y proyecciones 2018</a></li>
+          <li><a href="https://www.unspsc.org/" target="_blank" rel="noopener">UNSPSC — Clasificador estándar</a></li>
+          <li><a href="https://www.colombiacompra.gov.co/" target="_blank" rel="noopener">Colombia Compra Eficiente</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Sobre el análisis</h3>
+        <p>
+          Los datos fueron procesados con un pipeline reproducible que limpia,
+          normaliza y enriquece los registros oficiales. La metodología
+          completa está disponible en el botón inferior.
+        </p>
+      </div>
+      <div>
+        <h3>Créditos</h3>
+        <p>
+          Autor: Glauco Durango
+          Análisis de datos - desarrollado en IPYBNB.
+          Dirección visual, narrativa editorial y
+          desarrollo frontend: Construidas con D3.js v7 y CSS
+        </p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© Auditoría Social SECOP II — Reproducción permitida con atribución</span>
+      <span>Última actualización · Junio 2026</span>
+    </div>
+  </footer>
+
+  <!-- Botón flotante de metodología -->
+  <button class="methodology-fab" id="open-methodology" aria-label="Abrir metodología">
+    Metodología
+  </button>
+
+  <!-- Modal de metodología -->
+  <div class="modal-backdrop" id="methodology-modal" role="dialog" aria-modal="true" aria-labelledby="methodology-title">
+    <div class="modal">
+      <button class="modal__close" id="close-methodology" aria-label="Cerrar metodología">×</button>
+      <h2 id="methodology-title">Metodología y origen de datos</h2>
+      <p class="modal__lead">
+        Transparencia sobre cómo se construyó esta historia, qué se incluyó,
+        qué se excluyó y dónde están sus límites.
+      </p>
+
+      <h3>Conjuntos de datos asociados</h3>
+      <p>
+        El análisis cruza tres fuentes oficiales independientes:
+      </p>
+      <ul>
+        <li>
+          <strong>SECOP II</strong> — registros administrativos de contratación
+          pública obtenidos del portal de Datos Abiertos del Gobierno de Colombia.
+          Cubre procesos publicados y adjudicados por todas las entidades
+          estatales del orden nacional y territorial.
+        </li>
+        <li>
+          <strong>DANE — Proyecciones de población 2018</strong>. Se utilizó la
+          proyección poblacional por departamento del Censo Nacional para
+          construir indicadores normalizados (gasto per cápita y contratos por
+          cada 10.000 habitantes).
+        </li>
+        <li>
+          <strong>UNSPSC</strong> — clasificador estándar de las Naciones Unidas.
+          Las categorías originales del SECOP fueron cruzadas con este estándar
+          para agrupar el gasto por sectores económicos comparables
+          internacionalmente.
+        </li>
+      </ul>
+
+      <h3>Limpieza y normalización</h3>
+      <ul>
+        <li>
+          <strong>Corrección de codificación.</strong> Los registros oficiales
+          presentaban caracteres mal interpretados (por ejemplo, <code>√°</code>
+          en lugar de <code>á</code>). Se aplicó una rutina de reparación
+          UTF-8 ↔ MacRoman para restaurar acentos, eñes y caracteres especiales.
+        </li>
+        <li>
+          <strong>Filtrado de procesos válidos.</strong> Se conservaron únicamente
+          los contratos efectivamente adjudicados, con valor mayor a cero y sin
+          duplicados por identificador de proceso.
+        </li>
+        <li>
+          <strong>Tratamiento de errores de digitación.</strong> Se descartaron
+          contratos individuales con valores superiores a 5 billones de pesos
+          (cifra que excede cualquier megacontrato real conocido en Colombia) y
+          se eliminaron valores extremos dentro de cada sector usando el criterio
+          estadístico Q3 + 3×IQR.
+        </li>
+        <li>
+          <strong>Estandarización territorial.</strong> Los nombres de
+          departamentos se normalizaron sin acentos y en mayúsculas para
+          permitir el cruce con los códigos DANE oficiales, incluyendo el
+          tratamiento especial del Distrito Capital de Bogotá.
+        </li>
+      </ul>
+
+      <h3>Métricas derivadas</h3>
+      <ul>
+        <li>
+          <strong>Desviación de precio</strong>: diferencia porcentual entre el
+          valor adjudicado y el precio base estimado del proceso.
+        </li>
+        <li>
+          <strong>Tasa de competencia</strong>: ratio entre el número de
+          respuestas recibidas y el número de proveedores invitados. Cuando
+          esta información no fue capturada por la modalidad administrativa,
+          se usó como aproximación el número de proveedores únicos por contrato.
+        </li>
+        <li>
+          <strong>Duración de tramitación</strong>: días transcurridos entre la
+          publicación del proceso y su adjudicación.
+        </li>
+        <li>
+          <strong>Gasto per cápita departamental</strong>: valor total adjudicado
+          en un departamento dividido por su población estimada para 2018.
+        </li>
+      </ul>
+
+      <h3>Detección de anomalías</h3>
+      <p>
+        Un contrato se marca como atípico cuando alguna de sus métricas se
+        encuentra a más de dos desviaciones estándar (±2σ) de la media de su
+        propia modalidad de contratación. Comparar dentro de la modalidad
+        —y no contra el universo completo— permite contextualizar: una
+        mínima cuantía no compite con una licitación pública.
+      </p>
+
+      <h3>Limitaciones reconocidas</h3>
+      <ul>
+        <li>
+          La <strong>proyección de población DANE 2018</strong> es la más
+          reciente con desagregación departamental robusta disponible, pero
+          existe deriva poblacional acumulada que afecta marginalmente las
+          métricas per cápita.
+        </li>
+        <li>
+          El campo de <strong>precio base</strong> no es obligatorio en todas
+          las modalidades; las desviaciones de precio se calcularon solo para
+          contratos donde dicha información existe.
+        </li>
+        <li>
+          La <strong>detección de anomalías estadísticas</strong> identifica
+          contratos atípicos, no contratos irregulares. La irregularidad
+          requiere análisis jurídico y administrativo específico, no
+          contemplado en esta investigación.
+        </li>
+        <li>
+          Las <strong>redes de proveedores</strong> se construyen a partir de
+          coincidencias administrativas (compartir una entidad contratante).
+          Esto no implica coordinación ni vinculación corporativa entre las
+          empresas conectadas.
+        </li>
+      </ul>
+
+      <h3>Reproducibilidad</h3>
+      <p>
+        El procesamiento de datos se realizó en Python (pandas, NetworkX) y
+        las visualizaciones en D3.js v7. El conjunto de archivos intermedios
+        generados —Sankey, redes, cartograma, Pareto, anomalías— está
+        disponible en formato JSON y CSV para uso académico, periodístico y
+        de control social.
+      </p>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       SCRIPTS
+       ======================================================================== -->
+  <!-- Lógica de renderizado D3 (existente, externo) -->
+  <script src="script.js"></script>
+
+  <!-- Orquestador de scrollytelling -->
+  <script>
+  (function() {
+    'use strict';
+
+    /* ---------------------------------------------------------------------
+     * 1. Inyección de estadísticas reales en la narrativa
+     * --------------------------------------------------------------------- */
+    const DATA_DIR = './output_secop_d3/';
+
+    function compactCOP(v) {
+      if (v == null || isNaN(v)) return '—';
+      const abs = Math.abs(v);
+      if (abs >= 1e12) return `$${(v / 1e12).toFixed(2)} B`;
+      if (abs >= 1e9)  return `$${(v / 1e9).toFixed(1)} MM`;
+      if (abs >= 1e6)  return `$${(v / 1e6).toFixed(1)} M`;
+      if (abs >= 1e3)  return `$${(v / 1e3).toFixed(0)} K`;
+      return `$${Math.round(v)}`;
+    }
+
+    function compactInt(v) {
+      if (v == null || isNaN(v)) return '—';
+      const abs = Math.abs(v);
+      if (abs >= 1e6) return `${(v / 1e6).toFixed(1)}M`;
+      if (abs >= 1e3) return `${(v / 1e3).toFixed(1)}K`;
+      return new Intl.NumberFormat('es-CO').format(v);
+    }
+
+    function setStat(key, value) {
+      document.querySelectorAll(`[data-stat="${key}"]`).forEach(el => {
+        const sup = el.querySelector('sup');
+        if (sup) {
+          el.textContent = value;
+          el.appendChild(sup);
+        } else {
+          el.textContent = value;
+        }
+      });
+    }
+
+    /* Anima un valor numérico hasta un destino */
+    function animateNumber(el, target, formatter, duration = 1600) {
+      if (!el) return;
+      const sup = el.querySelector('sup');
+      const start = 0;
+      const t0 = performance.now();
+      function frame(now) {
+        const elapsed = Math.min((now - t0) / duration, 1);
+        const eased = 1 - Math.pow(1 - elapsed, 3);
+        const current = start + (target - start) * eased;
+        el.textContent = formatter(current);
+        if (sup) el.appendChild(sup);
+        if (elapsed < 1) requestAnimationFrame(frame);
+      }
+      requestAnimationFrame(frame);
+    }
+
+    async function injectStats() {
+      try {
+        const [stats, pareto] = await Promise.all([
+          d3.json(DATA_DIR + 'pareto_stats.json').catch(() => null),
+          d3.csv(DATA_DIR + 'pareto_data.csv', d => ({
+            valor: +d.valor,
+            n_contratos: +d.n_contratos
+          })).catch(() => [])
+        ]);
+
+        // Totales calculados desde el dataset (filtro 2024-2025 aplicado a la fuente)
+        const totalValor      = d3.sum(pareto, d => d.valor);
+        const totalProveedores = pareto.length;
+        const totalContratos  = d3.sum(pareto, d => d.n_contratos);
+        const pct80   = (stats && stats.pct_provs_para_80pct)    || 0;
+        const top1pct = (stats && stats.pct_valor_top_1pct_provs) || 0;
+
+        const totalEl     = document.querySelector('[data-stat="total-valor"]');
+        const provEl      = document.querySelector('[data-stat="total-proveedores"]');
+        const contratosEl = document.querySelector('[data-stat="total-contratos"]');
+        const pct80El     = document.querySelector('[data-stat="pct-para-80-display"]');
+
+        if (totalEl)     animateNumber(totalEl, totalValor, compactCOP);
+        if (provEl)      animateNumber(provEl, totalProveedores, compactInt);
+        if (contratosEl) animateNumber(contratosEl, totalContratos, compactInt);
+        if (pct80El)     animateNumber(pct80El, pct80, v => v.toFixed(1));
+
+        setStat('pct-para-80', pct80.toFixed(1) + '%');
+        setStat('n-proveedores',
+          new Intl.NumberFormat('es-CO').format(totalProveedores));
+        const nProvs80 = Math.round((pct80 / 100) * totalProveedores);
+        setStat('n-provs-para-80',
+          new Intl.NumberFormat('es-CO').format(nProvs80));
+        setStat('top1-pct', top1pct.toFixed(1) + '%');
+      } catch (e) {
+        console.warn('No se pudieron cargar estadísticas Pareto:', e);
+      }
+
+      try {
+        const anom = await d3.json(DATA_DIR + 'anomalias_resumen.json');
+        if (anom) {
+          setStat('anomalias-total',
+            new Intl.NumberFormat('es-CO').format(anom.contratos_unicos || 0));
+        }
+      } catch (e) {}
+    }
+
+    /* ---------------------------------------------------------------------
+     * 2. Lazy rendering de visualizaciones D3
+     *    - Cada sección .scrolly tiene data-scene y data-render
+     *    - Cuando la sección entra en el viewport, llamamos
+     *      window.SECOP[functionName]('#scene-{id}-viz')
+     * --------------------------------------------------------------------- */
+    const SCENE_RENDERS = new Map();
+    document.querySelectorAll('.scrolly').forEach(section => {
+      const scene = section.getAttribute('data-scene');
+      const renderName = section.getAttribute('data-render');
+      if (scene && renderName) {
+        SCENE_RENDERS.set(scene, { section, renderName });
+      }
+    });
+
+    const renderedScenes = new Set();
+
+    function renderScene(scene) {
+      if (renderedScenes.has(scene)) return;
+      const entry = SCENE_RENDERS.get(scene);
+      if (!entry) return;
+      const fig = entry.section.querySelector('.scrolly__figure');
+      const container = entry.section.querySelector('.scrolly__figure-inner');
+      if (!container || !window.SECOP) return;
+
+      const renderFn = window.SECOP[entry.renderName];
+      if (typeof renderFn !== 'function') {
+        console.warn(`SECOP.${entry.renderName} no está disponible`);
+        return;
+      }
+
+      renderedScenes.add(scene);
+      const containerId = '#' + container.id;
+
+      Promise.resolve(renderFn(containerId))
+        .then(() => {
+          if (fig) fig.setAttribute('data-loaded', 'true');
+        })
+        .catch(err => {
+          console.error(`Error renderizando escena ${scene}:`, err);
+          if (fig) fig.setAttribute('data-loaded', 'true'); // ocultar loader igual
+        });
+    }
+
+    /* Intersection Observer para lazy loading de figuras */
+    const figureObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const scene = entry.target.getAttribute('data-scene');
+          if (scene) renderScene(scene);
+        }
+      });
+    }, {
+      root: null,
+      rootMargin: '300px 0px',
+      threshold: 0
+    });
+
+    document.querySelectorAll('.scrolly').forEach(s => figureObserver.observe(s));
+
+    /* ---------------------------------------------------------------------
+     * 3. Activación visual de los steps (pasos narrativos)
+     *    Cuando un .step entra en la mitad del viewport, recibe .is-active
+     * --------------------------------------------------------------------- */
+    const stepObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-active');
+        } else {
+          // Mantener activos los que están justo encima del viewport
+          const rect = entry.boundingClientRect;
+          if (rect.top > window.innerHeight) {
+            entry.target.classList.remove('is-active');
+          }
+        }
+      });
+    }, {
+      root: null,
+      rootMargin: '-30% 0px -30% 0px',
+      threshold: 0
+    });
+
+    document.querySelectorAll('.step').forEach(s => stepObserver.observe(s));
+
+    /* ---------------------------------------------------------------------
+     * 4. Barra de progreso de lectura
+     * --------------------------------------------------------------------- */
+    const progressBar = document.getElementById('progress-bar');
+    function updateProgress() {
+      const scroll = window.scrollY;
+      const docH = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = docH > 0 ? (scroll / docH) * 100 : 0;
+      progressBar.style.width = pct + '%';
+    }
+    window.addEventListener('scroll', updateProgress, { passive: true });
+    updateProgress();
+
+    /* ---------------------------------------------------------------------
+     * 5. Modal de metodología
+     * --------------------------------------------------------------------- */
+    const modal = document.getElementById('methodology-modal');
+    const openBtn = document.getElementById('open-methodology');
+    const closeBtn = document.getElementById('close-methodology');
+
+    function openModal() {
+      modal.classList.add('is-open');
+      document.body.style.overflow = 'hidden';
+      closeBtn.focus();
+    }
+    function closeModal() {
+      modal.classList.remove('is-open');
+      document.body.style.overflow = '';
+    }
+
+    openBtn.addEventListener('click', openModal);
+    closeBtn.addEventListener('click', closeModal);
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) closeModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && modal.classList.contains('is-open')) closeModal();
+    });
+
+    /* ---------------------------------------------------------------------
+     * 6. Resize handler — re-render de visualizaciones ya activas
+     * --------------------------------------------------------------------- */
+    let resizeTimer;
+    window.addEventListener('resize', () => {
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(() => {
+        renderedScenes.forEach(scene => {
+          const entry = SCENE_RENDERS.get(scene);
+          if (!entry || !window.SECOP) return;
+          const renderFn = window.SECOP[entry.renderName];
+          const container = entry.section.querySelector('.scrolly__figure-inner');
+          if (typeof renderFn === 'function' && container) {
+            renderFn('#' + container.id);
+          }
+        });
+      }, 280);
+    });
+
+    /* ---------------------------------------------------------------------
+     * 7. Arranque
+     * --------------------------------------------------------------------- */
+    // DEBUG
+    console.log('Script inline reached');
+    console.log('typeof d3:', typeof d3);
+    console.log('typeof SECOP:', typeof SECOP);
+
+    // Esperar a que d3 y SECOP estén disponibles
+    function waitForDependencies(cb, maxWait = 5000) {
+      const start = Date.now();
+      const check = () => {
+        if (typeof d3 !== 'undefined' && typeof SECOP !== 'undefined') {
+          cb();
+        } else if (Date.now() - start < maxWait) {
+          requestAnimationFrame(check);
+        }
+      };
+      check();
+    }
+
+    waitForDependencies(() => {
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', injectStats);
+      } else {
+        injectStats();
+      }
+    });
+  })();
+  </script>
+
+</body>
+</html>
