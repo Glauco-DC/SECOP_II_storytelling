@@ -1,0 +1,6692 @@
+{
+  "nodes": [
+    {
+      "id": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "group": 1,
+      "valor_total": 485594957187.0,
+      "n_contratos": 597,
+      "degree": 81
+    },
+    {
+      "id": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "group": 0,
+      "valor_total": 199150163195.0,
+      "n_contratos": 2363,
+      "degree": 71
+    },
+    {
+      "id": "AXA COLPATRIA SEGUROS S.A",
+      "group": 0,
+      "valor_total": 121410859278.0,
+      "n_contratos": 363,
+      "degree": 90
+    },
+    {
+      "id": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "group": 0,
+      "valor_total": 265885296237.0,
+      "n_contratos": 1033,
+      "degree": 86
+    },
+    {
+      "id": "Heimcore SAS",
+      "group": 1,
+      "valor_total": 250130034218.0,
+      "n_contratos": 311,
+      "degree": 44
+    },
+    {
+      "id": "EMPRESA DE DESARROLLO, COMPETITIVIDAD Y PRODUCTIVIDAD DE GUARNE - EMEGA",
+      "group": 2,
+      "valor_total": 113159574638.0,
+      "n_contratos": 161,
+      "degree": 6
+    },
+    {
+      "id": "ETB SA ESP",
+      "group": 0,
+      "valor_total": 382858411887.0,
+      "n_contratos": 270,
+      "degree": 62
+    },
+    {
+      "id": "SUBATOURS SAS",
+      "group": 1,
+      "valor_total": 120898723400.0,
+      "n_contratos": 236,
+      "degree": 45
+    },
+    {
+      "id": "ALIANZA PUBLICA PARA EL DESARROLLO INTEGRAL  ALDESARROLLO - PROVEEDOR",
+      "group": 0,
+      "valor_total": 187458036475.0,
+      "n_contratos": 135,
+      "degree": 56
+    },
+    {
+      "id": "ESU",
+      "group": 2,
+      "valor_total": 483563190189.0,
+      "n_contratos": 157,
+      "degree": 40
+    },
+    {
+      "id": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "group": 0,
+      "valor_total": 441142743923.0,
+      "n_contratos": 2575,
+      "degree": 69
+    },
+    {
+      "id": "GLOBAL TECHNOLOGY SERVICES GTS SA",
+      "group": 1,
+      "valor_total": 179222536650.0,
+      "n_contratos": 182,
+      "degree": 39
+    },
+    {
+      "id": "ASEAR SAS ESP",
+      "group": 2,
+      "valor_total": 117107936623.0,
+      "n_contratos": 140,
+      "degree": 56
+    },
+    {
+      "id": "INFOTIC S.A",
+      "group": 0,
+      "valor_total": 119856369197.0,
+      "n_contratos": 81,
+      "degree": 45
+    },
+    {
+      "id": "SEGURIDAD NAPOLES LTDA.",
+      "group": 0,
+      "valor_total": 128656201885.0,
+      "n_contratos": 78,
+      "degree": 35
+    },
+    {
+      "id": "COLSOF S.A.S",
+      "group": 1,
+      "valor_total": 102921950702.0,
+      "n_contratos": 120,
+      "degree": 42
+    },
+    {
+      "id": "CORPORACIÓN DE LA INDUSTRIA AERONÁUTICA COLOMBIANA S.A -PROVEEDOR",
+      "group": 1,
+      "valor_total": 147685682509.0,
+      "n_contratos": 108,
+      "degree": 25
+    },
+    {
+      "id": "SEGURIDAD TREBOL LTDA.",
+      "group": 0,
+      "valor_total": 135392408850.0,
+      "n_contratos": 100,
+      "degree": 17
+    },
+    {
+      "id": "METROPARQUES",
+      "group": 2,
+      "valor_total": 285745406422.0,
+      "n_contratos": 148,
+      "degree": 35
+    },
+    {
+      "id": "WEXLER S.A.S",
+      "group": 1,
+      "valor_total": 130384745763.0,
+      "n_contratos": 110,
+      "degree": 39
+    },
+    {
+      "id": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "group": 0,
+      "valor_total": 132509826264.0,
+      "n_contratos": 155,
+      "degree": 58
+    },
+    {
+      "id": "UNIVERSIDAD DE ANTIOQUIA",
+      "group": 2,
+      "valor_total": 670992656135.0,
+      "n_contratos": 563,
+      "degree": 76
+    },
+    {
+      "id": "EAGLE AMERICAN DE SEGURIDAD LTDA",
+      "group": 0,
+      "valor_total": 118870651174.0,
+      "n_contratos": 67,
+      "degree": 12
+    },
+    {
+      "id": "SOLUCIONES INTEGRALES UNION SAS",
+      "group": 1,
+      "valor_total": 132937819446.0,
+      "n_contratos": 158,
+      "degree": 31
+    },
+    {
+      "id": "INSTITUCIÓN UNIVERSITARIA ITM",
+      "group": 2,
+      "valor_total": 701387519227.0,
+      "n_contratos": 301,
+      "degree": 33
+    },
+    {
+      "id": "INSTITUCIÓN UNIVERSITARIA PASCUAL BRAVO",
+      "group": 2,
+      "valor_total": 261611168475.0,
+      "n_contratos": 131,
+      "degree": 29
+    },
+    {
+      "id": "COLSUBSIDIO",
+      "group": 1,
+      "valor_total": 115193589010.0,
+      "n_contratos": 215,
+      "degree": 36
+    },
+    {
+      "id": "DETECCION SEGURIDAD PRIVADA LIMITADA",
+      "group": 0,
+      "valor_total": 177737831278.0,
+      "n_contratos": 27,
+      "degree": 16
+    },
+    {
+      "id": "AIR-E S.A.S. E.S.P.",
+      "group": 1,
+      "valor_total": 229844031321.0,
+      "n_contratos": 102,
+      "degree": 14
+    },
+    {
+      "id": "PUBBLICA S.A.S.",
+      "group": 1,
+      "valor_total": 114750473834.0,
+      "n_contratos": 63,
+      "degree": 46
+    },
+    {
+      "id": "PROVISERVICIOS SA ESP",
+      "group": 1,
+      "valor_total": 101224719800.0,
+      "n_contratos": 22,
+      "degree": 16
+    },
+    {
+      "id": "CONTROLES EMPRESARIALES S.A.S",
+      "group": 1,
+      "valor_total": 139843130049.0,
+      "n_contratos": 164,
+      "degree": 48
+    },
+    {
+      "id": "EMPRESA PARA LA COMPETITIVIDAD TERRITORIAL DEL MUNICIPIO DE GIRARDOTA",
+      "group": 2,
+      "valor_total": 144234441031.0,
+      "n_contratos": 176,
+      "degree": 22
+    },
+    {
+      "id": "DELTHAC 1 SEGURIDAD LTDA",
+      "group": 0,
+      "valor_total": 248754618971.0,
+      "n_contratos": 48,
+      "degree": 14
+    },
+    {
+      "id": "HELICENTRO S.A.S.",
+      "group": 2,
+      "valor_total": 105431021399.0,
+      "n_contratos": 59,
+      "degree": 35
+    },
+    {
+      "id": "PLAZA MAYOR MEDELLÍN S.A. - PROVEEDOR",
+      "group": 2,
+      "valor_total": 384507530068.0,
+      "n_contratos": 204,
+      "degree": 43
+    },
+    {
+      "id": "M.S.L. DISTRIBUCIONES Y CIA S.A.S",
+      "group": 1,
+      "valor_total": 132405188060.0,
+      "n_contratos": 91,
+      "degree": 32
+    },
+    {
+      "id": "EMTEL S.A. E.S.P.",
+      "group": 0,
+      "valor_total": 123026240457.0,
+      "n_contratos": 63,
+      "degree": 35
+    },
+    {
+      "id": "EDUR MARINILLA",
+      "group": 2,
+      "valor_total": 105238814139.0,
+      "n_contratos": 131,
+      "degree": 12
+    },
+    {
+      "id": "AVIZOR SEGURIDAD LTDA - PROTEGE TU PATRIMONIO??",
+      "group": 0,
+      "valor_total": 129457095104.0,
+      "n_contratos": 68,
+      "degree": 16
+    },
+    {
+      "id": "FONDESER",
+      "group": 2,
+      "valor_total": 103698533296.0,
+      "n_contratos": 145,
+      "degree": 8
+    },
+    {
+      "id": "INRAVISIÓN",
+      "group": 1,
+      "valor_total": 103577406693.0,
+      "n_contratos": 91,
+      "degree": 35
+    },
+    {
+      "id": "RENTING DE ANTIOQUIA",
+      "group": 2,
+      "valor_total": 140460261405.0,
+      "n_contratos": 73,
+      "degree": 34
+    },
+    {
+      "id": "ESE METROSALUD",
+      "group": 2,
+      "valor_total": 333731214949.0,
+      "n_contratos": 116,
+      "degree": 22
+    },
+    {
+      "id": "CORPORACIÓN INTERUNIVERSITARIA DE SERVICIOS- CIS PROVEEDOR",
+      "group": 2,
+      "valor_total": 113695065299.0,
+      "n_contratos": 74,
+      "degree": 37
+    },
+    {
+      "id": "UNE EPM TELECOMUNICACIONES S.A",
+      "group": 2,
+      "valor_total": 184281825931.0,
+      "n_contratos": 198,
+      "degree": 61
+    },
+    {
+      "id": "AGENCIA DE DESARROLLO LOCAL DE ITAGUI",
+      "group": 2,
+      "valor_total": 112981968645.0,
+      "n_contratos": 46,
+      "degree": 8
+    },
+    {
+      "id": "ESTATAL DE SEGURIDAD LTDA",
+      "group": 0,
+      "valor_total": 123392396437.0,
+      "n_contratos": 38,
+      "degree": 22
+    },
+    {
+      "id": "UNIPCOL",
+      "group": 2,
+      "valor_total": 102336588016.0,
+      "n_contratos": 67,
+      "degree": 15
+    },
+    {
+      "id": "CANAL REGIONAL DE TELEVISION S.A.S",
+      "group": 1,
+      "valor_total": 108076242242.0,
+      "n_contratos": 50,
+      "degree": 31
+    },
+    {
+      "id": "Corporacion Equidad para el desarrollo EQUIDE",
+      "group": 2,
+      "valor_total": 107270040386.0,
+      "n_contratos": 50,
+      "degree": 10
+    },
+    {
+      "id": "FUNDACION PARA EL FOMENTO DE LA LECTURA",
+      "group": 1,
+      "valor_total": 108183704010.0,
+      "n_contratos": 26,
+      "degree": 14
+    },
+    {
+      "id": "CEDENAR S.A. E.S.P.",
+      "group": 1,
+      "valor_total": 176331824188.0,
+      "n_contratos": 23,
+      "degree": 14
+    },
+    {
+      "id": "FEDERACION NACIONAL DE CAFETEROS DE COLOMBIA",
+      "group": 0,
+      "valor_total": 104677043135.0,
+      "n_contratos": 91,
+      "degree": 35
+    },
+    {
+      "id": "SECRETARÍA DISTRITAL DE CULTURA, RECREACIÓN Y DEPORTE",
+      "group": 0,
+      "valor_total": 17852220689.0,
+      "n_contratos": 0,
+      "degree": 6
+    },
+    {
+      "id": "DIEPO",
+      "group": 0,
+      "valor_total": 644268548.0,
+      "n_contratos": 0,
+      "degree": 4
+    },
+    {
+      "id": "ALCALDIA DEL MUNICIPIO DE ACACIAS",
+      "group": 0,
+      "valor_total": 159926400.0,
+      "n_contratos": 0,
+      "degree": 4
+    },
+    {
+      "id": "FONDO FINANCIERO DISTRITAL DE SALUD..",
+      "group": 0,
+      "valor_total": 3340269208.0,
+      "n_contratos": 0,
+      "degree": 7
+    },
+    {
+      "id": "SECRETARIA DISTRITAL DE DESARROLLO ECONOMICO - ALCALDIA BOGOTÁ",
+      "group": 0,
+      "valor_total": 158400000.0,
+      "n_contratos": 0,
+      "degree": 6
+    },
+    {
+      "id": "INSTITUTO COLOMBIANO PARA LA EVALUACIÓN DE LA EDUCACIÓN - ICFES",
+      "group": 2,
+      "valor_total": 105391972391.0,
+      "n_contratos": 33,
+      "degree": 31
+    },
+    {
+      "id": "FONDO DE DESARROLLO LOCAL DE SANTA FE",
+      "group": 0,
+      "valor_total": 0.0,
+      "n_contratos": 0,
+      "degree": 6
+    },
+    {
+      "id": "ALCALDIA LOCAL DE SAN CRISTOBAL",
+      "group": 0,
+      "valor_total": 0.0,
+      "n_contratos": 0,
+      "degree": 6
+    },
+    {
+      "id": "INSTITUCIÓN UNIVERSITARIA COLEGIO MAYOR DE ANTIOQUIA",
+      "group": 2,
+      "valor_total": 287671263472.0,
+      "n_contratos": 122,
+      "degree": 30
+    },
+    {
+      "id": "SUBRED INTEGRADA DE SERVICIOS DE SALUD NORTE E.S.E. (OFICIAL)",
+      "group": 0,
+      "valor_total": 106818544395.0,
+      "n_contratos": 88,
+      "degree": 22
+    },
+    {
+      "id": "SECRETARIA DISTRITAL DE LA MUJER",
+      "group": 0,
+      "valor_total": 0.0,
+      "n_contratos": 0,
+      "degree": 4
+    },
+    {
+      "id": "ALCALDÍA LOCAL DE SUBA",
+      "group": 0,
+      "valor_total": 0.0,
+      "n_contratos": 0,
+      "degree": 7
+    },
+    {
+      "id": "ASOCIACIÓN CANAL LOCAL DE TELEVISIÓN DE MEDELLIN - TELEMEDELLIN",
+      "group": 2,
+      "valor_total": 128479792975.0,
+      "n_contratos": 90,
+      "degree": 23
+    },
+    {
+      "id": "ALCALDÍA LOCAL DE CHAPINERO - FONDO DE DESARROLLO LOCAL",
+      "group": 0,
+      "valor_total": 5060398327.0,
+      "n_contratos": 0,
+      "degree": 7
+    },
+    {
+      "id": "ALCALDIA LOCAL DE USAQUEN",
+      "group": 0,
+      "valor_total": 0.0,
+      "n_contratos": 0,
+      "degree": 7
+    },
+    {
+      "id": "FONDO DE DESARROLLO LOCAL DE LA CANDELARIA",
+      "group": 0,
+      "valor_total": 0.0,
+      "n_contratos": 0,
+      "degree": 6
+    },
+    {
+      "id": "ALCALDÍA LOCAL DE BARRIOS UNIDOS",
+      "group": 0,
+      "valor_total": 0.0,
+      "n_contratos": 0,
+      "degree": 7
+    },
+    {
+      "id": "ALCALDIA LOCAL DE ENGATIVÁ",
+      "group": 0,
+      "valor_total": 0.0,
+      "n_contratos": 0,
+      "degree": 7
+    },
+    {
+      "id": "ALCALDIA LOCAL DE TEUSAQUILLO(oficial)",
+      "group": 0,
+      "valor_total": 0.0,
+      "n_contratos": 0,
+      "degree": 7
+    },
+    {
+      "id": "MINISTERIO DE EDUCACION NACIONAL (MEN)",
+      "group": 0,
+      "valor_total": 0.0,
+      "n_contratos": 0,
+      "degree": 4
+    },
+    {
+      "id": "EMPRESA DE DESARROLLO URBANO DE MEDELLIN",
+      "group": 2,
+      "valor_total": 249825295316.0,
+      "n_contratos": 68,
+      "degree": 28
+    },
+    {
+      "id": "SECRETARIA DE EDUCACION DEL DISTRITO",
+      "group": 0,
+      "valor_total": 0.0,
+      "n_contratos": 0,
+      "degree": 5
+    },
+    {
+      "id": "ALCALDIA LOCAL DE MARTIRES",
+      "group": 0,
+      "valor_total": 0.0,
+      "n_contratos": 0,
+      "degree": 7
+    },
+    {
+      "id": "DISTRITO ESPECIAL DE CIENCIA TECNOLOGIA E INNOVACION DE MEDELLIN",
+      "group": 2,
+      "valor_total": 15256115500.0,
+      "n_contratos": 0,
+      "degree": 9
+    },
+    {
+      "id": "AGENCIA DISTRITAL PARA LA EDUCACIÓN SUPERIOR, LA CIENCIA Y LA TECNOLOGÍA, ATENEA",
+      "group": 0,
+      "valor_total": 261012395474.0,
+      "n_contratos": 74,
+      "degree": 22
+    },
+    {
+      "id": "ALCALDIA LOCAL DE SUMAPAZ",
+      "group": 0,
+      "valor_total": 171718715.0,
+      "n_contratos": 0,
+      "degree": 6
+    },
+    {
+      "id": "ALCALDIA LOCAL DE FONTIBON",
+      "group": 0,
+      "valor_total": 0.0,
+      "n_contratos": 0,
+      "degree": 6
+    },
+    {
+      "id": "ALCALDIA LOCAL DE ANTONIO NARIÑO",
+      "group": 0,
+      "valor_total": 0.0,
+      "n_contratos": 0,
+      "degree": 6
+    },
+    {
+      "id": "FONDO DE DESARROLLO LOCAL DE BOSA",
+      "group": 0,
+      "valor_total": 0.0,
+      "n_contratos": 0,
+      "degree": 6
+    },
+    {
+      "id": "ALCALDIA LOCAL DE USME",
+      "group": 0,
+      "valor_total": 248096000.0,
+      "n_contratos": 0,
+      "degree": 6
+    },
+    {
+      "id": "ALCALDIA LOCAL DE TUNJUELITO",
+      "group": 0,
+      "valor_total": 0.0,
+      "n_contratos": 0,
+      "degree": 6
+    },
+    {
+      "id": "ALCALDIA LOCAL DE PUENTE ARANDA-FONDO DE DESARROLLO LOCAL",
+      "group": 0,
+      "valor_total": 0.0,
+      "n_contratos": 0,
+      "degree": 6
+    },
+    {
+      "id": "Escuela de Postgrados de Policía",
+      "group": 0,
+      "valor_total": 0.0,
+      "n_contratos": 0,
+      "degree": 4
+    },
+    {
+      "id": "ALCALDIA LOCAL RAFAEL URIBE URIBE",
+      "group": 0,
+      "valor_total": 0.0,
+      "n_contratos": 0,
+      "degree": 6
+    },
+    {
+      "id": "SENA DIRECCION GENERAL",
+      "group": 0,
+      "valor_total": 603500000.0,
+      "n_contratos": 0,
+      "degree": 4
+    },
+    {
+      "id": "ALCALDIA LOCAL DE KENNEDY",
+      "group": 0,
+      "valor_total": 0.0,
+      "n_contratos": 0,
+      "degree": 6
+    },
+    {
+      "id": "BIBLIOTECA PUBLICA PILOTO DE MEDELLIN PARA AMERICA LATINA",
+      "group": 2,
+      "valor_total": 57073254752.0,
+      "n_contratos": 0,
+      "degree": 6
+    },
+    {
+      "id": "Institución Universitaria Pascual Bravo COMPRADOR",
+      "group": 2,
+      "valor_total": 0.0,
+      "n_contratos": 0,
+      "degree": 5
+    },
+    {
+      "id": "Rama Judicial  Dirección Seccional de Administración Judicial de Medellín",
+      "group": 2,
+      "valor_total": 0.0,
+      "n_contratos": 0,
+      "degree": 4
+    },
+    {
+      "id": "PERSONERIA DISTRITAL DE MEDELLIN*",
+      "group": 2,
+      "valor_total": 0.0,
+      "n_contratos": 0,
+      "degree": 4
+    },
+    {
+      "id": "MUNICIPIO DE SABANETA",
+      "group": 2,
+      "valor_total": 2436857792.0,
+      "n_contratos": 0,
+      "degree": 5
+    },
+    {
+      "id": "CONCEJO MUNICIPAL DE MEDELLIN",
+      "group": 2,
+      "valor_total": 0.0,
+      "n_contratos": 0,
+      "degree": 6
+    },
+    {
+      "id": "MUNICIPIO DE ITAGUI",
+      "group": 2,
+      "valor_total": 150000000.0,
+      "n_contratos": 0,
+      "degree": 5
+    },
+    {
+      "id": "INSTITUTO DE DESARROLLO URBANO",
+      "group": 2,
+      "valor_total": 2102827831.0,
+      "n_contratos": 0,
+      "degree": 4
+    },
+    {
+      "id": "ALCALDIA MUNICIPAL DE PUERTO BOYACA",
+      "group": 2,
+      "valor_total": 15742443495.0,
+      "n_contratos": 0,
+      "degree": 4
+    },
+    {
+      "id": "AREA METROPOLITANA DEL VALLE DE ABURRA",
+      "group": 2,
+      "valor_total": 8218858642.0,
+      "n_contratos": 0,
+      "degree": 5
+    },
+    {
+      "id": "AGENCIA DE EDUCACIÓN POSTSECUNDARIA DE MEDELLÍN -SAPIENCIA-",
+      "group": 2,
+      "valor_total": 0.0,
+      "n_contratos": 0,
+      "degree": 5
+    },
+    {
+      "id": "INSTITUCION UNIVERSITARIA DE ENVIGADO",
+      "group": 0,
+      "valor_total": 5211990769.0,
+      "n_contratos": 0,
+      "degree": 3
+    },
+    {
+      "id": "DEPARTAMENTO DE ANTIOQUIA//",
+      "group": 2,
+      "valor_total": 1498271073.0,
+      "n_contratos": 0,
+      "degree": 3
+    },
+    {
+      "id": "ALCALDIA DE GIRARDOTA",
+      "group": 2,
+      "valor_total": 6546887847.0,
+      "n_contratos": 0,
+      "degree": 3
+    },
+    {
+      "id": "MUNICIPIO DE CALDAS ANTIOQUIA",
+      "group": 2,
+      "valor_total": 17488528457.0,
+      "n_contratos": 0,
+      "degree": 3
+    },
+    {
+      "id": "MUNICIPIO DE ENVIGADO*",
+      "group": 2,
+      "valor_total": 26355285116.0,
+      "n_contratos": 0,
+      "degree": 3
+    },
+    {
+      "id": "ESAP SEDE CENTRAL (Cuenta Oficial)",
+      "group": 2,
+      "valor_total": 13174150874.0,
+      "n_contratos": 0,
+      "degree": 3
+    },
+    {
+      "id": "TRANSMILENIO S.A.",
+      "group": 0,
+      "valor_total": 3921326588.0,
+      "n_contratos": 0,
+      "degree": 1
+    },
+    {
+      "id": "UNIDAD ADMINISTRATIVA ESPECIAL DE SERVICIOS PÚBLICOS..",
+      "group": 0,
+      "valor_total": 767839546.0,
+      "n_contratos": 0,
+      "degree": 1
+    },
+    {
+      "id": "VEEDURIA DISTRITAL",
+      "group": 0,
+      "valor_total": 0.0,
+      "n_contratos": 0,
+      "degree": 1
+    },
+    {
+      "id": "FONDO ROTATORIO DE LA POLICIA NACIONAL",
+      "group": 0,
+      "valor_total": 69109579959.0,
+      "n_contratos": 0,
+      "degree": 1
+    }
+  ],
+  "links": [
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "SECRETARÍA DISTRITAL DE CULTURA, RECREACIÓN Y DEPORTE",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "PUBBLICA S.A.S.",
+      "value": 28
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "SEGURIDAD NAPOLES LTDA.",
+      "value": 9
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "COLSUBSIDIO",
+      "value": 29
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "AIR-E S.A.S. E.S.P.",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "ESTATAL DE SEGURIDAD LTDA",
+      "value": 4
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "value": 107
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "PLAZA MAYOR MEDELLÍN S.A. - PROVEEDOR",
+      "value": 17
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "DIEPO",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "ALCALDIA DEL MUNICIPIO DE ACACIAS",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "WEXLER S.A.S",
+      "value": 29
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "SUBATOURS SAS",
+      "value": 48
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "Heimcore SAS",
+      "value": 54
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "value": 45
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "FONDO FINANCIERO DISTRITAL DE SALUD..",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "SECRETARIA DISTRITAL DE DESARROLLO ECONOMICO - ALCALDIA BOGOTÁ",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "INSTITUTO COLOMBIANO PARA LA EVALUACIÓN DE LA EDUCACIÓN - ICFES",
+      "value": 6
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "FONDO DE DESARROLLO LOCAL DE SANTA FE",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "CONTROLES EMPRESARIALES S.A.S",
+      "value": 39
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "ESU",
+      "value": 9
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "CORPORACIÓN INTERUNIVERSITARIA DE SERVICIOS- CIS PROVEEDOR",
+      "value": 6
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "ALCALDIA LOCAL DE SAN CRISTOBAL",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "FEDERACION NACIONAL DE CAFETEROS DE COLOMBIA",
+      "value": 6
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "INSTITUCIÓN UNIVERSITARIA COLEGIO MAYOR DE ANTIOQUIA",
+      "value": 7
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "SUBRED INTEGRADA DE SERVICIOS DE SALUD NORTE E.S.E. (OFICIAL)",
+      "value": 9
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "SECRETARIA DISTRITAL DE LA MUJER",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "EMTEL S.A. E.S.P.",
+      "value": 10
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "GLOBAL TECHNOLOGY SERVICES GTS SA",
+      "value": 36
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "M.S.L. DISTRIBUCIONES Y CIA S.A.S",
+      "value": 19
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "ALCALDÍA LOCAL DE SUBA",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "ASOCIACIÓN CANAL LOCAL DE TELEVISIÓN DE MEDELLIN - TELEMEDELLIN",
+      "value": 6
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "UNE EPM TELECOMUNICACIONES S.A",
+      "value": 23
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "ALCALDÍA LOCAL DE CHAPINERO - FONDO DE DESARROLLO LOCAL",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "ALCALDIA LOCAL DE USAQUEN",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "CEDENAR S.A. E.S.P.",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "EMPRESA PARA LA COMPETITIVIDAD TERRITORIAL DEL MUNICIPIO DE GIRARDOTA",
+      "value": 2
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "FONDO DE DESARROLLO LOCAL DE LA CANDELARIA",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "INSTITUCIÓN UNIVERSITARIA PASCUAL BRAVO",
+      "value": 6
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "CANAL REGIONAL DE TELEVISION S.A.S",
+      "value": 15
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "SEGURIDAD TREBOL LTDA.",
+      "value": 2
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "INFOTIC S.A",
+      "value": 16
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "ALCALDÍA LOCAL DE BARRIOS UNIDOS",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "COLSOF S.A.S",
+      "value": 29
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "DETECCION SEGURIDAD PRIVADA LIMITADA",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "INSTITUCIÓN UNIVERSITARIA ITM",
+      "value": 7
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "ALCALDIA LOCAL DE ENGATIVÁ",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "ASEAR SAS ESP",
+      "value": 9
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "ALCALDIA LOCAL DE TEUSAQUILLO(oficial)",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "FUNDACION PARA EL FOMENTO DE LA LECTURA",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "MINISTERIO DE EDUCACION NACIONAL (MEN)",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "EMPRESA DE DESARROLLO URBANO DE MEDELLIN",
+      "value": 5
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "SECRETARIA DE EDUCACION DEL DISTRITO",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "ALCALDIA LOCAL DE MARTIRES",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "DISTRITO ESPECIAL DE CIENCIA TECNOLOGIA E INNOVACION DE MEDELLIN",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "UNIVERSIDAD DE ANTIOQUIA",
+      "value": 33
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "AGENCIA DISTRITAL PARA LA EDUCACIÓN SUPERIOR, LA CIENCIA Y LA TECNOLOGÍA, ATENEA",
+      "value": 13
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "ALCALDIA LOCAL DE SUMAPAZ",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "ALCALDIA LOCAL DE FONTIBON",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "RENTING DE ANTIOQUIA",
+      "value": 6
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "ESE METROSALUD",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "AVIZOR SEGURIDAD LTDA - PROTEGE TU PATRIMONIO??",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "CORPORACIÓN DE LA INDUSTRIA AERONÁUTICA COLOMBIANA S.A -PROVEEDOR",
+      "value": 4
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "ALCALDIA LOCAL DE ANTONIO NARIÑO",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "AXA COLPATRIA SEGUROS S.A",
+      "value": 64
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "FONDO DE DESARROLLO LOCAL DE BOSA",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "HELICENTRO S.A.S.",
+      "value": 6
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "ALCALDIA LOCAL DE USME",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "ALCALDIA LOCAL DE TUNJUELITO",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "PROVISERVICIOS SA ESP",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "METROPARQUES",
+      "value": 4
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "ALCALDIA LOCAL DE PUENTE ARANDA-FONDO DE DESARROLLO LOCAL",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "Escuela de Postgrados de Policía",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "ETB SA ESP",
+      "value": 50
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "ALCALDIA LOCAL RAFAEL URIBE URIBE",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "SOLUCIONES INTEGRALES UNION SAS",
+      "value": 8
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "ALIANZA PUBLICA PARA EL DESARROLLO INTEGRAL  ALDESARROLLO - PROVEEDOR",
+      "value": 26
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "INRAVISIÓN",
+      "value": 28
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "value": 113
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "SENA DIRECCION GENERAL",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "value": 101
+    },
+    {
+      "source": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "target": "ALCALDIA LOCAL DE KENNEDY",
+      "value": 1
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "BIBLIOTECA PUBLICA PILOTO DE MEDELLIN PARA AMERICA LATINA",
+      "value": 2
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "PUBBLICA S.A.S.",
+      "value": 33
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "SEGURIDAD NAPOLES LTDA.",
+      "value": 17
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "COLSUBSIDIO",
+      "value": 46
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "Institución Universitaria Pascual Bravo COMPRADOR",
+      "value": 1
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "AIR-E S.A.S. E.S.P.",
+      "value": 1
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "ESTATAL DE SEGURIDAD LTDA",
+      "value": 9
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "value": 178
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "PLAZA MAYOR MEDELLÍN S.A. - PROVEEDOR",
+      "value": 11
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "Rama Judicial  Dirección Seccional de Administración Judicial de Medellín",
+      "value": 1
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "WEXLER S.A.S",
+      "value": 35
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "Corporacion Equidad para el desarrollo EQUIDE",
+      "value": 4
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "SUBATOURS SAS",
+      "value": 72
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "PERSONERIA DISTRITAL DE MEDELLIN*",
+      "value": 1
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "Heimcore SAS",
+      "value": 73
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "MUNICIPIO DE SABANETA",
+      "value": 1
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "value": 52
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "INSTITUTO COLOMBIANO PARA LA EVALUACIÓN DE LA EDUCACIÓN - ICFES",
+      "value": 4
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "DELTHAC 1 SEGURIDAD LTDA",
+      "value": 12
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "CONTROLES EMPRESARIALES S.A.S",
+      "value": 61
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "UNIPCOL",
+      "value": 13
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "CORPORACIÓN INTERUNIVERSITARIA DE SERVICIOS- CIS PROVEEDOR",
+      "value": 14
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "ESU",
+      "value": 9
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "FEDERACION NACIONAL DE CAFETEROS DE COLOMBIA",
+      "value": 20
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "SUBRED INTEGRADA DE SERVICIOS DE SALUD NORTE E.S.E. (OFICIAL)",
+      "value": 8
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "INSTITUCIÓN UNIVERSITARIA COLEGIO MAYOR DE ANTIOQUIA",
+      "value": 6
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "EMTEL S.A. E.S.P.",
+      "value": 15
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "GLOBAL TECHNOLOGY SERVICES GTS SA",
+      "value": 38
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "M.S.L. DISTRIBUCIONES Y CIA S.A.S",
+      "value": 20
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "EAGLE AMERICAN DE SEGURIDAD LTDA",
+      "value": 8
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "ASOCIACIÓN CANAL LOCAL DE TELEVISIÓN DE MEDELLIN - TELEMEDELLIN",
+      "value": 4
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "UNE EPM TELECOMUNICACIONES S.A",
+      "value": 46
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "CEDENAR S.A. E.S.P.",
+      "value": 3
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "EMPRESA PARA LA COMPETITIVIDAD TERRITORIAL DEL MUNICIPIO DE GIRARDOTA",
+      "value": 12
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "CONCEJO MUNICIPAL DE MEDELLIN",
+      "value": 2
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "INSTITUCIÓN UNIVERSITARIA PASCUAL BRAVO",
+      "value": 4
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "MUNICIPIO DE ITAGUI",
+      "value": 1
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "INSTITUTO DE DESARROLLO URBANO",
+      "value": 1
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "CANAL REGIONAL DE TELEVISION S.A.S",
+      "value": 14
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "SEGURIDAD TREBOL LTDA.",
+      "value": 12
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "INFOTIC S.A",
+      "value": 25
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "COLSOF S.A.S",
+      "value": 38
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "DETECCION SEGURIDAD PRIVADA LIMITADA",
+      "value": 5
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "INSTITUCIÓN UNIVERSITARIA ITM",
+      "value": 4
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "ASEAR SAS ESP",
+      "value": 27
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "FUNDACION PARA EL FOMENTO DE LA LECTURA",
+      "value": 3
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "EMPRESA DE DESARROLLO URBANO DE MEDELLIN",
+      "value": 3
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "DISTRITO ESPECIAL DE CIENCIA TECNOLOGIA E INNOVACION DE MEDELLIN",
+      "value": 2
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "UNIVERSIDAD DE ANTIOQUIA",
+      "value": 40
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "AGENCIA DISTRITAL PARA LA EDUCACIÓN SUPERIOR, LA CIENCIA Y LA TECNOLOGÍA, ATENEA",
+      "value": 16
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "ALCALDIA MUNICIPAL DE PUERTO BOYACA",
+      "value": 1
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "FONDESER",
+      "value": 2
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "RENTING DE ANTIOQUIA",
+      "value": 19
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "ESE METROSALUD",
+      "value": 2
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "AVIZOR SEGURIDAD LTDA - PROTEGE TU PATRIMONIO??",
+      "value": 14
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "CORPORACIÓN DE LA INDUSTRIA AERONÁUTICA COLOMBIANA S.A -PROVEEDOR",
+      "value": 6
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "EMPRESA DE DESARROLLO, COMPETITIVIDAD Y PRODUCTIVIDAD DE GUARNE - EMEGA",
+      "value": 1
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "AXA COLPATRIA SEGUROS S.A",
+      "value": 116
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "HELICENTRO S.A.S.",
+      "value": 8
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "PROVISERVICIOS SA ESP",
+      "value": 2
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "AREA METROPOLITANA DEL VALLE DE ABURRA",
+      "value": 1
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "METROPARQUES",
+      "value": 3
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "AGENCIA DE EDUCACIÓN POSTSECUNDARIA DE MEDELLÍN -SAPIENCIA-",
+      "value": 1
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "INSTITUCION UNIVERSITARIA DE ENVIGADO",
+      "value": 1
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "ETB SA ESP",
+      "value": 61
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "ALIANZA PUBLICA PARA EL DESARROLLO INTEGRAL  ALDESARROLLO - PROVEEDOR",
+      "value": 47
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "INRAVISIÓN",
+      "value": 30
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "SOLUCIONES INTEGRALES UNION SAS",
+      "value": 20
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "EDUR MARINILLA",
+      "value": 8
+    },
+    {
+      "source": "Aseguradora Solidaria de Colombia Entidad Cooperativa.",
+      "target": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "value": 400
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "SECRETARÍA DISTRITAL DE CULTURA, RECREACIÓN Y DEPORTE",
+      "value": 1
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "BIBLIOTECA PUBLICA PILOTO DE MEDELLIN PARA AMERICA LATINA",
+      "value": 1
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "PUBBLICA S.A.S.",
+      "value": 22
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "SEGURIDAD NAPOLES LTDA.",
+      "value": 6
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "DEPARTAMENTO DE ANTIOQUIA//",
+      "value": 1
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "COLSUBSIDIO",
+      "value": 27
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "Institución Universitaria Pascual Bravo COMPRADOR",
+      "value": 2
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "ESTATAL DE SEGURIDAD LTDA",
+      "value": 6
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "value": 82
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "PLAZA MAYOR MEDELLÍN S.A. - PROVEEDOR",
+      "value": 8
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "DIEPO",
+      "value": 1
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "ALCALDIA DEL MUNICIPIO DE ACACIAS",
+      "value": 1
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "WEXLER S.A.S",
+      "value": 18
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "Corporacion Equidad para el desarrollo EQUIDE",
+      "value": 2
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "SUBATOURS SAS",
+      "value": 39
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "Heimcore SAS",
+      "value": 54
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "MUNICIPIO DE SABANETA",
+      "value": 2
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "value": 22
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "FONDO FINANCIERO DISTRITAL DE SALUD..",
+      "value": 1
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "SECRETARIA DISTRITAL DE DESARROLLO ECONOMICO - ALCALDIA BOGOTÁ",
+      "value": 1
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "DELTHAC 1 SEGURIDAD LTDA",
+      "value": 2
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "INSTITUTO COLOMBIANO PARA LA EVALUACIÓN DE LA EDUCACIÓN - ICFES",
+      "value": 4
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "FONDO DE DESARROLLO LOCAL DE SANTA FE",
+      "value": 1
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "ALCALDIA DE GIRARDOTA",
+      "value": 1
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "CONTROLES EMPRESARIALES S.A.S",
+      "value": 30
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "ESU",
+      "value": 4
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "CORPORACIÓN INTERUNIVERSITARIA DE SERVICIOS- CIS PROVEEDOR",
+      "value": 7
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "UNIPCOL",
+      "value": 5
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "FEDERACION NACIONAL DE CAFETEROS DE COLOMBIA",
+      "value": 5
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "ALCALDIA LOCAL DE SAN CRISTOBAL",
+      "value": 1
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "INSTITUCIÓN UNIVERSITARIA COLEGIO MAYOR DE ANTIOQUIA",
+      "value": 3
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "SUBRED INTEGRADA DE SERVICIOS DE SALUD NORTE E.S.E. (OFICIAL)",
+      "value": 8
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "SECRETARIA DISTRITAL DE LA MUJER",
+      "value": 1
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "EMTEL S.A. E.S.P.",
+      "value": 8
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "GLOBAL TECHNOLOGY SERVICES GTS SA",
+      "value": 18
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "M.S.L. DISTRIBUCIONES Y CIA S.A.S",
+      "value": 15
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "EAGLE AMERICAN DE SEGURIDAD LTDA",
+      "value": 1
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "ALCALDÍA LOCAL DE SUBA",
+      "value": 1
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "UNE EPM TELECOMUNICACIONES S.A",
+      "value": 23
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "ALCALDÍA LOCAL DE CHAPINERO - FONDO DE DESARROLLO LOCAL",
+      "value": 1
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "ALCALDIA LOCAL DE USAQUEN",
+      "value": 1
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "CONCEJO MUNICIPAL DE MEDELLIN",
+      "value": 1
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "FONDO DE DESARROLLO LOCAL DE LA CANDELARIA",
+      "value": 1
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "EMPRESA PARA LA COMPETITIVIDAD TERRITORIAL DEL MUNICIPIO DE GIRARDOTA",
+      "value": 1
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "INSTITUCIÓN UNIVERSITARIA PASCUAL BRAVO",
+      "value": 2
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "MUNICIPIO DE ITAGUI",
+      "value": 1
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "SEGURIDAD TREBOL LTDA.",
+      "value": 3
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "CANAL REGIONAL DE TELEVISION S.A.S",
+      "value": 8
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "INFOTIC S.A",
+      "value": 11
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "ALCALDÍA LOCAL DE BARRIOS UNIDOS",
+      "value": 1
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "COLSOF S.A.S",
+      "value": 22
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "DETECCION SEGURIDAD PRIVADA LIMITADA",
+      "value": 2
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "INSTITUCIÓN UNIVERSITARIA ITM",
+      "value": 1
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "ALCALDIA LOCAL DE ENGATIVÁ",
+      "value": 1
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "ASEAR SAS ESP",
+      "value": 10
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "ALCALDIA LOCAL DE TEUSAQUILLO(oficial)",
+      "value": 1
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "MINISTERIO DE EDUCACION NACIONAL (MEN)",
+      "value": 1
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "SECRETARIA DE EDUCACION DEL DISTRITO",
+      "value": 1
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "ALCALDIA LOCAL DE MARTIRES",
+      "value": 1
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "DISTRITO ESPECIAL DE CIENCIA TECNOLOGIA E INNOVACION DE MEDELLIN",
+      "value": 3
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "UNIVERSIDAD DE ANTIOQUIA",
+      "value": 17
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "AGENCIA DISTRITAL PARA LA EDUCACIÓN SUPERIOR, LA CIENCIA Y LA TECNOLOGÍA, ATENEA",
+      "value": 8
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "ALCALDIA LOCAL DE SUMAPAZ",
+      "value": 1
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "ALCALDIA LOCAL DE FONTIBON",
+      "value": 1
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "RENTING DE ANTIOQUIA",
+      "value": 4
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "CORPORACIÓN DE LA INDUSTRIA AERONÁUTICA COLOMBIANA S.A -PROVEEDOR",
+      "value": 1
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "ALCALDIA LOCAL DE ANTONIO NARIÑO",
+      "value": 1
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "MUNICIPIO DE CALDAS ANTIOQUIA",
+      "value": 1
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "HELICENTRO S.A.S.",
+      "value": 3
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "FONDO DE DESARROLLO LOCAL DE BOSA",
+      "value": 1
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "ALCALDIA LOCAL DE TUNJUELITO",
+      "value": 1
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "ALCALDIA LOCAL DE USME",
+      "value": 1
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "AREA METROPOLITANA DEL VALLE DE ABURRA",
+      "value": 2
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "MUNICIPIO DE ENVIGADO*",
+      "value": 1
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "ALCALDIA LOCAL DE PUENTE ARANDA-FONDO DE DESARROLLO LOCAL",
+      "value": 1
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "ESAP SEDE CENTRAL (Cuenta Oficial)",
+      "value": 1
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "AGENCIA DE EDUCACIÓN POSTSECUNDARIA DE MEDELLÍN -SAPIENCIA-",
+      "value": 1
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "Escuela de Postgrados de Policía",
+      "value": 1
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "INSTITUCION UNIVERSITARIA DE ENVIGADO",
+      "value": 1
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "ETB SA ESP",
+      "value": 35
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "ALCALDIA LOCAL RAFAEL URIBE URIBE",
+      "value": 1
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "SOLUCIONES INTEGRALES UNION SAS",
+      "value": 5
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "ALIANZA PUBLICA PARA EL DESARROLLO INTEGRAL  ALDESARROLLO - PROVEEDOR",
+      "value": 14
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "INRAVISIÓN",
+      "value": 19
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "EDUR MARINILLA",
+      "value": 1
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "value": 107
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "SENA DIRECCION GENERAL",
+      "value": 1
+    },
+    {
+      "source": "AXA COLPATRIA SEGUROS S.A",
+      "target": "ALCALDIA LOCAL DE KENNEDY",
+      "value": 1
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "SECRETARÍA DISTRITAL DE CULTURA, RECREACIÓN Y DEPORTE",
+      "value": 1
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "AGENCIA DE DESARROLLO LOCAL DE ITAGUI",
+      "value": 1
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "PUBBLICA S.A.S.",
+      "value": 28
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "SEGURIDAD NAPOLES LTDA.",
+      "value": 11
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "COLSUBSIDIO",
+      "value": 37
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "ESTATAL DE SEGURIDAD LTDA",
+      "value": 10
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "PLAZA MAYOR MEDELLÍN S.A. - PROVEEDOR",
+      "value": 15
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "DIEPO",
+      "value": 1
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "ALCALDIA DEL MUNICIPIO DE ACACIAS",
+      "value": 1
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "WEXLER S.A.S",
+      "value": 28
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "Corporacion Equidad para el desarrollo EQUIDE",
+      "value": 3
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "SUBATOURS SAS",
+      "value": 65
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "Heimcore SAS",
+      "value": 57
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "value": 49
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "FONDO FINANCIERO DISTRITAL DE SALUD..",
+      "value": 1
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "SECRETARIA DISTRITAL DE DESARROLLO ECONOMICO - ALCALDIA BOGOTÁ",
+      "value": 1
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "DELTHAC 1 SEGURIDAD LTDA",
+      "value": 5
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "INSTITUTO COLOMBIANO PARA LA EVALUACIÓN DE LA EDUCACIÓN - ICFES",
+      "value": 7
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "FONDO DE DESARROLLO LOCAL DE SANTA FE",
+      "value": 1
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "CONTROLES EMPRESARIALES S.A.S",
+      "value": 47
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "ESU",
+      "value": 10
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "UNIPCOL",
+      "value": 4
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "CORPORACIÓN INTERUNIVERSITARIA DE SERVICIOS- CIS PROVEEDOR",
+      "value": 10
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "FEDERACION NACIONAL DE CAFETEROS DE COLOMBIA",
+      "value": 16
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "ALCALDIA LOCAL DE SAN CRISTOBAL",
+      "value": 1
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "INSTITUCIÓN UNIVERSITARIA COLEGIO MAYOR DE ANTIOQUIA",
+      "value": 11
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "SUBRED INTEGRADA DE SERVICIOS DE SALUD NORTE E.S.E. (OFICIAL)",
+      "value": 12
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "SECRETARIA DISTRITAL DE LA MUJER",
+      "value": 1
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "EMTEL S.A. E.S.P.",
+      "value": 13
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "GLOBAL TECHNOLOGY SERVICES GTS SA",
+      "value": 34
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "M.S.L. DISTRIBUCIONES Y CIA S.A.S",
+      "value": 18
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "EAGLE AMERICAN DE SEGURIDAD LTDA",
+      "value": 4
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "ASOCIACIÓN CANAL LOCAL DE TELEVISIÓN DE MEDELLIN - TELEMEDELLIN",
+      "value": 5
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "ALCALDÍA LOCAL DE SUBA",
+      "value": 1
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "UNE EPM TELECOMUNICACIONES S.A",
+      "value": 38
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "ALCALDÍA LOCAL DE CHAPINERO - FONDO DE DESARROLLO LOCAL",
+      "value": 1
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "ALCALDIA LOCAL DE USAQUEN",
+      "value": 1
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "EMPRESA PARA LA COMPETITIVIDAD TERRITORIAL DEL MUNICIPIO DE GIRARDOTA",
+      "value": 6
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "FONDO DE DESARROLLO LOCAL DE LA CANDELARIA",
+      "value": 1
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "INSTITUCIÓN UNIVERSITARIA PASCUAL BRAVO",
+      "value": 6
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "CANAL REGIONAL DE TELEVISION S.A.S",
+      "value": 15
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "SEGURIDAD TREBOL LTDA.",
+      "value": 3
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "INFOTIC S.A",
+      "value": 26
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "ALCALDÍA LOCAL DE BARRIOS UNIDOS",
+      "value": 1
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "COLSOF S.A.S",
+      "value": 33
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "DETECCION SEGURIDAD PRIVADA LIMITADA",
+      "value": 3
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "INSTITUCIÓN UNIVERSITARIA ITM",
+      "value": 8
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "ALCALDIA LOCAL DE ENGATIVÁ",
+      "value": 1
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "ASEAR SAS ESP",
+      "value": 19
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "ALCALDIA LOCAL DE TEUSAQUILLO(oficial)",
+      "value": 1
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "FUNDACION PARA EL FOMENTO DE LA LECTURA",
+      "value": 2
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "MINISTERIO DE EDUCACION NACIONAL (MEN)",
+      "value": 1
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "EMPRESA DE DESARROLLO URBANO DE MEDELLIN",
+      "value": 5
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "SECRETARIA DE EDUCACION DEL DISTRITO",
+      "value": 1
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "ALCALDIA LOCAL DE MARTIRES",
+      "value": 1
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "DISTRITO ESPECIAL DE CIENCIA TECNOLOGIA E INNOVACION DE MEDELLIN",
+      "value": 1
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "UNIVERSIDAD DE ANTIOQUIA",
+      "value": 45
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "AGENCIA DISTRITAL PARA LA EDUCACIÓN SUPERIOR, LA CIENCIA Y LA TECNOLOGÍA, ATENEA",
+      "value": 16
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "ALCALDIA LOCAL DE SUMAPAZ",
+      "value": 1
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "FONDESER",
+      "value": 2
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "RENTING DE ANTIOQUIA",
+      "value": 13
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "ALCALDIA LOCAL DE FONTIBON",
+      "value": 1
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "ESE METROSALUD",
+      "value": 2
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "AVIZOR SEGURIDAD LTDA - PROTEGE TU PATRIMONIO??",
+      "value": 3
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "CORPORACIÓN DE LA INDUSTRIA AERONÁUTICA COLOMBIANA S.A -PROVEEDOR",
+      "value": 10
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "ALCALDIA LOCAL DE ANTONIO NARIÑO",
+      "value": 1
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "FONDO DE DESARROLLO LOCAL DE BOSA",
+      "value": 1
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "HELICENTRO S.A.S.",
+      "value": 8
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "ALCALDIA LOCAL DE USME",
+      "value": 1
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "ALCALDIA LOCAL DE TUNJUELITO",
+      "value": 1
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "PROVISERVICIOS SA ESP",
+      "value": 1
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "METROPARQUES",
+      "value": 3
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "ALCALDIA LOCAL DE PUENTE ARANDA-FONDO DE DESARROLLO LOCAL",
+      "value": 1
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "Escuela de Postgrados de Policía",
+      "value": 1
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "ETB SA ESP",
+      "value": 61
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "ALCALDIA LOCAL RAFAEL URIBE URIBE",
+      "value": 1
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "SOLUCIONES INTEGRALES UNION SAS",
+      "value": 19
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "ALIANZA PUBLICA PARA EL DESARROLLO INTEGRAL  ALDESARROLLO - PROVEEDOR",
+      "value": 36
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "INRAVISIÓN",
+      "value": 31
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "EDUR MARINILLA",
+      "value": 2
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "value": 220
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "SENA DIRECCION GENERAL",
+      "value": 1
+    },
+    {
+      "source": "SERVICIOS POSTALES NACIONALES S.A.S",
+      "target": "ALCALDIA LOCAL DE KENNEDY",
+      "value": 1
+    },
+    {
+      "source": "Heimcore SAS",
+      "target": "CANAL REGIONAL DE TELEVISION S.A.S",
+      "value": 4
+    },
+    {
+      "source": "Heimcore SAS",
+      "target": "SEGURIDAD TREBOL LTDA.",
+      "value": 1
+    },
+    {
+      "source": "Heimcore SAS",
+      "target": "INFOTIC S.A",
+      "value": 10
+    },
+    {
+      "source": "Heimcore SAS",
+      "target": "PUBBLICA S.A.S.",
+      "value": 17
+    },
+    {
+      "source": "Heimcore SAS",
+      "target": "COLSOF S.A.S",
+      "value": 22
+    },
+    {
+      "source": "Heimcore SAS",
+      "target": "DETECCION SEGURIDAD PRIVADA LIMITADA",
+      "value": 1
+    },
+    {
+      "source": "Heimcore SAS",
+      "target": "SEGURIDAD NAPOLES LTDA.",
+      "value": 5
+    },
+    {
+      "source": "Heimcore SAS",
+      "target": "ASEAR SAS ESP",
+      "value": 3
+    },
+    {
+      "source": "Heimcore SAS",
+      "target": "COLSUBSIDIO",
+      "value": 18
+    },
+    {
+      "source": "Heimcore SAS",
+      "target": "AIR-E S.A.S. E.S.P.",
+      "value": 1
+    },
+    {
+      "source": "Heimcore SAS",
+      "target": "ESTATAL DE SEGURIDAD LTDA",
+      "value": 2
+    },
+    {
+      "source": "Heimcore SAS",
+      "target": "EMPRESA DE DESARROLLO URBANO DE MEDELLIN",
+      "value": 1
+    },
+    {
+      "source": "Heimcore SAS",
+      "target": "PLAZA MAYOR MEDELLÍN S.A. - PROVEEDOR",
+      "value": 7
+    },
+    {
+      "source": "Heimcore SAS",
+      "target": "AGENCIA DISTRITAL PARA LA EDUCACIÓN SUPERIOR, LA CIENCIA Y LA TECNOLOGÍA, ATENEA",
+      "value": 2
+    },
+    {
+      "source": "Heimcore SAS",
+      "target": "UNIVERSIDAD DE ANTIOQUIA",
+      "value": 8
+    },
+    {
+      "source": "Heimcore SAS",
+      "target": "WEXLER S.A.S",
+      "value": 26
+    },
+    {
+      "source": "Heimcore SAS",
+      "target": "SUBATOURS SAS",
+      "value": 37
+    },
+    {
+      "source": "Heimcore SAS",
+      "target": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "value": 17
+    },
+    {
+      "source": "Heimcore SAS",
+      "target": "RENTING DE ANTIOQUIA",
+      "value": 2
+    },
+    {
+      "source": "Heimcore SAS",
+      "target": "AVIZOR SEGURIDAD LTDA - PROTEGE TU PATRIMONIO??",
+      "value": 1
+    },
+    {
+      "source": "Heimcore SAS",
+      "target": "CORPORACIÓN DE LA INDUSTRIA AERONÁUTICA COLOMBIANA S.A -PROVEEDOR",
+      "value": 4
+    },
+    {
+      "source": "Heimcore SAS",
+      "target": "CONTROLES EMPRESARIALES S.A.S",
+      "value": 36
+    },
+    {
+      "source": "Heimcore SAS",
+      "target": "HELICENTRO S.A.S.",
+      "value": 2
+    },
+    {
+      "source": "Heimcore SAS",
+      "target": "ESU",
+      "value": 1
+    },
+    {
+      "source": "Heimcore SAS",
+      "target": "CORPORACIÓN INTERUNIVERSITARIA DE SERVICIOS- CIS PROVEEDOR",
+      "value": 1
+    },
+    {
+      "source": "Heimcore SAS",
+      "target": "FEDERACION NACIONAL DE CAFETEROS DE COLOMBIA",
+      "value": 2
+    },
+    {
+      "source": "Heimcore SAS",
+      "target": "PROVISERVICIOS SA ESP",
+      "value": 1
+    },
+    {
+      "source": "Heimcore SAS",
+      "target": "SUBRED INTEGRADA DE SERVICIOS DE SALUD NORTE E.S.E. (OFICIAL)",
+      "value": 2
+    },
+    {
+      "source": "Heimcore SAS",
+      "target": "INSTITUCIÓN UNIVERSITARIA COLEGIO MAYOR DE ANTIOQUIA",
+      "value": 2
+    },
+    {
+      "source": "Heimcore SAS",
+      "target": "EMTEL S.A. E.S.P.",
+      "value": 3
+    },
+    {
+      "source": "Heimcore SAS",
+      "target": "GLOBAL TECHNOLOGY SERVICES GTS SA",
+      "value": 30
+    },
+    {
+      "source": "Heimcore SAS",
+      "target": "M.S.L. DISTRIBUCIONES Y CIA S.A.S",
+      "value": 15
+    },
+    {
+      "source": "Heimcore SAS",
+      "target": "ETB SA ESP",
+      "value": 32
+    },
+    {
+      "source": "Heimcore SAS",
+      "target": "UNE EPM TELECOMUNICACIONES S.A",
+      "value": 17
+    },
+    {
+      "source": "Heimcore SAS",
+      "target": "INRAVISIÓN",
+      "value": 21
+    },
+    {
+      "source": "Heimcore SAS",
+      "target": "SOLUCIONES INTEGRALES UNION SAS",
+      "value": 8
+    },
+    {
+      "source": "Heimcore SAS",
+      "target": "ALIANZA PUBLICA PARA EL DESARROLLO INTEGRAL  ALDESARROLLO - PROVEEDOR",
+      "value": 6
+    },
+    {
+      "source": "Heimcore SAS",
+      "target": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "value": 70
+    },
+    {
+      "source": "Heimcore SAS",
+      "target": "CEDENAR S.A. E.S.P.",
+      "value": 1
+    },
+    {
+      "source": "Heimcore SAS",
+      "target": "EMPRESA PARA LA COMPETITIVIDAD TERRITORIAL DEL MUNICIPIO DE GIRARDOTA",
+      "value": 1
+    },
+    {
+      "source": "EMPRESA DE DESARROLLO, COMPETITIVIDAD Y PRODUCTIVIDAD DE GUARNE - EMEGA",
+      "target": "UNIVERSIDAD DE ANTIOQUIA",
+      "value": 1
+    },
+    {
+      "source": "EMPRESA DE DESARROLLO, COMPETITIVIDAD Y PRODUCTIVIDAD DE GUARNE - EMEGA",
+      "target": "UNIPCOL",
+      "value": 1
+    },
+    {
+      "source": "EMPRESA DE DESARROLLO, COMPETITIVIDAD Y PRODUCTIVIDAD DE GUARNE - EMEGA",
+      "target": "CORPORACIÓN INTERUNIVERSITARIA DE SERVICIOS- CIS PROVEEDOR",
+      "value": 1
+    },
+    {
+      "source": "EMPRESA DE DESARROLLO, COMPETITIVIDAD Y PRODUCTIVIDAD DE GUARNE - EMEGA",
+      "target": "FEDERACION NACIONAL DE CAFETEROS DE COLOMBIA",
+      "value": 1
+    },
+    {
+      "source": "EMPRESA DE DESARROLLO, COMPETITIVIDAD Y PRODUCTIVIDAD DE GUARNE - EMEGA",
+      "target": "EDUR MARINILLA",
+      "value": 1
+    },
+    {
+      "source": "ETB SA ESP",
+      "target": "CANAL REGIONAL DE TELEVISION S.A.S",
+      "value": 6
+    },
+    {
+      "source": "ETB SA ESP",
+      "target": "SEGURIDAD TREBOL LTDA.",
+      "value": 1
+    },
+    {
+      "source": "ETB SA ESP",
+      "target": "SECRETARÍA DISTRITAL DE CULTURA, RECREACIÓN Y DEPORTE",
+      "value": 1
+    },
+    {
+      "source": "ETB SA ESP",
+      "target": "INFOTIC S.A",
+      "value": 7
+    },
+    {
+      "source": "ETB SA ESP",
+      "target": "FONDO DE DESARROLLO LOCAL DE LA CANDELARIA",
+      "value": 1
+    },
+    {
+      "source": "ETB SA ESP",
+      "target": "ALCALDÍA LOCAL DE BARRIOS UNIDOS",
+      "value": 1
+    },
+    {
+      "source": "ETB SA ESP",
+      "target": "PUBBLICA S.A.S.",
+      "value": 12
+    },
+    {
+      "source": "ETB SA ESP",
+      "target": "COLSOF S.A.S",
+      "value": 14
+    },
+    {
+      "source": "ETB SA ESP",
+      "target": "DETECCION SEGURIDAD PRIVADA LIMITADA",
+      "value": 1
+    },
+    {
+      "source": "ETB SA ESP",
+      "target": "ALCALDIA LOCAL DE ENGATIVÁ",
+      "value": 1
+    },
+    {
+      "source": "ETB SA ESP",
+      "target": "SEGURIDAD NAPOLES LTDA.",
+      "value": 3
+    },
+    {
+      "source": "ETB SA ESP",
+      "target": "ASEAR SAS ESP",
+      "value": 1
+    },
+    {
+      "source": "ETB SA ESP",
+      "target": "COLSUBSIDIO",
+      "value": 17
+    },
+    {
+      "source": "ETB SA ESP",
+      "target": "ALCALDIA LOCAL DE TEUSAQUILLO(oficial)",
+      "value": 1
+    },
+    {
+      "source": "ETB SA ESP",
+      "target": "ESTATAL DE SEGURIDAD LTDA",
+      "value": 5
+    },
+    {
+      "source": "ETB SA ESP",
+      "target": "EMPRESA DE DESARROLLO URBANO DE MEDELLIN",
+      "value": 1
+    },
+    {
+      "source": "ETB SA ESP",
+      "target": "PLAZA MAYOR MEDELLÍN S.A. - PROVEEDOR",
+      "value": 2
+    },
+    {
+      "source": "ETB SA ESP",
+      "target": "ALCALDIA LOCAL DE MARTIRES",
+      "value": 1
+    },
+    {
+      "source": "ETB SA ESP",
+      "target": "UNIVERSIDAD DE ANTIOQUIA",
+      "value": 7
+    },
+    {
+      "source": "ETB SA ESP",
+      "target": "AGENCIA DISTRITAL PARA LA EDUCACIÓN SUPERIOR, LA CIENCIA Y LA TECNOLOGÍA, ATENEA",
+      "value": 11
+    },
+    {
+      "source": "ETB SA ESP",
+      "target": "ALCALDIA LOCAL DE SUMAPAZ",
+      "value": 1
+    },
+    {
+      "source": "ETB SA ESP",
+      "target": "WEXLER S.A.S",
+      "value": 16
+    },
+    {
+      "source": "ETB SA ESP",
+      "target": "SUBATOURS SAS",
+      "value": 16
+    },
+    {
+      "source": "ETB SA ESP",
+      "target": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "value": 26
+    },
+    {
+      "source": "ETB SA ESP",
+      "target": "FONDO FINANCIERO DISTRITAL DE SALUD..",
+      "value": 1
+    },
+    {
+      "source": "ETB SA ESP",
+      "target": "SECRETARIA DISTRITAL DE DESARROLLO ECONOMICO - ALCALDIA BOGOTÁ",
+      "value": 1
+    },
+    {
+      "source": "ETB SA ESP",
+      "target": "DELTHAC 1 SEGURIDAD LTDA",
+      "value": 2
+    },
+    {
+      "source": "ETB SA ESP",
+      "target": "ALCALDIA LOCAL DE FONTIBON",
+      "value": 1
+    },
+    {
+      "source": "ETB SA ESP",
+      "target": "INSTITUTO COLOMBIANO PARA LA EVALUACIÓN DE LA EDUCACIÓN - ICFES",
+      "value": 3
+    },
+    {
+      "source": "ETB SA ESP",
+      "target": "AVIZOR SEGURIDAD LTDA - PROTEGE TU PATRIMONIO??",
+      "value": 2
+    },
+    {
+      "source": "ETB SA ESP",
+      "target": "FONDO DE DESARROLLO LOCAL DE SANTA FE",
+      "value": 1
+    },
+    {
+      "source": "ETB SA ESP",
+      "target": "CORPORACIÓN DE LA INDUSTRIA AERONÁUTICA COLOMBIANA S.A -PROVEEDOR",
+      "value": 2
+    },
+    {
+      "source": "ETB SA ESP",
+      "target": "ALCALDIA LOCAL DE ANTONIO NARIÑO",
+      "value": 1
+    },
+    {
+      "source": "ETB SA ESP",
+      "target": "CONTROLES EMPRESARIALES S.A.S",
+      "value": 22
+    },
+    {
+      "source": "ETB SA ESP",
+      "target": "FONDO DE DESARROLLO LOCAL DE BOSA",
+      "value": 1
+    },
+    {
+      "source": "ETB SA ESP",
+      "target": "ALCALDIA LOCAL DE USME",
+      "value": 1
+    },
+    {
+      "source": "ETB SA ESP",
+      "target": "ALCALDIA LOCAL DE TUNJUELITO",
+      "value": 1
+    },
+    {
+      "source": "ETB SA ESP",
+      "target": "ESU",
+      "value": 1
+    },
+    {
+      "source": "ETB SA ESP",
+      "target": "ALCALDIA LOCAL DE SAN CRISTOBAL",
+      "value": 1
+    },
+    {
+      "source": "ETB SA ESP",
+      "target": "FEDERACION NACIONAL DE CAFETEROS DE COLOMBIA",
+      "value": 3
+    },
+    {
+      "source": "ETB SA ESP",
+      "target": "HELICENTRO S.A.S.",
+      "value": 2
+    },
+    {
+      "source": "ETB SA ESP",
+      "target": "SUBRED INTEGRADA DE SERVICIOS DE SALUD NORTE E.S.E. (OFICIAL)",
+      "value": 8
+    },
+    {
+      "source": "ETB SA ESP",
+      "target": "INSTITUCIÓN UNIVERSITARIA COLEGIO MAYOR DE ANTIOQUIA",
+      "value": 1
+    },
+    {
+      "source": "ETB SA ESP",
+      "target": "EMTEL S.A. E.S.P.",
+      "value": 8
+    },
+    {
+      "source": "ETB SA ESP",
+      "target": "ALCALDIA LOCAL DE PUENTE ARANDA-FONDO DE DESARROLLO LOCAL",
+      "value": 1
+    },
+    {
+      "source": "ETB SA ESP",
+      "target": "GLOBAL TECHNOLOGY SERVICES GTS SA",
+      "value": 14
+    },
+    {
+      "source": "ETB SA ESP",
+      "target": "M.S.L. DISTRIBUCIONES Y CIA S.A.S",
+      "value": 10
+    },
+    {
+      "source": "ETB SA ESP",
+      "target": "ALCALDÍA LOCAL DE SUBA",
+      "value": 1
+    },
+    {
+      "source": "ETB SA ESP",
+      "target": "ALCALDIA LOCAL RAFAEL URIBE URIBE",
+      "value": 1
+    },
+    {
+      "source": "ETB SA ESP",
+      "target": "ALIANZA PUBLICA PARA EL DESARROLLO INTEGRAL  ALDESARROLLO - PROVEEDOR",
+      "value": 17
+    },
+    {
+      "source": "ETB SA ESP",
+      "target": "UNE EPM TELECOMUNICACIONES S.A",
+      "value": 14
+    },
+    {
+      "source": "ETB SA ESP",
+      "target": "INRAVISIÓN",
+      "value": 10
+    },
+    {
+      "source": "ETB SA ESP",
+      "target": "SOLUCIONES INTEGRALES UNION SAS",
+      "value": 5
+    },
+    {
+      "source": "ETB SA ESP",
+      "target": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "value": 62
+    },
+    {
+      "source": "ETB SA ESP",
+      "target": "ALCALDÍA LOCAL DE CHAPINERO - FONDO DE DESARROLLO LOCAL",
+      "value": 1
+    },
+    {
+      "source": "ETB SA ESP",
+      "target": "ALCALDIA LOCAL DE USAQUEN",
+      "value": 1
+    },
+    {
+      "source": "ETB SA ESP",
+      "target": "ALCALDIA LOCAL DE KENNEDY",
+      "value": 1
+    },
+    {
+      "source": "SUBATOURS SAS",
+      "target": "CANAL REGIONAL DE TELEVISION S.A.S",
+      "value": 5
+    },
+    {
+      "source": "SUBATOURS SAS",
+      "target": "SEGURIDAD TREBOL LTDA.",
+      "value": 2
+    },
+    {
+      "source": "SUBATOURS SAS",
+      "target": "INFOTIC S.A",
+      "value": 9
+    },
+    {
+      "source": "SUBATOURS SAS",
+      "target": "PUBBLICA S.A.S.",
+      "value": 18
+    },
+    {
+      "source": "SUBATOURS SAS",
+      "target": "COLSOF S.A.S",
+      "value": 24
+    },
+    {
+      "source": "SUBATOURS SAS",
+      "target": "SEGURIDAD NAPOLES LTDA.",
+      "value": 5
+    },
+    {
+      "source": "SUBATOURS SAS",
+      "target": "INSTITUCIÓN UNIVERSITARIA ITM",
+      "value": 4
+    },
+    {
+      "source": "SUBATOURS SAS",
+      "target": "ASEAR SAS ESP",
+      "value": 5
+    },
+    {
+      "source": "SUBATOURS SAS",
+      "target": "COLSUBSIDIO",
+      "value": 20
+    },
+    {
+      "source": "SUBATOURS SAS",
+      "target": "FUNDACION PARA EL FOMENTO DE LA LECTURA",
+      "value": 1
+    },
+    {
+      "source": "SUBATOURS SAS",
+      "target": "ESTATAL DE SEGURIDAD LTDA",
+      "value": 4
+    },
+    {
+      "source": "SUBATOURS SAS",
+      "target": "PLAZA MAYOR MEDELLÍN S.A. - PROVEEDOR",
+      "value": 7
+    },
+    {
+      "source": "SUBATOURS SAS",
+      "target": "EMPRESA DE DESARROLLO URBANO DE MEDELLIN",
+      "value": 1
+    },
+    {
+      "source": "SUBATOURS SAS",
+      "target": "UNIVERSIDAD DE ANTIOQUIA",
+      "value": 13
+    },
+    {
+      "source": "SUBATOURS SAS",
+      "target": "WEXLER S.A.S",
+      "value": 15
+    },
+    {
+      "source": "SUBATOURS SAS",
+      "target": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "value": 11
+    },
+    {
+      "source": "SUBATOURS SAS",
+      "target": "INSTITUTO COLOMBIANO PARA LA EVALUACIÓN DE LA EDUCACIÓN - ICFES",
+      "value": 1
+    },
+    {
+      "source": "SUBATOURS SAS",
+      "target": "RENTING DE ANTIOQUIA",
+      "value": 4
+    },
+    {
+      "source": "SUBATOURS SAS",
+      "target": "ESE METROSALUD",
+      "value": 2
+    },
+    {
+      "source": "SUBATOURS SAS",
+      "target": "AVIZOR SEGURIDAD LTDA - PROTEGE TU PATRIMONIO??",
+      "value": 2
+    },
+    {
+      "source": "SUBATOURS SAS",
+      "target": "CORPORACIÓN DE LA INDUSTRIA AERONÁUTICA COLOMBIANA S.A -PROVEEDOR",
+      "value": 5
+    },
+    {
+      "source": "SUBATOURS SAS",
+      "target": "CONTROLES EMPRESARIALES S.A.S",
+      "value": 34
+    },
+    {
+      "source": "SUBATOURS SAS",
+      "target": "HELICENTRO S.A.S.",
+      "value": 7
+    },
+    {
+      "source": "SUBATOURS SAS",
+      "target": "ESU",
+      "value": 3
+    },
+    {
+      "source": "SUBATOURS SAS",
+      "target": "CORPORACIÓN INTERUNIVERSITARIA DE SERVICIOS- CIS PROVEEDOR",
+      "value": 2
+    },
+    {
+      "source": "SUBATOURS SAS",
+      "target": "FEDERACION NACIONAL DE CAFETEROS DE COLOMBIA",
+      "value": 5
+    },
+    {
+      "source": "SUBATOURS SAS",
+      "target": "INSTITUCIÓN UNIVERSITARIA COLEGIO MAYOR DE ANTIOQUIA",
+      "value": 4
+    },
+    {
+      "source": "SUBATOURS SAS",
+      "target": "SUBRED INTEGRADA DE SERVICIOS DE SALUD NORTE E.S.E. (OFICIAL)",
+      "value": 2
+    },
+    {
+      "source": "SUBATOURS SAS",
+      "target": "METROPARQUES",
+      "value": 2
+    },
+    {
+      "source": "SUBATOURS SAS",
+      "target": "EMTEL S.A. E.S.P.",
+      "value": 2
+    },
+    {
+      "source": "SUBATOURS SAS",
+      "target": "GLOBAL TECHNOLOGY SERVICES GTS SA",
+      "value": 25
+    },
+    {
+      "source": "SUBATOURS SAS",
+      "target": "M.S.L. DISTRIBUCIONES Y CIA S.A.S",
+      "value": 9
+    },
+    {
+      "source": "SUBATOURS SAS",
+      "target": "ASOCIACIÓN CANAL LOCAL DE TELEVISIÓN DE MEDELLIN - TELEMEDELLIN",
+      "value": 2
+    },
+    {
+      "source": "SUBATOURS SAS",
+      "target": "ALIANZA PUBLICA PARA EL DESARROLLO INTEGRAL  ALDESARROLLO - PROVEEDOR",
+      "value": 8
+    },
+    {
+      "source": "SUBATOURS SAS",
+      "target": "UNE EPM TELECOMUNICACIONES S.A",
+      "value": 17
+    },
+    {
+      "source": "SUBATOURS SAS",
+      "target": "INRAVISIÓN",
+      "value": 15
+    },
+    {
+      "source": "SUBATOURS SAS",
+      "target": "SOLUCIONES INTEGRALES UNION SAS",
+      "value": 16
+    },
+    {
+      "source": "SUBATOURS SAS",
+      "target": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "value": 77
+    },
+    {
+      "source": "SUBATOURS SAS",
+      "target": "INSTITUCIÓN UNIVERSITARIA PASCUAL BRAVO",
+      "value": 2
+    },
+    {
+      "source": "ALIANZA PUBLICA PARA EL DESARROLLO INTEGRAL  ALDESARROLLO - PROVEEDOR",
+      "target": "CANAL REGIONAL DE TELEVISION S.A.S",
+      "value": 4
+    },
+    {
+      "source": "ALIANZA PUBLICA PARA EL DESARROLLO INTEGRAL  ALDESARROLLO - PROVEEDOR",
+      "target": "SEGURIDAD TREBOL LTDA.",
+      "value": 1
+    },
+    {
+      "source": "ALIANZA PUBLICA PARA EL DESARROLLO INTEGRAL  ALDESARROLLO - PROVEEDOR",
+      "target": "INFOTIC S.A",
+      "value": 10
+    },
+    {
+      "source": "ALIANZA PUBLICA PARA EL DESARROLLO INTEGRAL  ALDESARROLLO - PROVEEDOR",
+      "target": "PUBBLICA S.A.S.",
+      "value": 5
+    },
+    {
+      "source": "ALIANZA PUBLICA PARA EL DESARROLLO INTEGRAL  ALDESARROLLO - PROVEEDOR",
+      "target": "COLSOF S.A.S",
+      "value": 2
+    },
+    {
+      "source": "ALIANZA PUBLICA PARA EL DESARROLLO INTEGRAL  ALDESARROLLO - PROVEEDOR",
+      "target": "DETECCION SEGURIDAD PRIVADA LIMITADA",
+      "value": 4
+    },
+    {
+      "source": "ALIANZA PUBLICA PARA EL DESARROLLO INTEGRAL  ALDESARROLLO - PROVEEDOR",
+      "target": "SEGURIDAD NAPOLES LTDA.",
+      "value": 3
+    },
+    {
+      "source": "ALIANZA PUBLICA PARA EL DESARROLLO INTEGRAL  ALDESARROLLO - PROVEEDOR",
+      "target": "ASEAR SAS ESP",
+      "value": 1
+    },
+    {
+      "source": "ALIANZA PUBLICA PARA EL DESARROLLO INTEGRAL  ALDESARROLLO - PROVEEDOR",
+      "target": "COLSUBSIDIO",
+      "value": 7
+    },
+    {
+      "source": "ALIANZA PUBLICA PARA EL DESARROLLO INTEGRAL  ALDESARROLLO - PROVEEDOR",
+      "target": "MINISTERIO DE EDUCACION NACIONAL (MEN)",
+      "value": 1
+    },
+    {
+      "source": "ALIANZA PUBLICA PARA EL DESARROLLO INTEGRAL  ALDESARROLLO - PROVEEDOR",
+      "target": "FUNDACION PARA EL FOMENTO DE LA LECTURA",
+      "value": 1
+    },
+    {
+      "source": "ALIANZA PUBLICA PARA EL DESARROLLO INTEGRAL  ALDESARROLLO - PROVEEDOR",
+      "target": "ESTATAL DE SEGURIDAD LTDA",
+      "value": 2
+    },
+    {
+      "source": "ALIANZA PUBLICA PARA EL DESARROLLO INTEGRAL  ALDESARROLLO - PROVEEDOR",
+      "target": "PLAZA MAYOR MEDELLÍN S.A. - PROVEEDOR",
+      "value": 5
+    },
+    {
+      "source": "ALIANZA PUBLICA PARA EL DESARROLLO INTEGRAL  ALDESARROLLO - PROVEEDOR",
+      "target": "EMPRESA DE DESARROLLO URBANO DE MEDELLIN",
+      "value": 1
+    },
+    {
+      "source": "ALIANZA PUBLICA PARA EL DESARROLLO INTEGRAL  ALDESARROLLO - PROVEEDOR",
+      "target": "SECRETARIA DE EDUCACION DEL DISTRITO",
+      "value": 1
+    },
+    {
+      "source": "ALIANZA PUBLICA PARA EL DESARROLLO INTEGRAL  ALDESARROLLO - PROVEEDOR",
+      "target": "DIEPO",
+      "value": 1
+    },
+    {
+      "source": "ALIANZA PUBLICA PARA EL DESARROLLO INTEGRAL  ALDESARROLLO - PROVEEDOR",
+      "target": "ALCALDIA DEL MUNICIPIO DE ACACIAS",
+      "value": 1
+    },
+    {
+      "source": "ALIANZA PUBLICA PARA EL DESARROLLO INTEGRAL  ALDESARROLLO - PROVEEDOR",
+      "target": "DISTRITO ESPECIAL DE CIENCIA TECNOLOGIA E INNOVACION DE MEDELLIN",
+      "value": 1
+    },
+    {
+      "source": "ALIANZA PUBLICA PARA EL DESARROLLO INTEGRAL  ALDESARROLLO - PROVEEDOR",
+      "target": "AGENCIA DISTRITAL PARA LA EDUCACIÓN SUPERIOR, LA CIENCIA Y LA TECNOLOGÍA, ATENEA",
+      "value": 10
+    },
+    {
+      "source": "ALIANZA PUBLICA PARA EL DESARROLLO INTEGRAL  ALDESARROLLO - PROVEEDOR",
+      "target": "UNIVERSIDAD DE ANTIOQUIA",
+      "value": 4
+    },
+    {
+      "source": "ALIANZA PUBLICA PARA EL DESARROLLO INTEGRAL  ALDESARROLLO - PROVEEDOR",
+      "target": "WEXLER S.A.S",
+      "value": 4
+    },
+    {
+      "source": "ALIANZA PUBLICA PARA EL DESARROLLO INTEGRAL  ALDESARROLLO - PROVEEDOR",
+      "target": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "value": 13
+    },
+    {
+      "source": "ALIANZA PUBLICA PARA EL DESARROLLO INTEGRAL  ALDESARROLLO - PROVEEDOR",
+      "target": "INSTITUTO COLOMBIANO PARA LA EVALUACIÓN DE LA EDUCACIÓN - ICFES",
+      "value": 2
+    },
+    {
+      "source": "ALIANZA PUBLICA PARA EL DESARROLLO INTEGRAL  ALDESARROLLO - PROVEEDOR",
+      "target": "DELTHAC 1 SEGURIDAD LTDA",
+      "value": 1
+    },
+    {
+      "source": "ALIANZA PUBLICA PARA EL DESARROLLO INTEGRAL  ALDESARROLLO - PROVEEDOR",
+      "target": "AVIZOR SEGURIDAD LTDA - PROTEGE TU PATRIMONIO??",
+      "value": 1
+    },
+    {
+      "source": "ALIANZA PUBLICA PARA EL DESARROLLO INTEGRAL  ALDESARROLLO - PROVEEDOR",
+      "target": "CORPORACIÓN DE LA INDUSTRIA AERONÁUTICA COLOMBIANA S.A -PROVEEDOR",
+      "value": 2
+    },
+    {
+      "source": "ALIANZA PUBLICA PARA EL DESARROLLO INTEGRAL  ALDESARROLLO - PROVEEDOR",
+      "target": "CONTROLES EMPRESARIALES S.A.S",
+      "value": 11
+    },
+    {
+      "source": "ALIANZA PUBLICA PARA EL DESARROLLO INTEGRAL  ALDESARROLLO - PROVEEDOR",
+      "target": "HELICENTRO S.A.S.",
+      "value": 2
+    },
+    {
+      "source": "ALIANZA PUBLICA PARA EL DESARROLLO INTEGRAL  ALDESARROLLO - PROVEEDOR",
+      "target": "ESU",
+      "value": 2
+    },
+    {
+      "source": "ALIANZA PUBLICA PARA EL DESARROLLO INTEGRAL  ALDESARROLLO - PROVEEDOR",
+      "target": "CORPORACIÓN INTERUNIVERSITARIA DE SERVICIOS- CIS PROVEEDOR",
+      "value": 2
+    },
+    {
+      "source": "ALIANZA PUBLICA PARA EL DESARROLLO INTEGRAL  ALDESARROLLO - PROVEEDOR",
+      "target": "UNIPCOL",
+      "value": 1
+    },
+    {
+      "source": "ALIANZA PUBLICA PARA EL DESARROLLO INTEGRAL  ALDESARROLLO - PROVEEDOR",
+      "target": "FEDERACION NACIONAL DE CAFETEROS DE COLOMBIA",
+      "value": 5
+    },
+    {
+      "source": "ALIANZA PUBLICA PARA EL DESARROLLO INTEGRAL  ALDESARROLLO - PROVEEDOR",
+      "target": "PROVISERVICIOS SA ESP",
+      "value": 1
+    },
+    {
+      "source": "ALIANZA PUBLICA PARA EL DESARROLLO INTEGRAL  ALDESARROLLO - PROVEEDOR",
+      "target": "SUBRED INTEGRADA DE SERVICIOS DE SALUD NORTE E.S.E. (OFICIAL)",
+      "value": 3
+    },
+    {
+      "source": "ALIANZA PUBLICA PARA EL DESARROLLO INTEGRAL  ALDESARROLLO - PROVEEDOR",
+      "target": "SECRETARIA DISTRITAL DE LA MUJER",
+      "value": 1
+    },
+    {
+      "source": "ALIANZA PUBLICA PARA EL DESARROLLO INTEGRAL  ALDESARROLLO - PROVEEDOR",
+      "target": "INSTITUCIÓN UNIVERSITARIA COLEGIO MAYOR DE ANTIOQUIA",
+      "value": 1
+    },
+    {
+      "source": "ALIANZA PUBLICA PARA EL DESARROLLO INTEGRAL  ALDESARROLLO - PROVEEDOR",
+      "target": "METROPARQUES",
+      "value": 1
+    },
+    {
+      "source": "ALIANZA PUBLICA PARA EL DESARROLLO INTEGRAL  ALDESARROLLO - PROVEEDOR",
+      "target": "EMTEL S.A. E.S.P.",
+      "value": 7
+    },
+    {
+      "source": "ALIANZA PUBLICA PARA EL DESARROLLO INTEGRAL  ALDESARROLLO - PROVEEDOR",
+      "target": "GLOBAL TECHNOLOGY SERVICES GTS SA",
+      "value": 7
+    },
+    {
+      "source": "ALIANZA PUBLICA PARA EL DESARROLLO INTEGRAL  ALDESARROLLO - PROVEEDOR",
+      "target": "M.S.L. DISTRIBUCIONES Y CIA S.A.S",
+      "value": 2
+    },
+    {
+      "source": "ALIANZA PUBLICA PARA EL DESARROLLO INTEGRAL  ALDESARROLLO - PROVEEDOR",
+      "target": "Escuela de Postgrados de Policía",
+      "value": 1
+    },
+    {
+      "source": "ALIANZA PUBLICA PARA EL DESARROLLO INTEGRAL  ALDESARROLLO - PROVEEDOR",
+      "target": "EAGLE AMERICAN DE SEGURIDAD LTDA",
+      "value": 1
+    },
+    {
+      "source": "ALIANZA PUBLICA PARA EL DESARROLLO INTEGRAL  ALDESARROLLO - PROVEEDOR",
+      "target": "ASOCIACIÓN CANAL LOCAL DE TELEVISIÓN DE MEDELLIN - TELEMEDELLIN",
+      "value": 2
+    },
+    {
+      "source": "ALIANZA PUBLICA PARA EL DESARROLLO INTEGRAL  ALDESARROLLO - PROVEEDOR",
+      "target": "INRAVISIÓN",
+      "value": 9
+    },
+    {
+      "source": "ALIANZA PUBLICA PARA EL DESARROLLO INTEGRAL  ALDESARROLLO - PROVEEDOR",
+      "target": "UNE EPM TELECOMUNICACIONES S.A",
+      "value": 9
+    },
+    {
+      "source": "ALIANZA PUBLICA PARA EL DESARROLLO INTEGRAL  ALDESARROLLO - PROVEEDOR",
+      "target": "SOLUCIONES INTEGRALES UNION SAS",
+      "value": 4
+    },
+    {
+      "source": "ALIANZA PUBLICA PARA EL DESARROLLO INTEGRAL  ALDESARROLLO - PROVEEDOR",
+      "target": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "value": 50
+    },
+    {
+      "source": "ALIANZA PUBLICA PARA EL DESARROLLO INTEGRAL  ALDESARROLLO - PROVEEDOR",
+      "target": "SENA DIRECCION GENERAL",
+      "value": 1
+    },
+    {
+      "source": "ALIANZA PUBLICA PARA EL DESARROLLO INTEGRAL  ALDESARROLLO - PROVEEDOR",
+      "target": "EMPRESA PARA LA COMPETITIVIDAD TERRITORIAL DEL MUNICIPIO DE GIRARDOTA",
+      "value": 1
+    },
+    {
+      "source": "ESU",
+      "target": "AGENCIA DE DESARROLLO LOCAL DE ITAGUI",
+      "value": 1
+    },
+    {
+      "source": "ESU",
+      "target": "INFOTIC S.A",
+      "value": 3
+    },
+    {
+      "source": "ESU",
+      "target": "BIBLIOTECA PUBLICA PILOTO DE MEDELLIN PARA AMERICA LATINA",
+      "value": 1
+    },
+    {
+      "source": "ESU",
+      "target": "SEGURIDAD NAPOLES LTDA.",
+      "value": 1
+    },
+    {
+      "source": "ESU",
+      "target": "PUBBLICA S.A.S.",
+      "value": 2
+    },
+    {
+      "source": "ESU",
+      "target": "COLSOF S.A.S",
+      "value": 2
+    },
+    {
+      "source": "ESU",
+      "target": "INSTITUCIÓN UNIVERSITARIA ITM",
+      "value": 7
+    },
+    {
+      "source": "ESU",
+      "target": "ASEAR SAS ESP",
+      "value": 7
+    },
+    {
+      "source": "ESU",
+      "target": "Institución Universitaria Pascual Bravo COMPRADOR",
+      "value": 1
+    },
+    {
+      "source": "ESU",
+      "target": "EMPRESA DE DESARROLLO URBANO DE MEDELLIN",
+      "value": 5
+    },
+    {
+      "source": "ESU",
+      "target": "PLAZA MAYOR MEDELLÍN S.A. - PROVEEDOR",
+      "value": 9
+    },
+    {
+      "source": "ESU",
+      "target": "DISTRITO ESPECIAL DE CIENCIA TECNOLOGIA E INNOVACION DE MEDELLIN",
+      "value": 1
+    },
+    {
+      "source": "ESU",
+      "target": "UNIVERSIDAD DE ANTIOQUIA",
+      "value": 12
+    },
+    {
+      "source": "ESU",
+      "target": "MUNICIPIO DE SABANETA",
+      "value": 1
+    },
+    {
+      "source": "ESU",
+      "target": "INSTITUTO COLOMBIANO PARA LA EVALUACIÓN DE LA EDUCACIÓN - ICFES",
+      "value": 1
+    },
+    {
+      "source": "ESU",
+      "target": "RENTING DE ANTIOQUIA",
+      "value": 4
+    },
+    {
+      "source": "ESU",
+      "target": "ESE METROSALUD",
+      "value": 1
+    },
+    {
+      "source": "ESU",
+      "target": "CONTROLES EMPRESARIALES S.A.S",
+      "value": 4
+    },
+    {
+      "source": "ESU",
+      "target": "HELICENTRO S.A.S.",
+      "value": 2
+    },
+    {
+      "source": "ESU",
+      "target": "CORPORACIÓN INTERUNIVERSITARIA DE SERVICIOS- CIS PROVEEDOR",
+      "value": 7
+    },
+    {
+      "source": "ESU",
+      "target": "FEDERACION NACIONAL DE CAFETEROS DE COLOMBIA",
+      "value": 1
+    },
+    {
+      "source": "ESU",
+      "target": "AREA METROPOLITANA DEL VALLE DE ABURRA",
+      "value": 1
+    },
+    {
+      "source": "ESU",
+      "target": "INSTITUCIÓN UNIVERSITARIA COLEGIO MAYOR DE ANTIOQUIA",
+      "value": 9
+    },
+    {
+      "source": "ESU",
+      "target": "METROPARQUES",
+      "value": 4
+    },
+    {
+      "source": "ESU",
+      "target": "EMTEL S.A. E.S.P.",
+      "value": 1
+    },
+    {
+      "source": "ESU",
+      "target": "INSTITUCION UNIVERSITARIA DE ENVIGADO",
+      "value": 1
+    },
+    {
+      "source": "ESU",
+      "target": "ASOCIACIÓN CANAL LOCAL DE TELEVISIÓN DE MEDELLIN - TELEMEDELLIN",
+      "value": 5
+    },
+    {
+      "source": "ESU",
+      "target": "UNE EPM TELECOMUNICACIONES S.A",
+      "value": 9
+    },
+    {
+      "source": "ESU",
+      "target": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "value": 5
+    },
+    {
+      "source": "ESU",
+      "target": "CONCEJO MUNICIPAL DE MEDELLIN",
+      "value": 1
+    },
+    {
+      "source": "ESU",
+      "target": "EMPRESA PARA LA COMPETITIVIDAD TERRITORIAL DEL MUNICIPIO DE GIRARDOTA",
+      "value": 3
+    },
+    {
+      "source": "ESU",
+      "target": "INSTITUCIÓN UNIVERSITARIA PASCUAL BRAVO",
+      "value": 5
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "PUBBLICA S.A.S.",
+      "value": 34
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "SEGURIDAD NAPOLES LTDA.",
+      "value": 22
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "TRANSMILENIO S.A.",
+      "value": 1
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "COLSUBSIDIO",
+      "value": 47
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "AIR-E S.A.S. E.S.P.",
+      "value": 1
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "ESTATAL DE SEGURIDAD LTDA",
+      "value": 9
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "PLAZA MAYOR MEDELLÍN S.A. - PROVEEDOR",
+      "value": 14
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "UNIDAD ADMINISTRATIVA ESPECIAL DE SERVICIOS PÚBLICOS..",
+      "value": 1
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "WEXLER S.A.S",
+      "value": 38
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "Corporacion Equidad para el desarrollo EQUIDE",
+      "value": 1
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "value": 52
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "FONDO FINANCIERO DISTRITAL DE SALUD..",
+      "value": 1
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "INSTITUTO COLOMBIANO PARA LA EVALUACIÓN DE LA EDUCACIÓN - ICFES",
+      "value": 8
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "DELTHAC 1 SEGURIDAD LTDA",
+      "value": 9
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "CONTROLES EMPRESARIALES S.A.S",
+      "value": 61
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "UNIPCOL",
+      "value": 2
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "CORPORACIÓN INTERUNIVERSITARIA DE SERVICIOS- CIS PROVEEDOR",
+      "value": 8
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "FEDERACION NACIONAL DE CAFETEROS DE COLOMBIA",
+      "value": 25
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "SUBRED INTEGRADA DE SERVICIOS DE SALUD NORTE E.S.E. (OFICIAL)",
+      "value": 13
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "INSTITUCIÓN UNIVERSITARIA COLEGIO MAYOR DE ANTIOQUIA",
+      "value": 5
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "EMTEL S.A. E.S.P.",
+      "value": 17
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "VEEDURIA DISTRITAL",
+      "value": 1
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "GLOBAL TECHNOLOGY SERVICES GTS SA",
+      "value": 43
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "M.S.L. DISTRIBUCIONES Y CIA S.A.S",
+      "value": 20
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "ALCALDÍA LOCAL DE SUBA",
+      "value": 1
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "ASOCIACIÓN CANAL LOCAL DE TELEVISIÓN DE MEDELLIN - TELEMEDELLIN",
+      "value": 3
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "EAGLE AMERICAN DE SEGURIDAD LTDA",
+      "value": 5
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "UNE EPM TELECOMUNICACIONES S.A",
+      "value": 39
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "ALCALDÍA LOCAL DE CHAPINERO - FONDO DE DESARROLLO LOCAL",
+      "value": 1
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "ALCALDIA LOCAL DE USAQUEN",
+      "value": 1
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "CEDENAR S.A. E.S.P.",
+      "value": 1
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "EMPRESA PARA LA COMPETITIVIDAD TERRITORIAL DEL MUNICIPIO DE GIRARDOTA",
+      "value": 1
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "INSTITUCIÓN UNIVERSITARIA PASCUAL BRAVO",
+      "value": 4
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "FONDO ROTATORIO DE LA POLICIA NACIONAL",
+      "value": 1
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "CANAL REGIONAL DE TELEVISION S.A.S",
+      "value": 13
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "SEGURIDAD TREBOL LTDA.",
+      "value": 18
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "INFOTIC S.A",
+      "value": 27
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "ALCALDÍA LOCAL DE BARRIOS UNIDOS",
+      "value": 1
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "COLSOF S.A.S",
+      "value": 41
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "DETECCION SEGURIDAD PRIVADA LIMITADA",
+      "value": 9
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "ALCALDIA LOCAL DE ENGATIVÁ",
+      "value": 1
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "INSTITUCIÓN UNIVERSITARIA ITM",
+      "value": 4
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "ASEAR SAS ESP",
+      "value": 15
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "ALCALDIA LOCAL DE TEUSAQUILLO(oficial)",
+      "value": 1
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "FUNDACION PARA EL FOMENTO DE LA LECTURA",
+      "value": 3
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "EMPRESA DE DESARROLLO URBANO DE MEDELLIN",
+      "value": 3
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "SECRETARIA DE EDUCACION DEL DISTRITO",
+      "value": 1
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "ALCALDIA LOCAL DE MARTIRES",
+      "value": 1
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "AGENCIA DISTRITAL PARA LA EDUCACIÓN SUPERIOR, LA CIENCIA Y LA TECNOLOGÍA, ATENEA",
+      "value": 20
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "UNIVERSIDAD DE ANTIOQUIA",
+      "value": 31
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "FONDESER",
+      "value": 1
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "RENTING DE ANTIOQUIA",
+      "value": 6
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "ESE METROSALUD",
+      "value": 2
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "AVIZOR SEGURIDAD LTDA - PROTEGE TU PATRIMONIO??",
+      "value": 15
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "CORPORACIÓN DE LA INDUSTRIA AERONÁUTICA COLOMBIANA S.A -PROVEEDOR",
+      "value": 6
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "HELICENTRO S.A.S.",
+      "value": 9
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "PROVISERVICIOS SA ESP",
+      "value": 3
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "METROPARQUES",
+      "value": 2
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "SOLUCIONES INTEGRALES UNION SAS",
+      "value": 20
+    },
+    {
+      "source": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+      "target": "INRAVISIÓN",
+      "value": 29
+    },
+    {
+      "source": "GLOBAL TECHNOLOGY SERVICES GTS SA",
+      "target": "CANAL REGIONAL DE TELEVISION S.A.S",
+      "value": 7
+    },
+    {
+      "source": "GLOBAL TECHNOLOGY SERVICES GTS SA",
+      "target": "SEGURIDAD TREBOL LTDA.",
+      "value": 1
+    },
+    {
+      "source": "GLOBAL TECHNOLOGY SERVICES GTS SA",
+      "target": "INFOTIC S.A",
+      "value": 5
+    },
+    {
+      "source": "GLOBAL TECHNOLOGY SERVICES GTS SA",
+      "target": "PUBBLICA S.A.S.",
+      "value": 15
+    },
+    {
+      "source": "GLOBAL TECHNOLOGY SERVICES GTS SA",
+      "target": "COLSOF S.A.S",
+      "value": 19
+    },
+    {
+      "source": "GLOBAL TECHNOLOGY SERVICES GTS SA",
+      "target": "SEGURIDAD NAPOLES LTDA.",
+      "value": 3
+    },
+    {
+      "source": "GLOBAL TECHNOLOGY SERVICES GTS SA",
+      "target": "ASEAR SAS ESP",
+      "value": 2
+    },
+    {
+      "source": "GLOBAL TECHNOLOGY SERVICES GTS SA",
+      "target": "COLSUBSIDIO",
+      "value": 12
+    },
+    {
+      "source": "GLOBAL TECHNOLOGY SERVICES GTS SA",
+      "target": "FUNDACION PARA EL FOMENTO DE LA LECTURA",
+      "value": 2
+    },
+    {
+      "source": "GLOBAL TECHNOLOGY SERVICES GTS SA",
+      "target": "AIR-E S.A.S. E.S.P.",
+      "value": 1
+    },
+    {
+      "source": "GLOBAL TECHNOLOGY SERVICES GTS SA",
+      "target": "PLAZA MAYOR MEDELLÍN S.A. - PROVEEDOR",
+      "value": 4
+    },
+    {
+      "source": "GLOBAL TECHNOLOGY SERVICES GTS SA",
+      "target": "EMPRESA DE DESARROLLO URBANO DE MEDELLIN",
+      "value": 1
+    },
+    {
+      "source": "GLOBAL TECHNOLOGY SERVICES GTS SA",
+      "target": "AGENCIA DISTRITAL PARA LA EDUCACIÓN SUPERIOR, LA CIENCIA Y LA TECNOLOGÍA, ATENEA",
+      "value": 2
+    },
+    {
+      "source": "GLOBAL TECHNOLOGY SERVICES GTS SA",
+      "target": "UNIVERSIDAD DE ANTIOQUIA",
+      "value": 5
+    },
+    {
+      "source": "GLOBAL TECHNOLOGY SERVICES GTS SA",
+      "target": "WEXLER S.A.S",
+      "value": 12
+    },
+    {
+      "source": "GLOBAL TECHNOLOGY SERVICES GTS SA",
+      "target": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "value": 13
+    },
+    {
+      "source": "GLOBAL TECHNOLOGY SERVICES GTS SA",
+      "target": "INSTITUTO COLOMBIANO PARA LA EVALUACIÓN DE LA EDUCACIÓN - ICFES",
+      "value": 1
+    },
+    {
+      "source": "GLOBAL TECHNOLOGY SERVICES GTS SA",
+      "target": "RENTING DE ANTIOQUIA",
+      "value": 1
+    },
+    {
+      "source": "GLOBAL TECHNOLOGY SERVICES GTS SA",
+      "target": "CORPORACIÓN DE LA INDUSTRIA AERONÁUTICA COLOMBIANA S.A -PROVEEDOR",
+      "value": 4
+    },
+    {
+      "source": "GLOBAL TECHNOLOGY SERVICES GTS SA",
+      "target": "CONTROLES EMPRESARIALES S.A.S",
+      "value": 21
+    },
+    {
+      "source": "GLOBAL TECHNOLOGY SERVICES GTS SA",
+      "target": "HELICENTRO S.A.S.",
+      "value": 3
+    },
+    {
+      "source": "GLOBAL TECHNOLOGY SERVICES GTS SA",
+      "target": "FEDERACION NACIONAL DE CAFETEROS DE COLOMBIA",
+      "value": 2
+    },
+    {
+      "source": "GLOBAL TECHNOLOGY SERVICES GTS SA",
+      "target": "PROVISERVICIOS SA ESP",
+      "value": 1
+    },
+    {
+      "source": "GLOBAL TECHNOLOGY SERVICES GTS SA",
+      "target": "SUBRED INTEGRADA DE SERVICIOS DE SALUD NORTE E.S.E. (OFICIAL)",
+      "value": 3
+    },
+    {
+      "source": "GLOBAL TECHNOLOGY SERVICES GTS SA",
+      "target": "EMTEL S.A. E.S.P.",
+      "value": 3
+    },
+    {
+      "source": "GLOBAL TECHNOLOGY SERVICES GTS SA",
+      "target": "M.S.L. DISTRIBUCIONES Y CIA S.A.S",
+      "value": 8
+    },
+    {
+      "source": "GLOBAL TECHNOLOGY SERVICES GTS SA",
+      "target": "INRAVISIÓN",
+      "value": 16
+    },
+    {
+      "source": "GLOBAL TECHNOLOGY SERVICES GTS SA",
+      "target": "SOLUCIONES INTEGRALES UNION SAS",
+      "value": 7
+    },
+    {
+      "source": "GLOBAL TECHNOLOGY SERVICES GTS SA",
+      "target": "UNE EPM TELECOMUNICACIONES S.A",
+      "value": 9
+    },
+    {
+      "source": "GLOBAL TECHNOLOGY SERVICES GTS SA",
+      "target": "CEDENAR S.A. E.S.P.",
+      "value": 1
+    },
+    {
+      "source": "ASEAR SAS ESP",
+      "target": "INFOTIC S.A",
+      "value": 1
+    },
+    {
+      "source": "ASEAR SAS ESP",
+      "target": "BIBLIOTECA PUBLICA PILOTO DE MEDELLIN PARA AMERICA LATINA",
+      "value": 1
+    },
+    {
+      "source": "ASEAR SAS ESP",
+      "target": "SEGURIDAD NAPOLES LTDA.",
+      "value": 2
+    },
+    {
+      "source": "ASEAR SAS ESP",
+      "target": "COLSOF S.A.S",
+      "value": 2
+    },
+    {
+      "source": "ASEAR SAS ESP",
+      "target": "INSTITUCIÓN UNIVERSITARIA ITM",
+      "value": 5
+    },
+    {
+      "source": "ASEAR SAS ESP",
+      "target": "DEPARTAMENTO DE ANTIOQUIA//",
+      "value": 1
+    },
+    {
+      "source": "ASEAR SAS ESP",
+      "target": "COLSUBSIDIO",
+      "value": 3
+    },
+    {
+      "source": "ASEAR SAS ESP",
+      "target": "Institución Universitaria Pascual Bravo COMPRADOR",
+      "value": 1
+    },
+    {
+      "source": "ASEAR SAS ESP",
+      "target": "ESTATAL DE SEGURIDAD LTDA",
+      "value": 1
+    },
+    {
+      "source": "ASEAR SAS ESP",
+      "target": "PLAZA MAYOR MEDELLÍN S.A. - PROVEEDOR",
+      "value": 3
+    },
+    {
+      "source": "ASEAR SAS ESP",
+      "target": "EMPRESA DE DESARROLLO URBANO DE MEDELLIN",
+      "value": 3
+    },
+    {
+      "source": "ASEAR SAS ESP",
+      "target": "Rama Judicial  Dirección Seccional de Administración Judicial de Medellín",
+      "value": 1
+    },
+    {
+      "source": "ASEAR SAS ESP",
+      "target": "DISTRITO ESPECIAL DE CIENCIA TECNOLOGIA E INNOVACION DE MEDELLIN",
+      "value": 2
+    },
+    {
+      "source": "ASEAR SAS ESP",
+      "target": "UNIVERSIDAD DE ANTIOQUIA",
+      "value": 11
+    },
+    {
+      "source": "ASEAR SAS ESP",
+      "target": "WEXLER S.A.S",
+      "value": 1
+    },
+    {
+      "source": "ASEAR SAS ESP",
+      "target": "PERSONERIA DISTRITAL DE MEDELLIN*",
+      "value": 1
+    },
+    {
+      "source": "ASEAR SAS ESP",
+      "target": "MUNICIPIO DE SABANETA",
+      "value": 1
+    },
+    {
+      "source": "ASEAR SAS ESP",
+      "target": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "value": 2
+    },
+    {
+      "source": "ASEAR SAS ESP",
+      "target": "ALCALDIA MUNICIPAL DE PUERTO BOYACA",
+      "value": 1
+    },
+    {
+      "source": "ASEAR SAS ESP",
+      "target": "RENTING DE ANTIOQUIA",
+      "value": 4
+    },
+    {
+      "source": "ASEAR SAS ESP",
+      "target": "ESE METROSALUD",
+      "value": 1
+    },
+    {
+      "source": "ASEAR SAS ESP",
+      "target": "ALCALDIA DE GIRARDOTA",
+      "value": 1
+    },
+    {
+      "source": "ASEAR SAS ESP",
+      "target": "CONTROLES EMPRESARIALES S.A.S",
+      "value": 7
+    },
+    {
+      "source": "ASEAR SAS ESP",
+      "target": "MUNICIPIO DE CALDAS ANTIOQUIA",
+      "value": 1
+    },
+    {
+      "source": "ASEAR SAS ESP",
+      "target": "HELICENTRO S.A.S.",
+      "value": 1
+    },
+    {
+      "source": "ASEAR SAS ESP",
+      "target": "CORPORACIÓN INTERUNIVERSITARIA DE SERVICIOS- CIS PROVEEDOR",
+      "value": 8
+    },
+    {
+      "source": "ASEAR SAS ESP",
+      "target": "UNIPCOL",
+      "value": 4
+    },
+    {
+      "source": "ASEAR SAS ESP",
+      "target": "FEDERACION NACIONAL DE CAFETEROS DE COLOMBIA",
+      "value": 2
+    },
+    {
+      "source": "ASEAR SAS ESP",
+      "target": "AREA METROPOLITANA DEL VALLE DE ABURRA",
+      "value": 1
+    },
+    {
+      "source": "ASEAR SAS ESP",
+      "target": "INSTITUCIÓN UNIVERSITARIA COLEGIO MAYOR DE ANTIOQUIA",
+      "value": 8
+    },
+    {
+      "source": "ASEAR SAS ESP",
+      "target": "MUNICIPIO DE ENVIGADO*",
+      "value": 1
+    },
+    {
+      "source": "ASEAR SAS ESP",
+      "target": "METROPARQUES",
+      "value": 4
+    },
+    {
+      "source": "ASEAR SAS ESP",
+      "target": "EMTEL S.A. E.S.P.",
+      "value": 1
+    },
+    {
+      "source": "ASEAR SAS ESP",
+      "target": "ESAP SEDE CENTRAL (Cuenta Oficial)",
+      "value": 1
+    },
+    {
+      "source": "ASEAR SAS ESP",
+      "target": "M.S.L. DISTRIBUCIONES Y CIA S.A.S",
+      "value": 1
+    },
+    {
+      "source": "ASEAR SAS ESP",
+      "target": "AGENCIA DE EDUCACIÓN POSTSECUNDARIA DE MEDELLÍN -SAPIENCIA-",
+      "value": 2
+    },
+    {
+      "source": "ASEAR SAS ESP",
+      "target": "EAGLE AMERICAN DE SEGURIDAD LTDA",
+      "value": 1
+    },
+    {
+      "source": "ASEAR SAS ESP",
+      "target": "ASOCIACIÓN CANAL LOCAL DE TELEVISIÓN DE MEDELLIN - TELEMEDELLIN",
+      "value": 4
+    },
+    {
+      "source": "ASEAR SAS ESP",
+      "target": "UNE EPM TELECOMUNICACIONES S.A",
+      "value": 13
+    },
+    {
+      "source": "ASEAR SAS ESP",
+      "target": "SOLUCIONES INTEGRALES UNION SAS",
+      "value": 1
+    },
+    {
+      "source": "ASEAR SAS ESP",
+      "target": "EMPRESA PARA LA COMPETITIVIDAD TERRITORIAL DEL MUNICIPIO DE GIRARDOTA",
+      "value": 6
+    },
+    {
+      "source": "ASEAR SAS ESP",
+      "target": "CONCEJO MUNICIPAL DE MEDELLIN",
+      "value": 1
+    },
+    {
+      "source": "ASEAR SAS ESP",
+      "target": "INSTITUCIÓN UNIVERSITARIA PASCUAL BRAVO",
+      "value": 3
+    },
+    {
+      "source": "ASEAR SAS ESP",
+      "target": "MUNICIPIO DE ITAGUI",
+      "value": 2
+    },
+    {
+      "source": "ASEAR SAS ESP",
+      "target": "INSTITUTO DE DESARROLLO URBANO",
+      "value": 1
+    },
+    {
+      "source": "INFOTIC S.A",
+      "target": "CANAL REGIONAL DE TELEVISION S.A.S",
+      "value": 4
+    },
+    {
+      "source": "INFOTIC S.A",
+      "target": "SEGURIDAD TREBOL LTDA.",
+      "value": 1
+    },
+    {
+      "source": "INFOTIC S.A",
+      "target": "SEGURIDAD NAPOLES LTDA.",
+      "value": 1
+    },
+    {
+      "source": "INFOTIC S.A",
+      "target": "COLSOF S.A.S",
+      "value": 5
+    },
+    {
+      "source": "INFOTIC S.A",
+      "target": "DETECCION SEGURIDAD PRIVADA LIMITADA",
+      "value": 2
+    },
+    {
+      "source": "INFOTIC S.A",
+      "target": "INSTITUCIÓN UNIVERSITARIA ITM",
+      "value": 2
+    },
+    {
+      "source": "INFOTIC S.A",
+      "target": "PUBBLICA S.A.S.",
+      "value": 2
+    },
+    {
+      "source": "INFOTIC S.A",
+      "target": "COLSUBSIDIO",
+      "value": 10
+    },
+    {
+      "source": "INFOTIC S.A",
+      "target": "FUNDACION PARA EL FOMENTO DE LA LECTURA",
+      "value": 1
+    },
+    {
+      "source": "INFOTIC S.A",
+      "target": "AIR-E S.A.S. E.S.P.",
+      "value": 1
+    },
+    {
+      "source": "INFOTIC S.A",
+      "target": "PLAZA MAYOR MEDELLÍN S.A. - PROVEEDOR",
+      "value": 6
+    },
+    {
+      "source": "INFOTIC S.A",
+      "target": "UNIVERSIDAD DE ANTIOQUIA",
+      "value": 6
+    },
+    {
+      "source": "INFOTIC S.A",
+      "target": "AGENCIA DISTRITAL PARA LA EDUCACIÓN SUPERIOR, LA CIENCIA Y LA TECNOLOGÍA, ATENEA",
+      "value": 1
+    },
+    {
+      "source": "INFOTIC S.A",
+      "target": "WEXLER S.A.S",
+      "value": 4
+    },
+    {
+      "source": "INFOTIC S.A",
+      "target": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "value": 7
+    },
+    {
+      "source": "INFOTIC S.A",
+      "target": "INSTITUTO COLOMBIANO PARA LA EVALUACIÓN DE LA EDUCACIÓN - ICFES",
+      "value": 2
+    },
+    {
+      "source": "INFOTIC S.A",
+      "target": "DELTHAC 1 SEGURIDAD LTDA",
+      "value": 2
+    },
+    {
+      "source": "INFOTIC S.A",
+      "target": "CONTROLES EMPRESARIALES S.A.S",
+      "value": 7
+    },
+    {
+      "source": "INFOTIC S.A",
+      "target": "CORPORACIÓN INTERUNIVERSITARIA DE SERVICIOS- CIS PROVEEDOR",
+      "value": 2
+    },
+    {
+      "source": "INFOTIC S.A",
+      "target": "UNIPCOL",
+      "value": 1
+    },
+    {
+      "source": "INFOTIC S.A",
+      "target": "FEDERACION NACIONAL DE CAFETEROS DE COLOMBIA",
+      "value": 3
+    },
+    {
+      "source": "INFOTIC S.A",
+      "target": "PROVISERVICIOS SA ESP",
+      "value": 1
+    },
+    {
+      "source": "INFOTIC S.A",
+      "target": "INSTITUCIÓN UNIVERSITARIA COLEGIO MAYOR DE ANTIOQUIA",
+      "value": 1
+    },
+    {
+      "source": "INFOTIC S.A",
+      "target": "METROPARQUES",
+      "value": 1
+    },
+    {
+      "source": "INFOTIC S.A",
+      "target": "EMTEL S.A. E.S.P.",
+      "value": 3
+    },
+    {
+      "source": "INFOTIC S.A",
+      "target": "M.S.L. DISTRIBUCIONES Y CIA S.A.S",
+      "value": 6
+    },
+    {
+      "source": "INFOTIC S.A",
+      "target": "EAGLE AMERICAN DE SEGURIDAD LTDA",
+      "value": 2
+    },
+    {
+      "source": "INFOTIC S.A",
+      "target": "ASOCIACIÓN CANAL LOCAL DE TELEVISIÓN DE MEDELLIN - TELEMEDELLIN",
+      "value": 1
+    },
+    {
+      "source": "INFOTIC S.A",
+      "target": "UNE EPM TELECOMUNICACIONES S.A",
+      "value": 3
+    },
+    {
+      "source": "INFOTIC S.A",
+      "target": "SOLUCIONES INTEGRALES UNION SAS",
+      "value": 3
+    },
+    {
+      "source": "INFOTIC S.A",
+      "target": "INRAVISIÓN",
+      "value": 7
+    },
+    {
+      "source": "INFOTIC S.A",
+      "target": "CEDENAR S.A. E.S.P.",
+      "value": 1
+    },
+    {
+      "source": "INFOTIC S.A",
+      "target": "INSTITUCIÓN UNIVERSITARIA PASCUAL BRAVO",
+      "value": 1
+    },
+    {
+      "source": "SEGURIDAD NAPOLES LTDA.",
+      "target": "PUBBLICA S.A.S.",
+      "value": 1
+    },
+    {
+      "source": "SEGURIDAD NAPOLES LTDA.",
+      "target": "COLSOF S.A.S",
+      "value": 4
+    },
+    {
+      "source": "SEGURIDAD NAPOLES LTDA.",
+      "target": "INSTITUCIÓN UNIVERSITARIA ITM",
+      "value": 1
+    },
+    {
+      "source": "SEGURIDAD NAPOLES LTDA.",
+      "target": "DETECCION SEGURIDAD PRIVADA LIMITADA",
+      "value": 1
+    },
+    {
+      "source": "SEGURIDAD NAPOLES LTDA.",
+      "target": "COLSUBSIDIO",
+      "value": 1
+    },
+    {
+      "source": "SEGURIDAD NAPOLES LTDA.",
+      "target": "ESTATAL DE SEGURIDAD LTDA",
+      "value": 1
+    },
+    {
+      "source": "SEGURIDAD NAPOLES LTDA.",
+      "target": "PLAZA MAYOR MEDELLÍN S.A. - PROVEEDOR",
+      "value": 1
+    },
+    {
+      "source": "SEGURIDAD NAPOLES LTDA.",
+      "target": "UNIVERSIDAD DE ANTIOQUIA",
+      "value": 2
+    },
+    {
+      "source": "SEGURIDAD NAPOLES LTDA.",
+      "target": "AGENCIA DISTRITAL PARA LA EDUCACIÓN SUPERIOR, LA CIENCIA Y LA TECNOLOGÍA, ATENEA",
+      "value": 2
+    },
+    {
+      "source": "SEGURIDAD NAPOLES LTDA.",
+      "target": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "value": 4
+    },
+    {
+      "source": "SEGURIDAD NAPOLES LTDA.",
+      "target": "DELTHAC 1 SEGURIDAD LTDA",
+      "value": 2
+    },
+    {
+      "source": "SEGURIDAD NAPOLES LTDA.",
+      "target": "RENTING DE ANTIOQUIA",
+      "value": 2
+    },
+    {
+      "source": "SEGURIDAD NAPOLES LTDA.",
+      "target": "AVIZOR SEGURIDAD LTDA - PROTEGE TU PATRIMONIO??",
+      "value": 1
+    },
+    {
+      "source": "SEGURIDAD NAPOLES LTDA.",
+      "target": "CORPORACIÓN DE LA INDUSTRIA AERONÁUTICA COLOMBIANA S.A -PROVEEDOR",
+      "value": 1
+    },
+    {
+      "source": "SEGURIDAD NAPOLES LTDA.",
+      "target": "CONTROLES EMPRESARIALES S.A.S",
+      "value": 3
+    },
+    {
+      "source": "SEGURIDAD NAPOLES LTDA.",
+      "target": "CORPORACIÓN INTERUNIVERSITARIA DE SERVICIOS- CIS PROVEEDOR",
+      "value": 1
+    },
+    {
+      "source": "SEGURIDAD NAPOLES LTDA.",
+      "target": "FEDERACION NACIONAL DE CAFETEROS DE COLOMBIA",
+      "value": 2
+    },
+    {
+      "source": "SEGURIDAD NAPOLES LTDA.",
+      "target": "INSTITUCIÓN UNIVERSITARIA COLEGIO MAYOR DE ANTIOQUIA",
+      "value": 1
+    },
+    {
+      "source": "SEGURIDAD NAPOLES LTDA.",
+      "target": "M.S.L. DISTRIBUCIONES Y CIA S.A.S",
+      "value": 1
+    },
+    {
+      "source": "SEGURIDAD NAPOLES LTDA.",
+      "target": "UNE EPM TELECOMUNICACIONES S.A",
+      "value": 6
+    },
+    {
+      "source": "SEGURIDAD NAPOLES LTDA.",
+      "target": "INRAVISIÓN",
+      "value": 3
+    },
+    {
+      "source": "SEGURIDAD NAPOLES LTDA.",
+      "target": "EMPRESA PARA LA COMPETITIVIDAD TERRITORIAL DEL MUNICIPIO DE GIRARDOTA",
+      "value": 1
+    },
+    {
+      "source": "COLSOF S.A.S",
+      "target": "CANAL REGIONAL DE TELEVISION S.A.S",
+      "value": 5
+    },
+    {
+      "source": "COLSOF S.A.S",
+      "target": "PUBBLICA S.A.S.",
+      "value": 11
+    },
+    {
+      "source": "COLSOF S.A.S",
+      "target": "INSTITUCIÓN UNIVERSITARIA ITM",
+      "value": 3
+    },
+    {
+      "source": "COLSOF S.A.S",
+      "target": "COLSUBSIDIO",
+      "value": 13
+    },
+    {
+      "source": "COLSOF S.A.S",
+      "target": "FUNDACION PARA EL FOMENTO DE LA LECTURA",
+      "value": 1
+    },
+    {
+      "source": "COLSOF S.A.S",
+      "target": "PLAZA MAYOR MEDELLÍN S.A. - PROVEEDOR",
+      "value": 5
+    },
+    {
+      "source": "COLSOF S.A.S",
+      "target": "EMPRESA DE DESARROLLO URBANO DE MEDELLIN",
+      "value": 1
+    },
+    {
+      "source": "COLSOF S.A.S",
+      "target": "UNIVERSIDAD DE ANTIOQUIA",
+      "value": 8
+    },
+    {
+      "source": "COLSOF S.A.S",
+      "target": "WEXLER S.A.S",
+      "value": 12
+    },
+    {
+      "source": "COLSOF S.A.S",
+      "target": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "value": 7
+    },
+    {
+      "source": "COLSOF S.A.S",
+      "target": "INSTITUTO COLOMBIANO PARA LA EVALUACIÓN DE LA EDUCACIÓN - ICFES",
+      "value": 2
+    },
+    {
+      "source": "COLSOF S.A.S",
+      "target": "RENTING DE ANTIOQUIA",
+      "value": 1
+    },
+    {
+      "source": "COLSOF S.A.S",
+      "target": "ESE METROSALUD",
+      "value": 1
+    },
+    {
+      "source": "COLSOF S.A.S",
+      "target": "CORPORACIÓN DE LA INDUSTRIA AERONÁUTICA COLOMBIANA S.A -PROVEEDOR",
+      "value": 3
+    },
+    {
+      "source": "COLSOF S.A.S",
+      "target": "CONTROLES EMPRESARIALES S.A.S",
+      "value": 24
+    },
+    {
+      "source": "COLSOF S.A.S",
+      "target": "HELICENTRO S.A.S.",
+      "value": 4
+    },
+    {
+      "source": "COLSOF S.A.S",
+      "target": "CORPORACIÓN INTERUNIVERSITARIA DE SERVICIOS- CIS PROVEEDOR",
+      "value": 2
+    },
+    {
+      "source": "COLSOF S.A.S",
+      "target": "FEDERACION NACIONAL DE CAFETEROS DE COLOMBIA",
+      "value": 1
+    },
+    {
+      "source": "COLSOF S.A.S",
+      "target": "SUBRED INTEGRADA DE SERVICIOS DE SALUD NORTE E.S.E. (OFICIAL)",
+      "value": 1
+    },
+    {
+      "source": "COLSOF S.A.S",
+      "target": "INSTITUCIÓN UNIVERSITARIA COLEGIO MAYOR DE ANTIOQUIA",
+      "value": 2
+    },
+    {
+      "source": "COLSOF S.A.S",
+      "target": "METROPARQUES",
+      "value": 2
+    },
+    {
+      "source": "COLSOF S.A.S",
+      "target": "EMTEL S.A. E.S.P.",
+      "value": 2
+    },
+    {
+      "source": "COLSOF S.A.S",
+      "target": "M.S.L. DISTRIBUCIONES Y CIA S.A.S",
+      "value": 13
+    },
+    {
+      "source": "COLSOF S.A.S",
+      "target": "ASOCIACIÓN CANAL LOCAL DE TELEVISIÓN DE MEDELLIN - TELEMEDELLIN",
+      "value": 2
+    },
+    {
+      "source": "COLSOF S.A.S",
+      "target": "UNE EPM TELECOMUNICACIONES S.A",
+      "value": 8
+    },
+    {
+      "source": "COLSOF S.A.S",
+      "target": "INRAVISIÓN",
+      "value": 16
+    },
+    {
+      "source": "COLSOF S.A.S",
+      "target": "SOLUCIONES INTEGRALES UNION SAS",
+      "value": 5
+    },
+    {
+      "source": "COLSOF S.A.S",
+      "target": "INSTITUCIÓN UNIVERSITARIA PASCUAL BRAVO",
+      "value": 3
+    },
+    {
+      "source": "CORPORACIÓN DE LA INDUSTRIA AERONÁUTICA COLOMBIANA S.A -PROVEEDOR",
+      "target": "CANAL REGIONAL DE TELEVISION S.A.S",
+      "value": 1
+    },
+    {
+      "source": "CORPORACIÓN DE LA INDUSTRIA AERONÁUTICA COLOMBIANA S.A -PROVEEDOR",
+      "target": "CONTROLES EMPRESARIALES S.A.S",
+      "value": 4
+    },
+    {
+      "source": "CORPORACIÓN DE LA INDUSTRIA AERONÁUTICA COLOMBIANA S.A -PROVEEDOR",
+      "target": "HELICENTRO S.A.S.",
+      "value": 7
+    },
+    {
+      "source": "CORPORACIÓN DE LA INDUSTRIA AERONÁUTICA COLOMBIANA S.A -PROVEEDOR",
+      "target": "PUBBLICA S.A.S.",
+      "value": 2
+    },
+    {
+      "source": "CORPORACIÓN DE LA INDUSTRIA AERONÁUTICA COLOMBIANA S.A -PROVEEDOR",
+      "target": "FEDERACION NACIONAL DE CAFETEROS DE COLOMBIA",
+      "value": 1
+    },
+    {
+      "source": "CORPORACIÓN DE LA INDUSTRIA AERONÁUTICA COLOMBIANA S.A -PROVEEDOR",
+      "target": "COLSUBSIDIO",
+      "value": 1
+    },
+    {
+      "source": "CORPORACIÓN DE LA INDUSTRIA AERONÁUTICA COLOMBIANA S.A -PROVEEDOR",
+      "target": "SUBRED INTEGRADA DE SERVICIOS DE SALUD NORTE E.S.E. (OFICIAL)",
+      "value": 1
+    },
+    {
+      "source": "CORPORACIÓN DE LA INDUSTRIA AERONÁUTICA COLOMBIANA S.A -PROVEEDOR",
+      "target": "ESTATAL DE SEGURIDAD LTDA",
+      "value": 1
+    },
+    {
+      "source": "CORPORACIÓN DE LA INDUSTRIA AERONÁUTICA COLOMBIANA S.A -PROVEEDOR",
+      "target": "PLAZA MAYOR MEDELLÍN S.A. - PROVEEDOR",
+      "value": 1
+    },
+    {
+      "source": "CORPORACIÓN DE LA INDUSTRIA AERONÁUTICA COLOMBIANA S.A -PROVEEDOR",
+      "target": "WEXLER S.A.S",
+      "value": 3
+    },
+    {
+      "source": "CORPORACIÓN DE LA INDUSTRIA AERONÁUTICA COLOMBIANA S.A -PROVEEDOR",
+      "target": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "value": 5
+    },
+    {
+      "source": "CORPORACIÓN DE LA INDUSTRIA AERONÁUTICA COLOMBIANA S.A -PROVEEDOR",
+      "target": "INRAVISIÓN",
+      "value": 1
+    },
+    {
+      "source": "CORPORACIÓN DE LA INDUSTRIA AERONÁUTICA COLOMBIANA S.A -PROVEEDOR",
+      "target": "SOLUCIONES INTEGRALES UNION SAS",
+      "value": 3
+    },
+    {
+      "source": "SEGURIDAD TREBOL LTDA.",
+      "target": "CONTROLES EMPRESARIALES S.A.S",
+      "value": 3
+    },
+    {
+      "source": "SEGURIDAD TREBOL LTDA.",
+      "target": "FEDERACION NACIONAL DE CAFETEROS DE COLOMBIA",
+      "value": 2
+    },
+    {
+      "source": "SEGURIDAD TREBOL LTDA.",
+      "target": "COLSUBSIDIO",
+      "value": 1
+    },
+    {
+      "source": "SEGURIDAD TREBOL LTDA.",
+      "target": "UNIVERSIDAD DE ANTIOQUIA",
+      "value": 1
+    },
+    {
+      "source": "SEGURIDAD TREBOL LTDA.",
+      "target": "WEXLER S.A.S",
+      "value": 1
+    },
+    {
+      "source": "SEGURIDAD TREBOL LTDA.",
+      "target": "AVIZOR SEGURIDAD LTDA - PROTEGE TU PATRIMONIO??",
+      "value": 1
+    },
+    {
+      "source": "METROPARQUES",
+      "target": "BIBLIOTECA PUBLICA PILOTO DE MEDELLIN PARA AMERICA LATINA",
+      "value": 1
+    },
+    {
+      "source": "METROPARQUES",
+      "target": "PUBBLICA S.A.S.",
+      "value": 1
+    },
+    {
+      "source": "METROPARQUES",
+      "target": "INSTITUCIÓN UNIVERSITARIA ITM",
+      "value": 3
+    },
+    {
+      "source": "METROPARQUES",
+      "target": "EMPRESA DE DESARROLLO URBANO DE MEDELLIN",
+      "value": 2
+    },
+    {
+      "source": "METROPARQUES",
+      "target": "PLAZA MAYOR MEDELLÍN S.A. - PROVEEDOR",
+      "value": 4
+    },
+    {
+      "source": "METROPARQUES",
+      "target": "Rama Judicial  Dirección Seccional de Administración Judicial de Medellín",
+      "value": 1
+    },
+    {
+      "source": "METROPARQUES",
+      "target": "DISTRITO ESPECIAL DE CIENCIA TECNOLOGIA E INNOVACION DE MEDELLIN",
+      "value": 1
+    },
+    {
+      "source": "METROPARQUES",
+      "target": "UNIVERSIDAD DE ANTIOQUIA",
+      "value": 5
+    },
+    {
+      "source": "METROPARQUES",
+      "target": "PERSONERIA DISTRITAL DE MEDELLIN*",
+      "value": 1
+    },
+    {
+      "source": "METROPARQUES",
+      "target": "ALCALDIA MUNICIPAL DE PUERTO BOYACA",
+      "value": 1
+    },
+    {
+      "source": "METROPARQUES",
+      "target": "INSTITUTO COLOMBIANO PARA LA EVALUACIÓN DE LA EDUCACIÓN - ICFES",
+      "value": 1
+    },
+    {
+      "source": "METROPARQUES",
+      "target": "RENTING DE ANTIOQUIA",
+      "value": 1
+    },
+    {
+      "source": "METROPARQUES",
+      "target": "ESE METROSALUD",
+      "value": 1
+    },
+    {
+      "source": "METROPARQUES",
+      "target": "CONTROLES EMPRESARIALES S.A.S",
+      "value": 3
+    },
+    {
+      "source": "METROPARQUES",
+      "target": "HELICENTRO S.A.S.",
+      "value": 1
+    },
+    {
+      "source": "METROPARQUES",
+      "target": "CORPORACIÓN INTERUNIVERSITARIA DE SERVICIOS- CIS PROVEEDOR",
+      "value": 3
+    },
+    {
+      "source": "METROPARQUES",
+      "target": "INSTITUCIÓN UNIVERSITARIA COLEGIO MAYOR DE ANTIOQUIA",
+      "value": 3
+    },
+    {
+      "source": "METROPARQUES",
+      "target": "AGENCIA DE EDUCACIÓN POSTSECUNDARIA DE MEDELLÍN -SAPIENCIA-",
+      "value": 1
+    },
+    {
+      "source": "METROPARQUES",
+      "target": "ASOCIACIÓN CANAL LOCAL DE TELEVISIÓN DE MEDELLIN - TELEMEDELLIN",
+      "value": 3
+    },
+    {
+      "source": "METROPARQUES",
+      "target": "UNE EPM TELECOMUNICACIONES S.A",
+      "value": 3
+    },
+    {
+      "source": "METROPARQUES",
+      "target": "EMPRESA PARA LA COMPETITIVIDAD TERRITORIAL DEL MUNICIPIO DE GIRARDOTA",
+      "value": 1
+    },
+    {
+      "source": "METROPARQUES",
+      "target": "CONCEJO MUNICIPAL DE MEDELLIN",
+      "value": 1
+    },
+    {
+      "source": "METROPARQUES",
+      "target": "INSTITUCIÓN UNIVERSITARIA PASCUAL BRAVO",
+      "value": 3
+    },
+    {
+      "source": "METROPARQUES",
+      "target": "MUNICIPIO DE ITAGUI",
+      "value": 1
+    },
+    {
+      "source": "METROPARQUES",
+      "target": "INSTITUTO DE DESARROLLO URBANO",
+      "value": 1
+    },
+    {
+      "source": "WEXLER S.A.S",
+      "target": "CANAL REGIONAL DE TELEVISION S.A.S",
+      "value": 3
+    },
+    {
+      "source": "WEXLER S.A.S",
+      "target": "PUBBLICA S.A.S.",
+      "value": 14
+    },
+    {
+      "source": "WEXLER S.A.S",
+      "target": "DETECCION SEGURIDAD PRIVADA LIMITADA",
+      "value": 1
+    },
+    {
+      "source": "WEXLER S.A.S",
+      "target": "COLSUBSIDIO",
+      "value": 9
+    },
+    {
+      "source": "WEXLER S.A.S",
+      "target": "AIR-E S.A.S. E.S.P.",
+      "value": 1
+    },
+    {
+      "source": "WEXLER S.A.S",
+      "target": "ESTATAL DE SEGURIDAD LTDA",
+      "value": 1
+    },
+    {
+      "source": "WEXLER S.A.S",
+      "target": "PLAZA MAYOR MEDELLÍN S.A. - PROVEEDOR",
+      "value": 4
+    },
+    {
+      "source": "WEXLER S.A.S",
+      "target": "EMPRESA DE DESARROLLO URBANO DE MEDELLIN",
+      "value": 1
+    },
+    {
+      "source": "WEXLER S.A.S",
+      "target": "UNIVERSIDAD DE ANTIOQUIA",
+      "value": 4
+    },
+    {
+      "source": "WEXLER S.A.S",
+      "target": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "value": 10
+    },
+    {
+      "source": "WEXLER S.A.S",
+      "target": "INSTITUTO COLOMBIANO PARA LA EVALUACIÓN DE LA EDUCACIÓN - ICFES",
+      "value": 1
+    },
+    {
+      "source": "WEXLER S.A.S",
+      "target": "AVIZOR SEGURIDAD LTDA - PROTEGE TU PATRIMONIO??",
+      "value": 1
+    },
+    {
+      "source": "WEXLER S.A.S",
+      "target": "CONTROLES EMPRESARIALES S.A.S",
+      "value": 14
+    },
+    {
+      "source": "WEXLER S.A.S",
+      "target": "HELICENTRO S.A.S.",
+      "value": 2
+    },
+    {
+      "source": "WEXLER S.A.S",
+      "target": "CORPORACIÓN INTERUNIVERSITARIA DE SERVICIOS- CIS PROVEEDOR",
+      "value": 1
+    },
+    {
+      "source": "WEXLER S.A.S",
+      "target": "FEDERACION NACIONAL DE CAFETEROS DE COLOMBIA",
+      "value": 1
+    },
+    {
+      "source": "WEXLER S.A.S",
+      "target": "PROVISERVICIOS SA ESP",
+      "value": 1
+    },
+    {
+      "source": "WEXLER S.A.S",
+      "target": "SUBRED INTEGRADA DE SERVICIOS DE SALUD NORTE E.S.E. (OFICIAL)",
+      "value": 3
+    },
+    {
+      "source": "WEXLER S.A.S",
+      "target": "EMTEL S.A. E.S.P.",
+      "value": 1
+    },
+    {
+      "source": "WEXLER S.A.S",
+      "target": "M.S.L. DISTRIBUCIONES Y CIA S.A.S",
+      "value": 9
+    },
+    {
+      "source": "WEXLER S.A.S",
+      "target": "INRAVISIÓN",
+      "value": 10
+    },
+    {
+      "source": "WEXLER S.A.S",
+      "target": "UNE EPM TELECOMUNICACIONES S.A",
+      "value": 6
+    },
+    {
+      "source": "WEXLER S.A.S",
+      "target": "SOLUCIONES INTEGRALES UNION SAS",
+      "value": 4
+    },
+    {
+      "source": "WEXLER S.A.S",
+      "target": "CEDENAR S.A. E.S.P.",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "target": "CANAL REGIONAL DE TELEVISION S.A.S",
+      "value": 5
+    },
+    {
+      "source": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "target": "SECRETARÍA DISTRITAL DE CULTURA, RECREACIÓN Y DEPORTE",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "target": "FONDO DE DESARROLLO LOCAL DE LA CANDELARIA",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "target": "ALCALDÍA LOCAL DE BARRIOS UNIDOS",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "target": "PUBBLICA S.A.S.",
+      "value": 8
+    },
+    {
+      "source": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "target": "ALCALDIA LOCAL DE ENGATIVÁ",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "target": "COLSUBSIDIO",
+      "value": 17
+    },
+    {
+      "source": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "target": "ALCALDIA LOCAL DE TEUSAQUILLO(oficial)",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "target": "FUNDACION PARA EL FOMENTO DE LA LECTURA",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "target": "ESTATAL DE SEGURIDAD LTDA",
+      "value": 2
+    },
+    {
+      "source": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "target": "EMPRESA DE DESARROLLO URBANO DE MEDELLIN",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "target": "PLAZA MAYOR MEDELLÍN S.A. - PROVEEDOR",
+      "value": 4
+    },
+    {
+      "source": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "target": "ALCALDIA LOCAL DE MARTIRES",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "target": "UNIVERSIDAD DE ANTIOQUIA",
+      "value": 6
+    },
+    {
+      "source": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "target": "AGENCIA DISTRITAL PARA LA EDUCACIÓN SUPERIOR, LA CIENCIA Y LA TECNOLOGÍA, ATENEA",
+      "value": 14
+    },
+    {
+      "source": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "target": "ALCALDIA LOCAL DE SUMAPAZ",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "target": "INSTITUTO COLOMBIANO PARA LA EVALUACIÓN DE LA EDUCACIÓN - ICFES",
+      "value": 3
+    },
+    {
+      "source": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "target": "FONDO FINANCIERO DISTRITAL DE SALUD..",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "target": "ALCALDIA LOCAL DE FONTIBON",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "target": "SECRETARIA DISTRITAL DE DESARROLLO ECONOMICO - ALCALDIA BOGOTÁ",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "target": "AVIZOR SEGURIDAD LTDA - PROTEGE TU PATRIMONIO??",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "target": "FONDO DE DESARROLLO LOCAL DE SANTA FE",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "target": "ALCALDIA LOCAL DE ANTONIO NARIÑO",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "target": "CONTROLES EMPRESARIALES S.A.S",
+      "value": 10
+    },
+    {
+      "source": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "target": "FONDO DE DESARROLLO LOCAL DE BOSA",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "target": "HELICENTRO S.A.S.",
+      "value": 3
+    },
+    {
+      "source": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "target": "ALCALDIA LOCAL DE USME",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "target": "ALCALDIA LOCAL DE TUNJUELITO",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "target": "ALCALDIA LOCAL DE SAN CRISTOBAL",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "target": "SUBRED INTEGRADA DE SERVICIOS DE SALUD NORTE E.S.E. (OFICIAL)",
+      "value": 8
+    },
+    {
+      "source": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "target": "EMTEL S.A. E.S.P.",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "target": "ALCALDIA LOCAL DE PUENTE ARANDA-FONDO DE DESARROLLO LOCAL",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "target": "M.S.L. DISTRIBUCIONES Y CIA S.A.S",
+      "value": 6
+    },
+    {
+      "source": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "target": "EAGLE AMERICAN DE SEGURIDAD LTDA",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "target": "ALCALDÍA LOCAL DE SUBA",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "target": "ALCALDIA LOCAL RAFAEL URIBE URIBE",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "target": "UNE EPM TELECOMUNICACIONES S.A",
+      "value": 9
+    },
+    {
+      "source": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "target": "SOLUCIONES INTEGRALES UNION SAS",
+      "value": 9
+    },
+    {
+      "source": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "target": "INRAVISIÓN",
+      "value": 9
+    },
+    {
+      "source": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "target": "ALCALDÍA LOCAL DE CHAPINERO - FONDO DE DESARROLLO LOCAL",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "target": "ALCALDIA LOCAL DE USAQUEN",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD DISTRITAL FRANCISCO JOSE DE CALDAS",
+      "target": "ALCALDIA LOCAL DE KENNEDY",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD DE ANTIOQUIA",
+      "target": "SECRETARÍA DISTRITAL DE CULTURA, RECREACIÓN Y DEPORTE",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD DE ANTIOQUIA",
+      "target": "AGENCIA DE DESARROLLO LOCAL DE ITAGUI",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD DE ANTIOQUIA",
+      "target": "PUBBLICA S.A.S.",
+      "value": 9
+    },
+    {
+      "source": "UNIVERSIDAD DE ANTIOQUIA",
+      "target": "COLSUBSIDIO",
+      "value": 3
+    },
+    {
+      "source": "UNIVERSIDAD DE ANTIOQUIA",
+      "target": "AIR-E S.A.S. E.S.P.",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD DE ANTIOQUIA",
+      "target": "PLAZA MAYOR MEDELLÍN S.A. - PROVEEDOR",
+      "value": 12
+    },
+    {
+      "source": "UNIVERSIDAD DE ANTIOQUIA",
+      "target": "Corporacion Equidad para el desarrollo EQUIDE",
+      "value": 2
+    },
+    {
+      "source": "UNIVERSIDAD DE ANTIOQUIA",
+      "target": "FONDO FINANCIERO DISTRITAL DE SALUD..",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD DE ANTIOQUIA",
+      "target": "SECRETARIA DISTRITAL DE DESARROLLO ECONOMICO - ALCALDIA BOGOTÁ",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD DE ANTIOQUIA",
+      "target": "DELTHAC 1 SEGURIDAD LTDA",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD DE ANTIOQUIA",
+      "target": "INSTITUTO COLOMBIANO PARA LA EVALUACIÓN DE LA EDUCACIÓN - ICFES",
+      "value": 3
+    },
+    {
+      "source": "UNIVERSIDAD DE ANTIOQUIA",
+      "target": "FONDO DE DESARROLLO LOCAL DE SANTA FE",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD DE ANTIOQUIA",
+      "target": "CONTROLES EMPRESARIALES S.A.S",
+      "value": 11
+    },
+    {
+      "source": "UNIVERSIDAD DE ANTIOQUIA",
+      "target": "CORPORACIÓN INTERUNIVERSITARIA DE SERVICIOS- CIS PROVEEDOR",
+      "value": 11
+    },
+    {
+      "source": "UNIVERSIDAD DE ANTIOQUIA",
+      "target": "UNIPCOL",
+      "value": 4
+    },
+    {
+      "source": "UNIVERSIDAD DE ANTIOQUIA",
+      "target": "FEDERACION NACIONAL DE CAFETEROS DE COLOMBIA",
+      "value": 6
+    },
+    {
+      "source": "UNIVERSIDAD DE ANTIOQUIA",
+      "target": "ALCALDIA LOCAL DE SAN CRISTOBAL",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD DE ANTIOQUIA",
+      "target": "INSTITUCIÓN UNIVERSITARIA COLEGIO MAYOR DE ANTIOQUIA",
+      "value": 9
+    },
+    {
+      "source": "UNIVERSIDAD DE ANTIOQUIA",
+      "target": "SUBRED INTEGRADA DE SERVICIOS DE SALUD NORTE E.S.E. (OFICIAL)",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD DE ANTIOQUIA",
+      "target": "EMTEL S.A. E.S.P.",
+      "value": 4
+    },
+    {
+      "source": "UNIVERSIDAD DE ANTIOQUIA",
+      "target": "M.S.L. DISTRIBUCIONES Y CIA S.A.S",
+      "value": 6
+    },
+    {
+      "source": "UNIVERSIDAD DE ANTIOQUIA",
+      "target": "EAGLE AMERICAN DE SEGURIDAD LTDA",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD DE ANTIOQUIA",
+      "target": "ASOCIACIÓN CANAL LOCAL DE TELEVISIÓN DE MEDELLIN - TELEMEDELLIN",
+      "value": 6
+    },
+    {
+      "source": "UNIVERSIDAD DE ANTIOQUIA",
+      "target": "ALCALDÍA LOCAL DE SUBA",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD DE ANTIOQUIA",
+      "target": "UNE EPM TELECOMUNICACIONES S.A",
+      "value": 21
+    },
+    {
+      "source": "UNIVERSIDAD DE ANTIOQUIA",
+      "target": "ALCALDÍA LOCAL DE CHAPINERO - FONDO DE DESARROLLO LOCAL",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD DE ANTIOQUIA",
+      "target": "ALCALDIA LOCAL DE USAQUEN",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD DE ANTIOQUIA",
+      "target": "CEDENAR S.A. E.S.P.",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD DE ANTIOQUIA",
+      "target": "EMPRESA PARA LA COMPETITIVIDAD TERRITORIAL DEL MUNICIPIO DE GIRARDOTA",
+      "value": 6
+    },
+    {
+      "source": "UNIVERSIDAD DE ANTIOQUIA",
+      "target": "FONDO DE DESARROLLO LOCAL DE LA CANDELARIA",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD DE ANTIOQUIA",
+      "target": "INSTITUCIÓN UNIVERSITARIA PASCUAL BRAVO",
+      "value": 6
+    },
+    {
+      "source": "UNIVERSIDAD DE ANTIOQUIA",
+      "target": "CANAL REGIONAL DE TELEVISION S.A.S",
+      "value": 7
+    },
+    {
+      "source": "UNIVERSIDAD DE ANTIOQUIA",
+      "target": "ALCALDÍA LOCAL DE BARRIOS UNIDOS",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD DE ANTIOQUIA",
+      "target": "ALCALDIA LOCAL DE ENGATIVÁ",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD DE ANTIOQUIA",
+      "target": "INSTITUCIÓN UNIVERSITARIA ITM",
+      "value": 8
+    },
+    {
+      "source": "UNIVERSIDAD DE ANTIOQUIA",
+      "target": "ALCALDIA LOCAL DE TEUSAQUILLO(oficial)",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD DE ANTIOQUIA",
+      "target": "EMPRESA DE DESARROLLO URBANO DE MEDELLIN",
+      "value": 5
+    },
+    {
+      "source": "UNIVERSIDAD DE ANTIOQUIA",
+      "target": "ALCALDIA LOCAL DE MARTIRES",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD DE ANTIOQUIA",
+      "target": "ALCALDIA LOCAL DE SUMAPAZ",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD DE ANTIOQUIA",
+      "target": "AGENCIA DISTRITAL PARA LA EDUCACIÓN SUPERIOR, LA CIENCIA Y LA TECNOLOGÍA, ATENEA",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD DE ANTIOQUIA",
+      "target": "ALCALDIA LOCAL DE FONTIBON",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD DE ANTIOQUIA",
+      "target": "RENTING DE ANTIOQUIA",
+      "value": 11
+    },
+    {
+      "source": "UNIVERSIDAD DE ANTIOQUIA",
+      "target": "FONDESER",
+      "value": 2
+    },
+    {
+      "source": "UNIVERSIDAD DE ANTIOQUIA",
+      "target": "ESE METROSALUD",
+      "value": 2
+    },
+    {
+      "source": "UNIVERSIDAD DE ANTIOQUIA",
+      "target": "ALCALDIA LOCAL DE ANTONIO NARIÑO",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD DE ANTIOQUIA",
+      "target": "FONDO DE DESARROLLO LOCAL DE BOSA",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD DE ANTIOQUIA",
+      "target": "HELICENTRO S.A.S.",
+      "value": 2
+    },
+    {
+      "source": "UNIVERSIDAD DE ANTIOQUIA",
+      "target": "ALCALDIA LOCAL DE USME",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD DE ANTIOQUIA",
+      "target": "ALCALDIA LOCAL DE TUNJUELITO",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD DE ANTIOQUIA",
+      "target": "PROVISERVICIOS SA ESP",
+      "value": 2
+    },
+    {
+      "source": "UNIVERSIDAD DE ANTIOQUIA",
+      "target": "ALCALDIA LOCAL DE PUENTE ARANDA-FONDO DE DESARROLLO LOCAL",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD DE ANTIOQUIA",
+      "target": "ALCALDIA LOCAL RAFAEL URIBE URIBE",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD DE ANTIOQUIA",
+      "target": "SOLUCIONES INTEGRALES UNION SAS",
+      "value": 1
+    },
+    {
+      "source": "UNIVERSIDAD DE ANTIOQUIA",
+      "target": "INRAVISIÓN",
+      "value": 13
+    },
+    {
+      "source": "UNIVERSIDAD DE ANTIOQUIA",
+      "target": "EDUR MARINILLA",
+      "value": 4
+    },
+    {
+      "source": "UNIVERSIDAD DE ANTIOQUIA",
+      "target": "ALCALDIA LOCAL DE KENNEDY",
+      "value": 1
+    },
+    {
+      "source": "EAGLE AMERICAN DE SEGURIDAD LTDA",
+      "target": "UNE EPM TELECOMUNICACIONES S.A",
+      "value": 1
+    },
+    {
+      "source": "EAGLE AMERICAN DE SEGURIDAD LTDA",
+      "target": "FEDERACION NACIONAL DE CAFETEROS DE COLOMBIA",
+      "value": 1
+    },
+    {
+      "source": "EAGLE AMERICAN DE SEGURIDAD LTDA",
+      "target": "EMTEL S.A. E.S.P.",
+      "value": 1
+    },
+    {
+      "source": "SOLUCIONES INTEGRALES UNION SAS",
+      "target": "CANAL REGIONAL DE TELEVISION S.A.S",
+      "value": 2
+    },
+    {
+      "source": "SOLUCIONES INTEGRALES UNION SAS",
+      "target": "PUBBLICA S.A.S.",
+      "value": 3
+    },
+    {
+      "source": "SOLUCIONES INTEGRALES UNION SAS",
+      "target": "DETECCION SEGURIDAD PRIVADA LIMITADA",
+      "value": 1
+    },
+    {
+      "source": "SOLUCIONES INTEGRALES UNION SAS",
+      "target": "COLSUBSIDIO",
+      "value": 6
+    },
+    {
+      "source": "SOLUCIONES INTEGRALES UNION SAS",
+      "target": "PLAZA MAYOR MEDELLÍN S.A. - PROVEEDOR",
+      "value": 1
+    },
+    {
+      "source": "SOLUCIONES INTEGRALES UNION SAS",
+      "target": "AGENCIA DISTRITAL PARA LA EDUCACIÓN SUPERIOR, LA CIENCIA Y LA TECNOLOGÍA, ATENEA",
+      "value": 1
+    },
+    {
+      "source": "SOLUCIONES INTEGRALES UNION SAS",
+      "target": "INSTITUTO COLOMBIANO PARA LA EVALUACIÓN DE LA EDUCACIÓN - ICFES",
+      "value": 1
+    },
+    {
+      "source": "SOLUCIONES INTEGRALES UNION SAS",
+      "target": "CONTROLES EMPRESARIALES S.A.S",
+      "value": 2
+    },
+    {
+      "source": "SOLUCIONES INTEGRALES UNION SAS",
+      "target": "HELICENTRO S.A.S.",
+      "value": 2
+    },
+    {
+      "source": "SOLUCIONES INTEGRALES UNION SAS",
+      "target": "FEDERACION NACIONAL DE CAFETEROS DE COLOMBIA",
+      "value": 1
+    },
+    {
+      "source": "SOLUCIONES INTEGRALES UNION SAS",
+      "target": "SUBRED INTEGRADA DE SERVICIOS DE SALUD NORTE E.S.E. (OFICIAL)",
+      "value": 1
+    },
+    {
+      "source": "SOLUCIONES INTEGRALES UNION SAS",
+      "target": "M.S.L. DISTRIBUCIONES Y CIA S.A.S",
+      "value": 2
+    },
+    {
+      "source": "SOLUCIONES INTEGRALES UNION SAS",
+      "target": "INRAVISIÓN",
+      "value": 3
+    },
+    {
+      "source": "SOLUCIONES INTEGRALES UNION SAS",
+      "target": "UNE EPM TELECOMUNICACIONES S.A",
+      "value": 1
+    },
+    {
+      "source": "INSTITUCIÓN UNIVERSITARIA ITM",
+      "target": "AGENCIA DE DESARROLLO LOCAL DE ITAGUI",
+      "value": 1
+    },
+    {
+      "source": "INSTITUCIÓN UNIVERSITARIA ITM",
+      "target": "PUBBLICA S.A.S.",
+      "value": 1
+    },
+    {
+      "source": "INSTITUCIÓN UNIVERSITARIA ITM",
+      "target": "COLSUBSIDIO",
+      "value": 1
+    },
+    {
+      "source": "INSTITUCIÓN UNIVERSITARIA ITM",
+      "target": "EMPRESA DE DESARROLLO URBANO DE MEDELLIN",
+      "value": 3
+    },
+    {
+      "source": "INSTITUCIÓN UNIVERSITARIA ITM",
+      "target": "PLAZA MAYOR MEDELLÍN S.A. - PROVEEDOR",
+      "value": 6
+    },
+    {
+      "source": "INSTITUCIÓN UNIVERSITARIA ITM",
+      "target": "INSTITUTO COLOMBIANO PARA LA EVALUACIÓN DE LA EDUCACIÓN - ICFES",
+      "value": 1
+    },
+    {
+      "source": "INSTITUCIÓN UNIVERSITARIA ITM",
+      "target": "RENTING DE ANTIOQUIA",
+      "value": 4
+    },
+    {
+      "source": "INSTITUCIÓN UNIVERSITARIA ITM",
+      "target": "ESE METROSALUD",
+      "value": 1
+    },
+    {
+      "source": "INSTITUCIÓN UNIVERSITARIA ITM",
+      "target": "CONTROLES EMPRESARIALES S.A.S",
+      "value": 4
+    },
+    {
+      "source": "INSTITUCIÓN UNIVERSITARIA ITM",
+      "target": "HELICENTRO S.A.S.",
+      "value": 2
+    },
+    {
+      "source": "INSTITUCIÓN UNIVERSITARIA ITM",
+      "target": "CORPORACIÓN INTERUNIVERSITARIA DE SERVICIOS- CIS PROVEEDOR",
+      "value": 3
+    },
+    {
+      "source": "INSTITUCIÓN UNIVERSITARIA ITM",
+      "target": "FEDERACION NACIONAL DE CAFETEROS DE COLOMBIA",
+      "value": 1
+    },
+    {
+      "source": "INSTITUCIÓN UNIVERSITARIA ITM",
+      "target": "INSTITUCIÓN UNIVERSITARIA COLEGIO MAYOR DE ANTIOQUIA",
+      "value": 7
+    },
+    {
+      "source": "INSTITUCIÓN UNIVERSITARIA ITM",
+      "target": "M.S.L. DISTRIBUCIONES Y CIA S.A.S",
+      "value": 1
+    },
+    {
+      "source": "INSTITUCIÓN UNIVERSITARIA ITM",
+      "target": "ASOCIACIÓN CANAL LOCAL DE TELEVISIÓN DE MEDELLIN - TELEMEDELLIN",
+      "value": 3
+    },
+    {
+      "source": "INSTITUCIÓN UNIVERSITARIA ITM",
+      "target": "UNE EPM TELECOMUNICACIONES S.A",
+      "value": 5
+    },
+    {
+      "source": "INSTITUCIÓN UNIVERSITARIA ITM",
+      "target": "INRAVISIÓN",
+      "value": 1
+    },
+    {
+      "source": "INSTITUCIÓN UNIVERSITARIA ITM",
+      "target": "EDUR MARINILLA",
+      "value": 1
+    },
+    {
+      "source": "INSTITUCIÓN UNIVERSITARIA ITM",
+      "target": "EMPRESA PARA LA COMPETITIVIDAD TERRITORIAL DEL MUNICIPIO DE GIRARDOTA",
+      "value": 1
+    },
+    {
+      "source": "INSTITUCIÓN UNIVERSITARIA ITM",
+      "target": "INSTITUCIÓN UNIVERSITARIA PASCUAL BRAVO",
+      "value": 4
+    },
+    {
+      "source": "INSTITUCIÓN UNIVERSITARIA PASCUAL BRAVO",
+      "target": "CANAL REGIONAL DE TELEVISION S.A.S",
+      "value": 1
+    },
+    {
+      "source": "INSTITUCIÓN UNIVERSITARIA PASCUAL BRAVO",
+      "target": "CONTROLES EMPRESARIALES S.A.S",
+      "value": 4
+    },
+    {
+      "source": "INSTITUCIÓN UNIVERSITARIA PASCUAL BRAVO",
+      "target": "HELICENTRO S.A.S.",
+      "value": 2
+    },
+    {
+      "source": "INSTITUCIÓN UNIVERSITARIA PASCUAL BRAVO",
+      "target": "PUBBLICA S.A.S.",
+      "value": 3
+    },
+    {
+      "source": "INSTITUCIÓN UNIVERSITARIA PASCUAL BRAVO",
+      "target": "CORPORACIÓN INTERUNIVERSITARIA DE SERVICIOS- CIS PROVEEDOR",
+      "value": 2
+    },
+    {
+      "source": "INSTITUCIÓN UNIVERSITARIA PASCUAL BRAVO",
+      "target": "FEDERACION NACIONAL DE CAFETEROS DE COLOMBIA",
+      "value": 1
+    },
+    {
+      "source": "INSTITUCIÓN UNIVERSITARIA PASCUAL BRAVO",
+      "target": "INSTITUCIÓN UNIVERSITARIA COLEGIO MAYOR DE ANTIOQUIA",
+      "value": 4
+    },
+    {
+      "source": "INSTITUCIÓN UNIVERSITARIA PASCUAL BRAVO",
+      "target": "EMPRESA DE DESARROLLO URBANO DE MEDELLIN",
+      "value": 3
+    },
+    {
+      "source": "INSTITUCIÓN UNIVERSITARIA PASCUAL BRAVO",
+      "target": "PLAZA MAYOR MEDELLÍN S.A. - PROVEEDOR",
+      "value": 4
+    },
+    {
+      "source": "INSTITUCIÓN UNIVERSITARIA PASCUAL BRAVO",
+      "target": "M.S.L. DISTRIBUCIONES Y CIA S.A.S",
+      "value": 1
+    },
+    {
+      "source": "INSTITUCIÓN UNIVERSITARIA PASCUAL BRAVO",
+      "target": "ASOCIACIÓN CANAL LOCAL DE TELEVISIÓN DE MEDELLIN - TELEMEDELLIN",
+      "value": 3
+    },
+    {
+      "source": "INSTITUCIÓN UNIVERSITARIA PASCUAL BRAVO",
+      "target": "UNE EPM TELECOMUNICACIONES S.A",
+      "value": 5
+    },
+    {
+      "source": "INSTITUCIÓN UNIVERSITARIA PASCUAL BRAVO",
+      "target": "INRAVISIÓN",
+      "value": 1
+    },
+    {
+      "source": "INSTITUCIÓN UNIVERSITARIA PASCUAL BRAVO",
+      "target": "INSTITUTO COLOMBIANO PARA LA EVALUACIÓN DE LA EDUCACIÓN - ICFES",
+      "value": 2
+    },
+    {
+      "source": "INSTITUCIÓN UNIVERSITARIA PASCUAL BRAVO",
+      "target": "RENTING DE ANTIOQUIA",
+      "value": 2
+    },
+    {
+      "source": "INSTITUCIÓN UNIVERSITARIA PASCUAL BRAVO",
+      "target": "ESE METROSALUD",
+      "value": 1
+    },
+    {
+      "source": "COLSUBSIDIO",
+      "target": "CANAL REGIONAL DE TELEVISION S.A.S",
+      "value": 4
+    },
+    {
+      "source": "COLSUBSIDIO",
+      "target": "PUBBLICA S.A.S.",
+      "value": 6
+    },
+    {
+      "source": "COLSUBSIDIO",
+      "target": "FUNDACION PARA EL FOMENTO DE LA LECTURA",
+      "value": 2
+    },
+    {
+      "source": "COLSUBSIDIO",
+      "target": "ESTATAL DE SEGURIDAD LTDA",
+      "value": 2
+    },
+    {
+      "source": "COLSUBSIDIO",
+      "target": "PLAZA MAYOR MEDELLÍN S.A. - PROVEEDOR",
+      "value": 5
+    },
+    {
+      "source": "COLSUBSIDIO",
+      "target": "AGENCIA DISTRITAL PARA LA EDUCACIÓN SUPERIOR, LA CIENCIA Y LA TECNOLOGÍA, ATENEA",
+      "value": 1
+    },
+    {
+      "source": "COLSUBSIDIO",
+      "target": "INSTITUTO COLOMBIANO PARA LA EVALUACIÓN DE LA EDUCACIÓN - ICFES",
+      "value": 3
+    },
+    {
+      "source": "COLSUBSIDIO",
+      "target": "AVIZOR SEGURIDAD LTDA - PROTEGE TU PATRIMONIO??",
+      "value": 2
+    },
+    {
+      "source": "COLSUBSIDIO",
+      "target": "CONTROLES EMPRESARIALES S.A.S",
+      "value": 14
+    },
+    {
+      "source": "COLSUBSIDIO",
+      "target": "CORPORACIÓN INTERUNIVERSITARIA DE SERVICIOS- CIS PROVEEDOR",
+      "value": 1
+    },
+    {
+      "source": "COLSUBSIDIO",
+      "target": "SUBRED INTEGRADA DE SERVICIOS DE SALUD NORTE E.S.E. (OFICIAL)",
+      "value": 3
+    },
+    {
+      "source": "COLSUBSIDIO",
+      "target": "EMTEL S.A. E.S.P.",
+      "value": 2
+    },
+    {
+      "source": "COLSUBSIDIO",
+      "target": "M.S.L. DISTRIBUCIONES Y CIA S.A.S",
+      "value": 8
+    },
+    {
+      "source": "COLSUBSIDIO",
+      "target": "INRAVISIÓN",
+      "value": 10
+    },
+    {
+      "source": "COLSUBSIDIO",
+      "target": "UNE EPM TELECOMUNICACIONES S.A",
+      "value": 3
+    },
+    {
+      "source": "DETECCION SEGURIDAD PRIVADA LIMITADA",
+      "target": "CONTROLES EMPRESARIALES S.A.S",
+      "value": 1
+    },
+    {
+      "source": "DETECCION SEGURIDAD PRIVADA LIMITADA",
+      "target": "PUBBLICA S.A.S.",
+      "value": 1
+    },
+    {
+      "source": "DETECCION SEGURIDAD PRIVADA LIMITADA",
+      "target": "EMTEL S.A. E.S.P.",
+      "value": 3
+    },
+    {
+      "source": "DETECCION SEGURIDAD PRIVADA LIMITADA",
+      "target": "DELTHAC 1 SEGURIDAD LTDA",
+      "value": 3
+    },
+    {
+      "source": "AIR-E S.A.S. E.S.P.",
+      "target": "CANAL REGIONAL DE TELEVISION S.A.S",
+      "value": 1
+    },
+    {
+      "source": "AIR-E S.A.S. E.S.P.",
+      "target": "PUBBLICA S.A.S.",
+      "value": 1
+    },
+    {
+      "source": "AIR-E S.A.S. E.S.P.",
+      "target": "PROVISERVICIOS SA ESP",
+      "value": 1
+    },
+    {
+      "source": "AIR-E S.A.S. E.S.P.",
+      "target": "INRAVISIÓN",
+      "value": 1
+    },
+    {
+      "source": "AIR-E S.A.S. E.S.P.",
+      "target": "CEDENAR S.A. E.S.P.",
+      "value": 1
+    },
+    {
+      "source": "AIR-E S.A.S. E.S.P.",
+      "target": "PLAZA MAYOR MEDELLÍN S.A. - PROVEEDOR",
+      "value": 1
+    },
+    {
+      "source": "PUBBLICA S.A.S.",
+      "target": "CANAL REGIONAL DE TELEVISION S.A.S",
+      "value": 8
+    },
+    {
+      "source": "PUBBLICA S.A.S.",
+      "target": "FUNDACION PARA EL FOMENTO DE LA LECTURA",
+      "value": 1
+    },
+    {
+      "source": "PUBBLICA S.A.S.",
+      "target": "ESTATAL DE SEGURIDAD LTDA",
+      "value": 1
+    },
+    {
+      "source": "PUBBLICA S.A.S.",
+      "target": "PLAZA MAYOR MEDELLÍN S.A. - PROVEEDOR",
+      "value": 7
+    },
+    {
+      "source": "PUBBLICA S.A.S.",
+      "target": "EMPRESA DE DESARROLLO URBANO DE MEDELLIN",
+      "value": 2
+    },
+    {
+      "source": "PUBBLICA S.A.S.",
+      "target": "AGENCIA DISTRITAL PARA LA EDUCACIÓN SUPERIOR, LA CIENCIA Y LA TECNOLOGÍA, ATENEA",
+      "value": 2
+    },
+    {
+      "source": "PUBBLICA S.A.S.",
+      "target": "INSTITUTO COLOMBIANO PARA LA EVALUACIÓN DE LA EDUCACIÓN - ICFES",
+      "value": 4
+    },
+    {
+      "source": "PUBBLICA S.A.S.",
+      "target": "RENTING DE ANTIOQUIA",
+      "value": 1
+    },
+    {
+      "source": "PUBBLICA S.A.S.",
+      "target": "ESE METROSALUD",
+      "value": 1
+    },
+    {
+      "source": "PUBBLICA S.A.S.",
+      "target": "CONTROLES EMPRESARIALES S.A.S",
+      "value": 21
+    },
+    {
+      "source": "PUBBLICA S.A.S.",
+      "target": "HELICENTRO S.A.S.",
+      "value": 2
+    },
+    {
+      "source": "PUBBLICA S.A.S.",
+      "target": "FEDERACION NACIONAL DE CAFETEROS DE COLOMBIA",
+      "value": 2
+    },
+    {
+      "source": "PUBBLICA S.A.S.",
+      "target": "PROVISERVICIOS SA ESP",
+      "value": 1
+    },
+    {
+      "source": "PUBBLICA S.A.S.",
+      "target": "SUBRED INTEGRADA DE SERVICIOS DE SALUD NORTE E.S.E. (OFICIAL)",
+      "value": 3
+    },
+    {
+      "source": "PUBBLICA S.A.S.",
+      "target": "INSTITUCIÓN UNIVERSITARIA COLEGIO MAYOR DE ANTIOQUIA",
+      "value": 1
+    },
+    {
+      "source": "PUBBLICA S.A.S.",
+      "target": "EMTEL S.A. E.S.P.",
+      "value": 3
+    },
+    {
+      "source": "PUBBLICA S.A.S.",
+      "target": "M.S.L. DISTRIBUCIONES Y CIA S.A.S",
+      "value": 9
+    },
+    {
+      "source": "PUBBLICA S.A.S.",
+      "target": "ASOCIACIÓN CANAL LOCAL DE TELEVISIÓN DE MEDELLIN - TELEMEDELLIN",
+      "value": 2
+    },
+    {
+      "source": "PUBBLICA S.A.S.",
+      "target": "INRAVISIÓN",
+      "value": 9
+    },
+    {
+      "source": "PUBBLICA S.A.S.",
+      "target": "UNE EPM TELECOMUNICACIONES S.A",
+      "value": 7
+    },
+    {
+      "source": "PUBBLICA S.A.S.",
+      "target": "CEDENAR S.A. E.S.P.",
+      "value": 1
+    },
+    {
+      "source": "PROVISERVICIOS SA ESP",
+      "target": "CANAL REGIONAL DE TELEVISION S.A.S",
+      "value": 1
+    },
+    {
+      "source": "PROVISERVICIOS SA ESP",
+      "target": "PLAZA MAYOR MEDELLÍN S.A. - PROVEEDOR",
+      "value": 1
+    },
+    {
+      "source": "PROVISERVICIOS SA ESP",
+      "target": "INRAVISIÓN",
+      "value": 1
+    },
+    {
+      "source": "PROVISERVICIOS SA ESP",
+      "target": "CEDENAR S.A. E.S.P.",
+      "value": 1
+    },
+    {
+      "source": "CONTROLES EMPRESARIALES S.A.S",
+      "target": "CANAL REGIONAL DE TELEVISION S.A.S",
+      "value": 5
+    },
+    {
+      "source": "CONTROLES EMPRESARIALES S.A.S",
+      "target": "FUNDACION PARA EL FOMENTO DE LA LECTURA",
+      "value": 2
+    },
+    {
+      "source": "CONTROLES EMPRESARIALES S.A.S",
+      "target": "ESTATAL DE SEGURIDAD LTDA",
+      "value": 3
+    },
+    {
+      "source": "CONTROLES EMPRESARIALES S.A.S",
+      "target": "PLAZA MAYOR MEDELLÍN S.A. - PROVEEDOR",
+      "value": 9
+    },
+    {
+      "source": "CONTROLES EMPRESARIALES S.A.S",
+      "target": "EMPRESA DE DESARROLLO URBANO DE MEDELLIN",
+      "value": 1
+    },
+    {
+      "source": "CONTROLES EMPRESARIALES S.A.S",
+      "target": "AGENCIA DISTRITAL PARA LA EDUCACIÓN SUPERIOR, LA CIENCIA Y LA TECNOLOGÍA, ATENEA",
+      "value": 4
+    },
+    {
+      "source": "CONTROLES EMPRESARIALES S.A.S",
+      "target": "INSTITUTO COLOMBIANO PARA LA EVALUACIÓN DE LA EDUCACIÓN - ICFES",
+      "value": 2
+    },
+    {
+      "source": "CONTROLES EMPRESARIALES S.A.S",
+      "target": "DELTHAC 1 SEGURIDAD LTDA",
+      "value": 1
+    },
+    {
+      "source": "CONTROLES EMPRESARIALES S.A.S",
+      "target": "RENTING DE ANTIOQUIA",
+      "value": 4
+    },
+    {
+      "source": "CONTROLES EMPRESARIALES S.A.S",
+      "target": "ESE METROSALUD",
+      "value": 1
+    },
+    {
+      "source": "CONTROLES EMPRESARIALES S.A.S",
+      "target": "HELICENTRO S.A.S.",
+      "value": 4
+    },
+    {
+      "source": "CONTROLES EMPRESARIALES S.A.S",
+      "target": "CORPORACIÓN INTERUNIVERSITARIA DE SERVICIOS- CIS PROVEEDOR",
+      "value": 6
+    },
+    {
+      "source": "CONTROLES EMPRESARIALES S.A.S",
+      "target": "FEDERACION NACIONAL DE CAFETEROS DE COLOMBIA",
+      "value": 7
+    },
+    {
+      "source": "CONTROLES EMPRESARIALES S.A.S",
+      "target": "INSTITUCIÓN UNIVERSITARIA COLEGIO MAYOR DE ANTIOQUIA",
+      "value": 4
+    },
+    {
+      "source": "CONTROLES EMPRESARIALES S.A.S",
+      "target": "SUBRED INTEGRADA DE SERVICIOS DE SALUD NORTE E.S.E. (OFICIAL)",
+      "value": 2
+    },
+    {
+      "source": "CONTROLES EMPRESARIALES S.A.S",
+      "target": "EMTEL S.A. E.S.P.",
+      "value": 3
+    },
+    {
+      "source": "CONTROLES EMPRESARIALES S.A.S",
+      "target": "M.S.L. DISTRIBUCIONES Y CIA S.A.S",
+      "value": 14
+    },
+    {
+      "source": "CONTROLES EMPRESARIALES S.A.S",
+      "target": "ASOCIACIÓN CANAL LOCAL DE TELEVISIÓN DE MEDELLIN - TELEMEDELLIN",
+      "value": 3
+    },
+    {
+      "source": "CONTROLES EMPRESARIALES S.A.S",
+      "target": "UNE EPM TELECOMUNICACIONES S.A",
+      "value": 17
+    },
+    {
+      "source": "CONTROLES EMPRESARIALES S.A.S",
+      "target": "INRAVISIÓN",
+      "value": 13
+    },
+    {
+      "source": "CONTROLES EMPRESARIALES S.A.S",
+      "target": "EMPRESA PARA LA COMPETITIVIDAD TERRITORIAL DEL MUNICIPIO DE GIRARDOTA",
+      "value": 2
+    },
+    {
+      "source": "EMPRESA PARA LA COMPETITIVIDAD TERRITORIAL DEL MUNICIPIO DE GIRARDOTA",
+      "target": "CORPORACIÓN INTERUNIVERSITARIA DE SERVICIOS- CIS PROVEEDOR",
+      "value": 5
+    },
+    {
+      "source": "EMPRESA PARA LA COMPETITIVIDAD TERRITORIAL DEL MUNICIPIO DE GIRARDOTA",
+      "target": "UNIPCOL",
+      "value": 1
+    },
+    {
+      "source": "EMPRESA PARA LA COMPETITIVIDAD TERRITORIAL DEL MUNICIPIO DE GIRARDOTA",
+      "target": "INSTITUCIÓN UNIVERSITARIA COLEGIO MAYOR DE ANTIOQUIA",
+      "value": 4
+    },
+    {
+      "source": "EMPRESA PARA LA COMPETITIVIDAD TERRITORIAL DEL MUNICIPIO DE GIRARDOTA",
+      "target": "EMTEL S.A. E.S.P.",
+      "value": 1
+    },
+    {
+      "source": "EMPRESA PARA LA COMPETITIVIDAD TERRITORIAL DEL MUNICIPIO DE GIRARDOTA",
+      "target": "ASOCIACIÓN CANAL LOCAL DE TELEVISIÓN DE MEDELLIN - TELEMEDELLIN",
+      "value": 2
+    },
+    {
+      "source": "EMPRESA PARA LA COMPETITIVIDAD TERRITORIAL DEL MUNICIPIO DE GIRARDOTA",
+      "target": "UNE EPM TELECOMUNICACIONES S.A",
+      "value": 3
+    },
+    {
+      "source": "EMPRESA PARA LA COMPETITIVIDAD TERRITORIAL DEL MUNICIPIO DE GIRARDOTA",
+      "target": "EDUR MARINILLA",
+      "value": 1
+    },
+    {
+      "source": "EMPRESA PARA LA COMPETITIVIDAD TERRITORIAL DEL MUNICIPIO DE GIRARDOTA",
+      "target": "RENTING DE ANTIOQUIA",
+      "value": 5
+    },
+    {
+      "source": "DELTHAC 1 SEGURIDAD LTDA",
+      "target": "FEDERACION NACIONAL DE CAFETEROS DE COLOMBIA",
+      "value": 1
+    },
+    {
+      "source": "DELTHAC 1 SEGURIDAD LTDA",
+      "target": "ESTATAL DE SEGURIDAD LTDA",
+      "value": 1
+    },
+    {
+      "source": "DELTHAC 1 SEGURIDAD LTDA",
+      "target": "EMTEL S.A. E.S.P.",
+      "value": 2
+    },
+    {
+      "source": "HELICENTRO S.A.S.",
+      "target": "CANAL REGIONAL DE TELEVISION S.A.S",
+      "value": 1
+    },
+    {
+      "source": "HELICENTRO S.A.S.",
+      "target": "PLAZA MAYOR MEDELLÍN S.A. - PROVEEDOR",
+      "value": 1
+    },
+    {
+      "source": "HELICENTRO S.A.S.",
+      "target": "EMPRESA DE DESARROLLO URBANO DE MEDELLIN",
+      "value": 1
+    },
+    {
+      "source": "HELICENTRO S.A.S.",
+      "target": "INSTITUTO COLOMBIANO PARA LA EVALUACIÓN DE LA EDUCACIÓN - ICFES",
+      "value": 1
+    },
+    {
+      "source": "HELICENTRO S.A.S.",
+      "target": "RENTING DE ANTIOQUIA",
+      "value": 2
+    },
+    {
+      "source": "HELICENTRO S.A.S.",
+      "target": "ESE METROSALUD",
+      "value": 1
+    },
+    {
+      "source": "HELICENTRO S.A.S.",
+      "target": "CORPORACIÓN INTERUNIVERSITARIA DE SERVICIOS- CIS PROVEEDOR",
+      "value": 1
+    },
+    {
+      "source": "HELICENTRO S.A.S.",
+      "target": "FEDERACION NACIONAL DE CAFETEROS DE COLOMBIA",
+      "value": 1
+    },
+    {
+      "source": "HELICENTRO S.A.S.",
+      "target": "INSTITUCIÓN UNIVERSITARIA COLEGIO MAYOR DE ANTIOQUIA",
+      "value": 2
+    },
+    {
+      "source": "HELICENTRO S.A.S.",
+      "target": "SUBRED INTEGRADA DE SERVICIOS DE SALUD NORTE E.S.E. (OFICIAL)",
+      "value": 1
+    },
+    {
+      "source": "HELICENTRO S.A.S.",
+      "target": "ASOCIACIÓN CANAL LOCAL DE TELEVISIÓN DE MEDELLIN - TELEMEDELLIN",
+      "value": 1
+    },
+    {
+      "source": "HELICENTRO S.A.S.",
+      "target": "UNE EPM TELECOMUNICACIONES S.A",
+      "value": 2
+    },
+    {
+      "source": "PLAZA MAYOR MEDELLÍN S.A. - PROVEEDOR",
+      "target": "CANAL REGIONAL DE TELEVISION S.A.S",
+      "value": 3
+    },
+    {
+      "source": "PLAZA MAYOR MEDELLÍN S.A. - PROVEEDOR",
+      "target": "AGENCIA DE DESARROLLO LOCAL DE ITAGUI",
+      "value": 1
+    },
+    {
+      "source": "PLAZA MAYOR MEDELLÍN S.A. - PROVEEDOR",
+      "target": "EMPRESA DE DESARROLLO URBANO DE MEDELLIN",
+      "value": 5
+    },
+    {
+      "source": "PLAZA MAYOR MEDELLÍN S.A. - PROVEEDOR",
+      "target": "INSTITUTO COLOMBIANO PARA LA EVALUACIÓN DE LA EDUCACIÓN - ICFES",
+      "value": 2
+    },
+    {
+      "source": "PLAZA MAYOR MEDELLÍN S.A. - PROVEEDOR",
+      "target": "RENTING DE ANTIOQUIA",
+      "value": 1
+    },
+    {
+      "source": "PLAZA MAYOR MEDELLÍN S.A. - PROVEEDOR",
+      "target": "ESE METROSALUD",
+      "value": 1
+    },
+    {
+      "source": "PLAZA MAYOR MEDELLÍN S.A. - PROVEEDOR",
+      "target": "CORPORACIÓN INTERUNIVERSITARIA DE SERVICIOS- CIS PROVEEDOR",
+      "value": 4
+    },
+    {
+      "source": "PLAZA MAYOR MEDELLÍN S.A. - PROVEEDOR",
+      "target": "INSTITUCIÓN UNIVERSITARIA COLEGIO MAYOR DE ANTIOQUIA",
+      "value": 5
+    },
+    {
+      "source": "PLAZA MAYOR MEDELLÍN S.A. - PROVEEDOR",
+      "target": "EMTEL S.A. E.S.P.",
+      "value": 1
+    },
+    {
+      "source": "PLAZA MAYOR MEDELLÍN S.A. - PROVEEDOR",
+      "target": "M.S.L. DISTRIBUCIONES Y CIA S.A.S",
+      "value": 4
+    },
+    {
+      "source": "PLAZA MAYOR MEDELLÍN S.A. - PROVEEDOR",
+      "target": "ASOCIACIÓN CANAL LOCAL DE TELEVISIÓN DE MEDELLIN - TELEMEDELLIN",
+      "value": 5
+    },
+    {
+      "source": "PLAZA MAYOR MEDELLÍN S.A. - PROVEEDOR",
+      "target": "INRAVISIÓN",
+      "value": 7
+    },
+    {
+      "source": "PLAZA MAYOR MEDELLÍN S.A. - PROVEEDOR",
+      "target": "UNE EPM TELECOMUNICACIONES S.A",
+      "value": 6
+    },
+    {
+      "source": "PLAZA MAYOR MEDELLÍN S.A. - PROVEEDOR",
+      "target": "CEDENAR S.A. E.S.P.",
+      "value": 1
+    },
+    {
+      "source": "M.S.L. DISTRIBUCIONES Y CIA S.A.S",
+      "target": "CANAL REGIONAL DE TELEVISION S.A.S",
+      "value": 5
+    },
+    {
+      "source": "M.S.L. DISTRIBUCIONES Y CIA S.A.S",
+      "target": "EMPRESA DE DESARROLLO URBANO DE MEDELLIN",
+      "value": 1
+    },
+    {
+      "source": "M.S.L. DISTRIBUCIONES Y CIA S.A.S",
+      "target": "INSTITUTO COLOMBIANO PARA LA EVALUACIÓN DE LA EDUCACIÓN - ICFES",
+      "value": 2
+    },
+    {
+      "source": "M.S.L. DISTRIBUCIONES Y CIA S.A.S",
+      "target": "CORPORACIÓN INTERUNIVERSITARIA DE SERVICIOS- CIS PROVEEDOR",
+      "value": 1
+    },
+    {
+      "source": "M.S.L. DISTRIBUCIONES Y CIA S.A.S",
+      "target": "FEDERACION NACIONAL DE CAFETEROS DE COLOMBIA",
+      "value": 1
+    },
+    {
+      "source": "M.S.L. DISTRIBUCIONES Y CIA S.A.S",
+      "target": "EMTEL S.A. E.S.P.",
+      "value": 4
+    },
+    {
+      "source": "M.S.L. DISTRIBUCIONES Y CIA S.A.S",
+      "target": "UNE EPM TELECOMUNICACIONES S.A",
+      "value": 7
+    },
+    {
+      "source": "M.S.L. DISTRIBUCIONES Y CIA S.A.S",
+      "target": "INRAVISIÓN",
+      "value": 10
+    },
+    {
+      "source": "EMTEL S.A. E.S.P.",
+      "target": "CANAL REGIONAL DE TELEVISION S.A.S",
+      "value": 3
+    },
+    {
+      "source": "EMTEL S.A. E.S.P.",
+      "target": "ESTATAL DE SEGURIDAD LTDA",
+      "value": 1
+    },
+    {
+      "source": "EMTEL S.A. E.S.P.",
+      "target": "RENTING DE ANTIOQUIA",
+      "value": 1
+    },
+    {
+      "source": "EMTEL S.A. E.S.P.",
+      "target": "AVIZOR SEGURIDAD LTDA - PROTEGE TU PATRIMONIO??",
+      "value": 1
+    },
+    {
+      "source": "EMTEL S.A. E.S.P.",
+      "target": "CORPORACIÓN INTERUNIVERSITARIA DE SERVICIOS- CIS PROVEEDOR",
+      "value": 3
+    },
+    {
+      "source": "EMTEL S.A. E.S.P.",
+      "target": "FEDERACION NACIONAL DE CAFETEROS DE COLOMBIA",
+      "value": 2
+    },
+    {
+      "source": "EMTEL S.A. E.S.P.",
+      "target": "INSTITUCIÓN UNIVERSITARIA COLEGIO MAYOR DE ANTIOQUIA",
+      "value": 1
+    },
+    {
+      "source": "EMTEL S.A. E.S.P.",
+      "target": "UNE EPM TELECOMUNICACIONES S.A",
+      "value": 3
+    },
+    {
+      "source": "EMTEL S.A. E.S.P.",
+      "target": "INRAVISIÓN",
+      "value": 5
+    },
+    {
+      "source": "EDUR MARINILLA",
+      "target": "Corporacion Equidad para el desarrollo EQUIDE",
+      "value": 1
+    },
+    {
+      "source": "EDUR MARINILLA",
+      "target": "UNIPCOL",
+      "value": 3
+    },
+    {
+      "source": "EDUR MARINILLA",
+      "target": "CORPORACIÓN INTERUNIVERSITARIA DE SERVICIOS- CIS PROVEEDOR",
+      "value": 2
+    },
+    {
+      "source": "EDUR MARINILLA",
+      "target": "FONDESER",
+      "value": 1
+    },
+    {
+      "source": "EDUR MARINILLA",
+      "target": "RENTING DE ANTIOQUIA",
+      "value": 3
+    },
+    {
+      "source": "AVIZOR SEGURIDAD LTDA - PROTEGE TU PATRIMONIO??",
+      "target": "AGENCIA DISTRITAL PARA LA EDUCACIÓN SUPERIOR, LA CIENCIA Y LA TECNOLOGÍA, ATENEA",
+      "value": 1
+    },
+    {
+      "source": "AVIZOR SEGURIDAD LTDA - PROTEGE TU PATRIMONIO??",
+      "target": "INSTITUTO COLOMBIANO PARA LA EVALUACIÓN DE LA EDUCACIÓN - ICFES",
+      "value": 1
+    },
+    {
+      "source": "FONDESER",
+      "target": "Corporacion Equidad para el desarrollo EQUIDE",
+      "value": 1
+    },
+    {
+      "source": "FONDESER",
+      "target": "UNIPCOL",
+      "value": 1
+    },
+    {
+      "source": "FONDESER",
+      "target": "RENTING DE ANTIOQUIA",
+      "value": 1
+    },
+    {
+      "source": "INRAVISIÓN",
+      "target": "CANAL REGIONAL DE TELEVISION S.A.S",
+      "value": 9
+    },
+    {
+      "source": "INRAVISIÓN",
+      "target": "AGENCIA DISTRITAL PARA LA EDUCACIÓN SUPERIOR, LA CIENCIA Y LA TECNOLOGÍA, ATENEA",
+      "value": 2
+    },
+    {
+      "source": "INRAVISIÓN",
+      "target": "INSTITUTO COLOMBIANO PARA LA EVALUACIÓN DE LA EDUCACIÓN - ICFES",
+      "value": 2
+    },
+    {
+      "source": "INRAVISIÓN",
+      "target": "CORPORACIÓN INTERUNIVERSITARIA DE SERVICIOS- CIS PROVEEDOR",
+      "value": 2
+    },
+    {
+      "source": "INRAVISIÓN",
+      "target": "SUBRED INTEGRADA DE SERVICIOS DE SALUD NORTE E.S.E. (OFICIAL)",
+      "value": 1
+    },
+    {
+      "source": "INRAVISIÓN",
+      "target": "UNE EPM TELECOMUNICACIONES S.A",
+      "value": 11
+    },
+    {
+      "source": "INRAVISIÓN",
+      "target": "CEDENAR S.A. E.S.P.",
+      "value": 1
+    },
+    {
+      "source": "RENTING DE ANTIOQUIA",
+      "target": "EMPRESA DE DESARROLLO URBANO DE MEDELLIN",
+      "value": 1
+    },
+    {
+      "source": "RENTING DE ANTIOQUIA",
+      "target": "Corporacion Equidad para el desarrollo EQUIDE",
+      "value": 2
+    },
+    {
+      "source": "RENTING DE ANTIOQUIA",
+      "target": "INSTITUTO COLOMBIANO PARA LA EVALUACIÓN DE LA EDUCACIÓN - ICFES",
+      "value": 1
+    },
+    {
+      "source": "RENTING DE ANTIOQUIA",
+      "target": "ESE METROSALUD",
+      "value": 2
+    },
+    {
+      "source": "RENTING DE ANTIOQUIA",
+      "target": "UNIPCOL",
+      "value": 2
+    },
+    {
+      "source": "RENTING DE ANTIOQUIA",
+      "target": "CORPORACIÓN INTERUNIVERSITARIA DE SERVICIOS- CIS PROVEEDOR",
+      "value": 2
+    },
+    {
+      "source": "RENTING DE ANTIOQUIA",
+      "target": "FEDERACION NACIONAL DE CAFETEROS DE COLOMBIA",
+      "value": 3
+    },
+    {
+      "source": "RENTING DE ANTIOQUIA",
+      "target": "INSTITUCIÓN UNIVERSITARIA COLEGIO MAYOR DE ANTIOQUIA",
+      "value": 4
+    },
+    {
+      "source": "RENTING DE ANTIOQUIA",
+      "target": "ASOCIACIÓN CANAL LOCAL DE TELEVISIÓN DE MEDELLIN - TELEMEDELLIN",
+      "value": 1
+    },
+    {
+      "source": "RENTING DE ANTIOQUIA",
+      "target": "UNE EPM TELECOMUNICACIONES S.A",
+      "value": 4
+    },
+    {
+      "source": "ESE METROSALUD",
+      "target": "INSTITUCIÓN UNIVERSITARIA COLEGIO MAYOR DE ANTIOQUIA",
+      "value": 1
+    },
+    {
+      "source": "ESE METROSALUD",
+      "target": "EMPRESA DE DESARROLLO URBANO DE MEDELLIN",
+      "value": 1
+    },
+    {
+      "source": "ESE METROSALUD",
+      "target": "ASOCIACIÓN CANAL LOCAL DE TELEVISIÓN DE MEDELLIN - TELEMEDELLIN",
+      "value": 1
+    },
+    {
+      "source": "ESE METROSALUD",
+      "target": "UNE EPM TELECOMUNICACIONES S.A",
+      "value": 2
+    },
+    {
+      "source": "ESE METROSALUD",
+      "target": "INSTITUTO COLOMBIANO PARA LA EVALUACIÓN DE LA EDUCACIÓN - ICFES",
+      "value": 1
+    },
+    {
+      "source": "CORPORACIÓN INTERUNIVERSITARIA DE SERVICIOS- CIS PROVEEDOR",
+      "target": "AGENCIA DE DESARROLLO LOCAL DE ITAGUI",
+      "value": 1
+    },
+    {
+      "source": "CORPORACIÓN INTERUNIVERSITARIA DE SERVICIOS- CIS PROVEEDOR",
+      "target": "EMPRESA DE DESARROLLO URBANO DE MEDELLIN",
+      "value": 1
+    },
+    {
+      "source": "CORPORACIÓN INTERUNIVERSITARIA DE SERVICIOS- CIS PROVEEDOR",
+      "target": "Corporacion Equidad para el desarrollo EQUIDE",
+      "value": 1
+    },
+    {
+      "source": "CORPORACIÓN INTERUNIVERSITARIA DE SERVICIOS- CIS PROVEEDOR",
+      "target": "UNIPCOL",
+      "value": 2
+    },
+    {
+      "source": "CORPORACIÓN INTERUNIVERSITARIA DE SERVICIOS- CIS PROVEEDOR",
+      "target": "FEDERACION NACIONAL DE CAFETEROS DE COLOMBIA",
+      "value": 2
+    },
+    {
+      "source": "CORPORACIÓN INTERUNIVERSITARIA DE SERVICIOS- CIS PROVEEDOR",
+      "target": "INSTITUCIÓN UNIVERSITARIA COLEGIO MAYOR DE ANTIOQUIA",
+      "value": 6
+    },
+    {
+      "source": "CORPORACIÓN INTERUNIVERSITARIA DE SERVICIOS- CIS PROVEEDOR",
+      "target": "ASOCIACIÓN CANAL LOCAL DE TELEVISIÓN DE MEDELLIN - TELEMEDELLIN",
+      "value": 3
+    },
+    {
+      "source": "CORPORACIÓN INTERUNIVERSITARIA DE SERVICIOS- CIS PROVEEDOR",
+      "target": "UNE EPM TELECOMUNICACIONES S.A",
+      "value": 5
+    },
+    {
+      "source": "UNE EPM TELECOMUNICACIONES S.A",
+      "target": "CANAL REGIONAL DE TELEVISION S.A.S",
+      "value": 5
+    },
+    {
+      "source": "UNE EPM TELECOMUNICACIONES S.A",
+      "target": "BIBLIOTECA PUBLICA PILOTO DE MEDELLIN PARA AMERICA LATINA",
+      "value": 1
+    },
+    {
+      "source": "UNE EPM TELECOMUNICACIONES S.A",
+      "target": "DEPARTAMENTO DE ANTIOQUIA//",
+      "value": 1
+    },
+    {
+      "source": "UNE EPM TELECOMUNICACIONES S.A",
+      "target": "Institución Universitaria Pascual Bravo COMPRADOR",
+      "value": 1
+    },
+    {
+      "source": "UNE EPM TELECOMUNICACIONES S.A",
+      "target": "ESTATAL DE SEGURIDAD LTDA",
+      "value": 4
+    },
+    {
+      "source": "UNE EPM TELECOMUNICACIONES S.A",
+      "target": "EMPRESA DE DESARROLLO URBANO DE MEDELLIN",
+      "value": 5
+    },
+    {
+      "source": "UNE EPM TELECOMUNICACIONES S.A",
+      "target": "Rama Judicial  Dirección Seccional de Administración Judicial de Medellín",
+      "value": 1
+    },
+    {
+      "source": "UNE EPM TELECOMUNICACIONES S.A",
+      "target": "DISTRITO ESPECIAL DE CIENCIA TECNOLOGIA E INNOVACION DE MEDELLIN",
+      "value": 2
+    },
+    {
+      "source": "UNE EPM TELECOMUNICACIONES S.A",
+      "target": "AGENCIA DISTRITAL PARA LA EDUCACIÓN SUPERIOR, LA CIENCIA Y LA TECNOLOGÍA, ATENEA",
+      "value": 1
+    },
+    {
+      "source": "UNE EPM TELECOMUNICACIONES S.A",
+      "target": "PERSONERIA DISTRITAL DE MEDELLIN*",
+      "value": 1
+    },
+    {
+      "source": "UNE EPM TELECOMUNICACIONES S.A",
+      "target": "MUNICIPIO DE SABANETA",
+      "value": 1
+    },
+    {
+      "source": "UNE EPM TELECOMUNICACIONES S.A",
+      "target": "ALCALDIA MUNICIPAL DE PUERTO BOYACA",
+      "value": 1
+    },
+    {
+      "source": "UNE EPM TELECOMUNICACIONES S.A",
+      "target": "INSTITUTO COLOMBIANO PARA LA EVALUACIÓN DE LA EDUCACIÓN - ICFES",
+      "value": 2
+    },
+    {
+      "source": "UNE EPM TELECOMUNICACIONES S.A",
+      "target": "ALCALDIA DE GIRARDOTA",
+      "value": 1
+    },
+    {
+      "source": "UNE EPM TELECOMUNICACIONES S.A",
+      "target": "MUNICIPIO DE CALDAS ANTIOQUIA",
+      "value": 1
+    },
+    {
+      "source": "UNE EPM TELECOMUNICACIONES S.A",
+      "target": "FEDERACION NACIONAL DE CAFETEROS DE COLOMBIA",
+      "value": 4
+    },
+    {
+      "source": "UNE EPM TELECOMUNICACIONES S.A",
+      "target": "AREA METROPOLITANA DEL VALLE DE ABURRA",
+      "value": 1
+    },
+    {
+      "source": "UNE EPM TELECOMUNICACIONES S.A",
+      "target": "INSTITUCIÓN UNIVERSITARIA COLEGIO MAYOR DE ANTIOQUIA",
+      "value": 8
+    },
+    {
+      "source": "UNE EPM TELECOMUNICACIONES S.A",
+      "target": "SUBRED INTEGRADA DE SERVICIOS DE SALUD NORTE E.S.E. (OFICIAL)",
+      "value": 1
+    },
+    {
+      "source": "UNE EPM TELECOMUNICACIONES S.A",
+      "target": "MUNICIPIO DE ENVIGADO*",
+      "value": 1
+    },
+    {
+      "source": "UNE EPM TELECOMUNICACIONES S.A",
+      "target": "ESAP SEDE CENTRAL (Cuenta Oficial)",
+      "value": 1
+    },
+    {
+      "source": "UNE EPM TELECOMUNICACIONES S.A",
+      "target": "AGENCIA DE EDUCACIÓN POSTSECUNDARIA DE MEDELLÍN -SAPIENCIA-",
+      "value": 2
+    },
+    {
+      "source": "UNE EPM TELECOMUNICACIONES S.A",
+      "target": "ASOCIACIÓN CANAL LOCAL DE TELEVISIÓN DE MEDELLIN - TELEMEDELLIN",
+      "value": 5
+    },
+    {
+      "source": "UNE EPM TELECOMUNICACIONES S.A",
+      "target": "CONCEJO MUNICIPAL DE MEDELLIN",
+      "value": 1
+    },
+    {
+      "source": "UNE EPM TELECOMUNICACIONES S.A",
+      "target": "MUNICIPIO DE ITAGUI",
+      "value": 2
+    },
+    {
+      "source": "UNE EPM TELECOMUNICACIONES S.A",
+      "target": "INSTITUTO DE DESARROLLO URBANO",
+      "value": 1
+    },
+    {
+      "source": "AGENCIA DE DESARROLLO LOCAL DE ITAGUI",
+      "target": "EMPRESA DE DESARROLLO URBANO DE MEDELLIN",
+      "value": 1
+    },
+    {
+      "source": "AGENCIA DE DESARROLLO LOCAL DE ITAGUI",
+      "target": "INSTITUCIÓN UNIVERSITARIA COLEGIO MAYOR DE ANTIOQUIA",
+      "value": 1
+    },
+    {
+      "source": "ESTATAL DE SEGURIDAD LTDA",
+      "target": "FEDERACION NACIONAL DE CAFETEROS DE COLOMBIA",
+      "value": 1
+    },
+    {
+      "source": "ESTATAL DE SEGURIDAD LTDA",
+      "target": "AGENCIA DISTRITAL PARA LA EDUCACIÓN SUPERIOR, LA CIENCIA Y LA TECNOLOGÍA, ATENEA",
+      "value": 1
+    },
+    {
+      "source": "UNIPCOL",
+      "target": "Corporacion Equidad para el desarrollo EQUIDE",
+      "value": 2
+    },
+    {
+      "source": "CANAL REGIONAL DE TELEVISION S.A.S",
+      "target": "INSTITUTO COLOMBIANO PARA LA EVALUACIÓN DE LA EDUCACIÓN - ICFES",
+      "value": 2
+    },
+    {
+      "source": "CANAL REGIONAL DE TELEVISION S.A.S",
+      "target": "CEDENAR S.A. E.S.P.",
+      "value": 1
+    },
+    {
+      "source": "FUNDACION PARA EL FOMENTO DE LA LECTURA",
+      "target": "AGENCIA DISTRITAL PARA LA EDUCACIÓN SUPERIOR, LA CIENCIA Y LA TECNOLOGÍA, ATENEA",
+      "value": 1
+    },
+    {
+      "source": "FEDERACION NACIONAL DE CAFETEROS DE COLOMBIA",
+      "target": "INSTITUCIÓN UNIVERSITARIA COLEGIO MAYOR DE ANTIOQUIA",
+      "value": 1
+    }
+  ],
+  "meta": {
+    "top_proveedores": 60,
+    "n_comunidades": 3
+  }
+}

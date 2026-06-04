@@ -1,0 +1,3121 @@
+{
+  "name": "SECOP II",
+  "children": [
+    {
+      "name": "DISTRITO ESPECIAL DE CIENCIA TECNOLOGIA E INNOVACION DE MEDELLIN",
+      "children": [
+        {
+          "name": "Servicios de Gestión, Servicios Profesionales de Empresa y Servicios Administrativos",
+          "value": 2487967216992.0,
+          "n_contratos": 1242,
+          "top_proveedores": [
+            {
+              "name": "INSTITUCIÓN UNIVERSITARIA ITM",
+              "value": 533592796403.0
+            },
+            {
+              "name": "UNIVERSIDAD DE ANTIOQUIA",
+              "value": 282804602628.0
+            },
+            {
+              "name": "PLAZA MAYOR MEDELLÍN S.A. - PROVEEDOR",
+              "value": 199392014622.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios de Edificación, Construcción de Instalaciones y Mantenimiento",
+          "value": 586489792214.0,
+          "n_contratos": 199,
+          "top_proveedores": [
+            {
+              "name": "EMPRESA DE DESARROLLO URBANO DE MEDELLIN",
+              "value": 104168647487.0
+            },
+            {
+              "name": "ESU",
+              "value": 22840809028.0
+            },
+            {
+              "name": "CALCULO Y CONSTRUCCIONES S.A.S.",
+              "value": 19741770350.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios Políticos y de Asuntos Cívicos",
+          "value": 522541701441.0,
+          "n_contratos": 275,
+          "top_proveedores": [
+            {
+              "name": "ESE METROSALUD",
+              "value": 90464443383.0
+            },
+            {
+              "name": "UNIVERSIDAD DE ANTIOQUIA",
+              "value": 88581884193.0
+            },
+            {
+              "name": "METROPARQUES",
+              "value": 77489438363.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios Basados en Ingeniería, Investigación y Tecnología",
+          "value": 510448008303.0,
+          "n_contratos": 456,
+          "top_proveedores": [
+            {
+              "name": "UNE EPM TELECOMUNICACIONES S.A",
+              "value": 106459587037.0
+            },
+            {
+              "name": "EMTELCO",
+              "value": 24630575051.0
+            },
+            {
+              "name": "ESU",
+              "value": 20474341646.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios Educativos y de Formación",
+          "value": 248892389640.0,
+          "n_contratos": 218,
+          "top_proveedores": [
+            {
+              "name": "INSTITUCIÓN UNIVERSITARIA ITM",
+              "value": 50626033486.0
+            },
+            {
+              "name": "CAJA DE COMPENSACIÓN FAMILIAR DE ANTIOQUIA COMFAMA",
+              "value": 26902515078.0
+            },
+            {
+              "name": "UNIVERSIDAD DE ANTIOQUIA",
+              "value": 19019463483.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios de Defensa Nacional, Orden Publico, Seguridad y Vigilancia",
+          "value": 233226078448.0,
+          "n_contratos": 44,
+          "top_proveedores": [
+            {
+              "name": "ESU",
+              "value": 223147677769.0
+            },
+            {
+              "name": "INOVISEC COLOMBIA SAS",
+              "value": 8988964800.0
+            },
+            {
+              "name": "CORPORACION SOCORRISTAS GRUPO DE APOYO",
+              "value": 599967407.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios Públicos y Servicios Relacionados con el Sector Público",
+          "value": 185457012023.0,
+          "n_contratos": 60,
+          "top_proveedores": [
+            {
+              "name": "ASOCIACIÓN CANAL LOCAL DE TELEVISIÓN DE MEDELLIN - TELEMEDELLIN",
+              "value": 75113514599.0
+            },
+            {
+              "name": "EMPRESAS PUBLICAS DE MEDELLIN E.S.P.",
+              "value": 45565118944.0
+            },
+            {
+              "name": "ESU",
+              "value": 36287293945.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios de Salud",
+          "value": 95659401417.0,
+          "n_contratos": 91,
+          "top_proveedores": [
+            {
+              "name": "ESE METROSALUD",
+              "value": 44234339012.0
+            },
+            {
+              "name": "UNIVERSIDAD DE ANTIOQUIA",
+              "value": 19351912964.0
+            },
+            {
+              "name": "Centro Empresarial Educativo - CORPOCEMPED",
+              "value": 5610176266.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DEPARTAMENTO DE ANTIOQUIA//",
+      "children": [
+        {
+          "name": "Servicios de Edificación, Construcción de Instalaciones y Mantenimiento",
+          "value": 1053635680768.0,
+          "n_contratos": 933,
+          "top_proveedores": [
+            {
+              "name": "ALCALDIA MUNICIPIO DE SOPETRAN",
+              "value": 22232717432.0
+            },
+            {
+              "name": "EXPLANAN S.A.S.",
+              "value": 18469705750.0
+            },
+            {
+              "name": "MUNICIPIO DE ENVIGADO*",
+              "value": 18441780236.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios de Salud",
+          "value": 519186204049.0,
+          "n_contratos": 889,
+          "top_proveedores": [
+            {
+              "name": "ALCALDIA MUNICIPIO DE NECOCLI",
+              "value": 15364715487.0
+            },
+            {
+              "name": "MUNICIPIO DE YARUMAL",
+              "value": 14987057141.0
+            },
+            {
+              "name": "MUNICIPIO EL CARMEN DE VIBORAL",
+              "value": 14069078922.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios Basados en Ingeniería, Investigación y Tecnología",
+          "value": 335983715273.0,
+          "n_contratos": 325,
+          "top_proveedores": [
+            {
+              "name": "AXIS IT",
+              "value": 24844299762.0
+            },
+            {
+              "name": "SISTEMAS Y COMPUTADORES S.A.",
+              "value": 23859503634.0
+            },
+            {
+              "name": "PROMOTORA FERROCARRIL DE ANTIOQUIA S.A.S",
+              "value": 23029796082.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios de Gestión, Servicios Profesionales de Empresa y Servicios Administrativos",
+          "value": 223768827693.0,
+          "n_contratos": 172,
+          "top_proveedores": [
+            {
+              "name": "EMPRESA DE PARQUES Y EVENTOS DE ANTIOQUIA - ACTIVA",
+              "value": 38369177092.0
+            },
+            {
+              "name": "UNIVERSIDAD DE ANTIOQUIA",
+              "value": 35570434127.0
+            },
+            {
+              "name": "TECNOLOGICO DE ANTIOQUIA INSTITUCION UNIVERSITARIA",
+              "value": 13412347025.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios Políticos y de Asuntos Cívicos",
+          "value": 113158981158.0,
+          "n_contratos": 351,
+          "top_proveedores": [
+            {
+              "name": "INSTITUTO PARA EL DESARROLLO DE ANTIOQUIA IDEA",
+              "value": 8768740000.0
+            },
+            {
+              "name": "E.S.E. HOSPITAL MENTAL DE ANTIOQUIA-HOMO",
+              "value": 7987276185.0
+            },
+            {
+              "name": "EMPRESA DE PARQUES Y EVENTOS DE ANTIOQUIA - ACTIVA",
+              "value": 7624345357.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios Medioambientales",
+          "value": 101207145911.0,
+          "n_contratos": 103,
+          "top_proveedores": [
+            {
+              "name": "RIA.SA",
+              "value": 13988645587.0
+            },
+            {
+              "name": "MARTA CECILIA TRIVIÑO DELGADILLO",
+              "value": 8958520880.0
+            },
+            {
+              "name": "UNIVERSIDAD DE ANTIOQUIA",
+              "value": 7730793341.0
+            }
+          ]
+        },
+        {
+          "name": "Maquinaria y Accesorios para Construcción y Edificación",
+          "value": 76496187659.0,
+          "n_contratos": 10,
+          "top_proveedores": [
+            {
+              "name": "RENTING DE ANTIOQUIA",
+              "value": 69722244790.0
+            },
+            {
+              "name": "CENTRAL ADMINISTRATIVA ESPECIALIZADA INGENIEROS CENAC INGENIEROS",
+              "value": 2503924189.0
+            },
+            {
+              "name": "MUNICIPIO DE CAREPA",
+              "value": 2361933361.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios Públicos y Servicios Relacionados con el Sector Público",
+          "value": 73954670878.0,
+          "n_contratos": 23,
+          "top_proveedores": [
+            {
+              "name": "Energizando Ingenieria y Construccion sas",
+              "value": 22124969237.0
+            },
+            {
+              "name": "UNIÓN TEMPORAL SEGURIDAD INTELIGENTE EVS 2023",
+              "value": 12226901054.0
+            },
+            {
+              "name": "VALOR + S.A.S. - COMPRADOR",
+              "value": 11788113396.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "INVIAS",
+      "children": [
+        {
+          "name": "Servicios de Edificación, Construcción de Instalaciones y Mantenimiento",
+          "value": 1575549634051.0,
+          "n_contratos": 1941,
+          "top_proveedores": [
+            {
+              "name": "FEDERACION NACIONAL DE CAFETEROS DE COLOMBIA",
+              "value": 33104024858.0
+            },
+            {
+              "name": "BELZCON SAS",
+              "value": 20447402957.0
+            },
+            {
+              "name": "RYE S.A.",
+              "value": 19532183063.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios Basados en Ingeniería, Investigación y Tecnología",
+          "value": 1128635594159.0,
+          "n_contratos": 1946,
+          "top_proveedores": [
+            {
+              "name": "COPEBA S.A.S.",
+              "value": 13873721103.0
+            },
+            {
+              "name": "INGEOCIM S.A.S.",
+              "value": 11620170539.0
+            },
+            {
+              "name": "VELNEC",
+              "value": 11150461505.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios de Transporte, Almacenaje y Correo",
+          "value": 37182728006.0,
+          "n_contratos": 59,
+          "top_proveedores": [
+            {
+              "name": "INVERSIONES EL NORTE SAS",
+              "value": 9791931000.0
+            },
+            {
+              "name": "MOTOSPEED NL SAS",
+              "value": 5059014333.0
+            },
+            {
+              "name": "YOKOMOTOR S.A.",
+              "value": 3820000000.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios de Contratación Agrícola, Pesquera, Forestal y de Fauna",
+          "value": 21942656362.0,
+          "n_contratos": 20,
+          "top_proveedores": [
+            {
+              "name": "COOPERATIVA DE TRABAJO ASOCIADO CONSTRUCTORES DE PAZ",
+              "value": 1903551246.0
+            },
+            {
+              "name": "MANTENIMIENTO Y CONSTRUCCIONES VIALES VÍAS DEL PROGRESO LTDA",
+              "value": 1836705500.0
+            },
+            {
+              "name": "COOPERATIVA DE TRABAJO ASOCIADO EL RETORNO",
+              "value": 1706291891.0
+            }
+          ]
+        },
+        {
+          "name": "Componentes y Suministros para Estructuras, Edificación, Construcción y Obras Civiles",
+          "value": 18199388542.0,
+          "n_contratos": 186,
+          "top_proveedores": [
+            {
+              "name": "roca minerales sas",
+              "value": 2615798321.0
+            },
+            {
+              "name": "RAFAEL HERNAN RODRIGUEZ PRIETO",
+              "value": 1409922215.0
+            },
+            {
+              "name": "FORMAS DE INGENIERIA & ARQUITECTURA S.A.S.",
+              "value": 1279014906.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios de Gestión, Servicios Profesionales de Empresa y Servicios Administrativos",
+          "value": 15415709002.0,
+          "n_contratos": 41,
+          "top_proveedores": [
+            {
+              "name": "C & M Asesoría y Consultoría S.A.S- BIC absorbida por C & M Consultores S.A.S.",
+              "value": 5399990016.0
+            },
+            {
+              "name": "BIG PASS EDENRED",
+              "value": 2140000000.0
+            },
+            {
+              "name": "ORGANIZACION TERPEL S.A.",
+              "value": 2000000000.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios de Limpieza, Descontaminación y Tratamiento de Residuos",
+          "value": 13376921220.0,
+          "n_contratos": 48,
+          "top_proveedores": [
+            {
+              "name": "COOPERATIVA DE TRABAJO ASOCIADO TENERIFE GRANDE",
+              "value": 2403112073.0
+            },
+            {
+              "name": "COOPERATIVA DE TRABAJO ASOCIADO LIMPIAR",
+              "value": 2396583663.0
+            },
+            {
+              "name": "CTA LA PERLAZA",
+              "value": 1510475894.0
+            }
+          ]
+        },
+        {
+          "name": "Vehículos Comerciales, Militares y Particulares, Accesorios y Componentes",
+          "value": 13127893382.0,
+          "n_contratos": 22,
+          "top_proveedores": [
+            {
+              "name": "MORARCI GROUP S.A.S",
+              "value": 4252787655.0
+            },
+            {
+              "name": "AUTOMAYOR S.A.",
+              "value": 2899681114.0
+            },
+            {
+              "name": "LLANTAS E IMPORTACIONES SAGU S.A.S.",
+              "value": 2169828057.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AEROCIVIL",
+      "children": [
+        {
+          "name": "Servicios de Edificación, Construcción de Instalaciones y Mantenimiento",
+          "value": 517820427759.0,
+          "n_contratos": 1057,
+          "top_proveedores": [
+            {
+              "name": "CONSORCIO ALFA",
+              "value": 17343684816.0
+            },
+            {
+              "name": "CONSORCIO CVS",
+              "value": 15672650713.0
+            },
+            {
+              "name": "G Y P INGENIERIA SAS",
+              "value": 13306051334.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios Basados en Ingeniería, Investigación y Tecnología",
+          "value": 349253017028.0,
+          "n_contratos": 411,
+          "top_proveedores": [
+            {
+              "name": "Rapidexxus S.A",
+              "value": 15712841093.0
+            },
+            {
+              "name": "INDRA SISTEMAS S.A., SUCURSAL COLOMBIA",
+              "value": 14902789999.0
+            },
+            {
+              "name": "INGENIERIA Y TELEMATICA GYC SAS",
+              "value": 9312972205.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios de Gestión, Servicios Profesionales de Empresa y Servicios Administrativos",
+          "value": 143238955130.0,
+          "n_contratos": 164,
+          "top_proveedores": [
+            {
+              "name": "CONSORCIO PP.MM. ARMENIA SENER UG21",
+              "value": 8473704400.0
+            },
+            {
+              "name": "C. AIR RIO",
+              "value": 7724841670.0
+            },
+            {
+              "name": "CONSORCIO ECODORADO",
+              "value": 6349840000.0
+            }
+          ]
+        },
+        {
+          "name": "Difusión de Tecnologías de Información y Telecomunicaciones",
+          "value": 69469514211.0,
+          "n_contratos": 146,
+          "top_proveedores": [
+            {
+              "name": "WEXLER S.A.S",
+              "value": 10569089259.0
+            },
+            {
+              "name": "Heimcore SAS",
+              "value": 3910884000.0
+            },
+            {
+              "name": "UNION TEMPORAL AERO-MULTIPLEXORES 2019",
+              "value": 3634171562.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios Medioambientales",
+          "value": 53015828367.0,
+          "n_contratos": 74,
+          "top_proveedores": [
+            {
+              "name": "CONSORCIO AVIARIO 1922",
+              "value": 7469899657.0
+            },
+            {
+              "name": "K2 INGENIERÍA S.A.S.",
+              "value": 3994199704.0
+            },
+            {
+              "name": "CONSORCIO CONHYDRA BIO",
+              "value": 3244914391.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios de Transporte, Almacenaje y Correo",
+          "value": 47813254973.0,
+          "n_contratos": 210,
+          "top_proveedores": [
+            {
+              "name": "UNION TEMPORAL AEROCIVIL B",
+              "value": 4246368371.0
+            },
+            {
+              "name": "CENTRAL AEROSPACE S.A.S.",
+              "value": 3879273360.0
+            },
+            {
+              "name": "CASA INGLESA",
+              "value": 3787482114.0
+            }
+          ]
+        },
+        {
+          "name": "Vehículos Comerciales, Militares y Particulares, Accesorios y Componentes",
+          "value": 38314145671.0,
+          "n_contratos": 62,
+          "top_proveedores": [
+            {
+              "name": "Rapidexxus S.A",
+              "value": 13953233848.0
+            },
+            {
+              "name": "INDRA SISTEMAS S.A., SUCURSAL COLOMBIA",
+              "value": 8193712229.0
+            },
+            {
+              "name": "CELUTAXI CITY S.A.S",
+              "value": 3540837600.0
+            }
+          ]
+        },
+        {
+          "name": "Equipos y Suministros de Defensa, Orden Publico, Proteccion, Vigilancia y Seguridad",
+          "value": 31746799662.0,
+          "n_contratos": 126,
+          "top_proveedores": [
+            {
+              "name": "DELTA PLUS COLOMBIA S A S",
+              "value": 7278574183.0
+            },
+            {
+              "name": "UT CISVE 2021 RX AERO",
+              "value": 2969979980.0
+            },
+            {
+              "name": "Cis Ltda",
+              "value": 2862381809.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "INSTITUTO DE DESARROLLO URBANO",
+      "children": [
+        {
+          "name": "Servicios Basados en Ingeniería, Investigación y Tecnología",
+          "value": 703789143034.0,
+          "n_contratos": 332,
+          "top_proveedores": [
+            {
+              "name": "CONSORCIO CONSULTECNICOS",
+              "value": 15459086472.0
+            },
+            {
+              "name": "IVICSA S.A.",
+              "value": 15435631969.0
+            },
+            {
+              "name": "GLOBAL TECHNOLOGY SERVICES GTS SA",
+              "value": 12389174330.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios de Edificación, Construcción de Instalaciones y Mantenimiento",
+          "value": 582536854623.0,
+          "n_contratos": 91,
+          "top_proveedores": [
+            {
+              "name": "CIVILES MECANICOS ELECTRICOS INGENIEROS SAS",
+              "value": 26794934752.0
+            },
+            {
+              "name": "BELZCON SAS",
+              "value": 21023352204.0
+            },
+            {
+              "name": "CONSORCIO VIAS ICH 2024",
+              "value": 17928740065.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios de Gestión, Servicios Profesionales de Empresa y Servicios Administrativos",
+          "value": 44785529358.0,
+          "n_contratos": 45,
+          "top_proveedores": [
+            {
+              "name": "DOCUMENTOS INTELIGENTES SAS",
+              "value": 8047736032.0
+            },
+            {
+              "name": "UAECD",
+              "value": 6998000000.0
+            },
+            {
+              "name": "GINPROCOL SAS",
+              "value": 4577821612.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios de Defensa Nacional, Orden Publico, Seguridad y Vigilancia",
+          "value": 27822455933.0,
+          "n_contratos": 15,
+          "top_proveedores": [
+            {
+              "name": "UNIÓN TEMPORAL SAMVIC",
+              "value": 9133819430.0
+            },
+            {
+              "name": "ATALAYA 1 SECURITY GROUP LTDA.",
+              "value": 4634112788.0
+            },
+            {
+              "name": "TOP GUARD LTDA",
+              "value": 3002555710.0
+            }
+          ]
+        },
+        {
+          "name": "Difusión de Tecnologías de Información y Telecomunicaciones",
+          "value": 27407262259.0,
+          "n_contratos": 42,
+          "top_proveedores": [
+            {
+              "name": "WEXLER S.A.S",
+              "value": 8057263808.0
+            },
+            {
+              "name": "GLOBAL TECHNOLOGY SERVICES GTS SA",
+              "value": 6845520067.0
+            },
+            {
+              "name": "COMPUTADORES Y SOLUCIONES CAD DE COLOMBIA S.A.S",
+              "value": 4511428270.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios de Transporte, Almacenaje y Correo",
+          "value": 10634269780.0,
+          "n_contratos": 14,
+          "top_proveedores": [
+            {
+              "name": "TANDEM S.A.S",
+              "value": 5165995817.0
+            },
+            {
+              "name": "ALAS DE COLOMBIA EXPRESS S.A.S.",
+              "value": 1259705847.0
+            },
+            {
+              "name": "SERVICIOS POSTALES NACIONALES S.A.S",
+              "value": 1063739000.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios Financieros y de Seguros",
+          "value": 9171607328.0,
+          "n_contratos": 23,
+          "top_proveedores": [
+            {
+              "name": "UNION TEMPORAL LA PREVISORA-SBS-CHUBB-AXA- HDI- MAPFRE - No. IDU-LP-SGGC-001-2025",
+              "value": 2847445270.0
+            },
+            {
+              "name": "UNIÓN TEMPORAL LA PREVISORA S.A. COMPAÑIA DE SEGUROS- AXA COLPATRIA SEGUROS S.A. - MAPFRE SEGUROS GENERALES DE COLOMBIA S.A.",
+              "value": 1379523200.0
+            },
+            {
+              "name": "S3 CACEIS Colombia S.A. Sociedad Fiduciaria",
+              "value": 1360671999.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios de Contratación Agrícola, Pesquera, Forestal y de Fauna",
+          "value": 5646781808.0,
+          "n_contratos": 3,
+          "top_proveedores": [
+            {
+              "name": "AGUAS DE BOGOTA S.A. E.S.P.",
+              "value": 4294365765.0
+            },
+            {
+              "name": "Jardín Botánico José Celestino Mutis",
+              "value": 1352416043.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MINISTERIO DE MINAS Y ENERGIA",
+      "children": [
+        {
+          "name": "Servicios Públicos y Servicios Relacionados con el Sector Público",
+          "value": 1056657350593.0,
+          "n_contratos": 239,
+          "top_proveedores": [
+            {
+              "name": "AIR-E S.A.S. E.S.P.",
+              "value": 229844031321.0
+            },
+            {
+              "name": "CEDENAR S.A. E.S.P.",
+              "value": 175626795438.0
+            },
+            {
+              "name": "PROVISERVICIOS SA ESP",
+              "value": 98719509800.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios de Gestión, Servicios Profesionales de Empresa y Servicios Administrativos",
+          "value": 78549727244.0,
+          "n_contratos": 173,
+          "top_proveedores": [
+            {
+              "name": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+              "value": 12098230623.0
+            },
+            {
+              "name": "EMPRESA NACIONAL ESTATAL DE DESARROLLO TERRITORIAL S.A.S.",
+              "value": 5058700000.0
+            },
+            {
+              "name": "FUNDACION PAZ Y RECONCILIACION",
+              "value": 4836000000.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios Políticos y de Asuntos Cívicos",
+          "value": 66967706467.0,
+          "n_contratos": 38,
+          "top_proveedores": [
+            {
+              "name": "Organización Internacional para las Migraciones",
+              "value": 13773844922.0
+            },
+            {
+              "name": "UNIVERSIDAD INDUSTRIAL DE SANTANDER",
+              "value": 9943690218.0
+            },
+            {
+              "name": "UPTC",
+              "value": 6787958292.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios Basados en Ingeniería, Investigación y Tecnología",
+          "value": 44776149945.0,
+          "n_contratos": 108,
+          "top_proveedores": [
+            {
+              "name": "INTERNEXA S.A.",
+              "value": 7860500472.0
+            },
+            {
+              "name": "CONSORCIO DISMET CONTROL-",
+              "value": 3370638824.0
+            },
+            {
+              "name": "Universidad de Córdoba - Proveedor",
+              "value": 3047847580.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios de Edificación, Construcción de Instalaciones y Mantenimiento",
+          "value": 19951451867.0,
+          "n_contratos": 37,
+          "top_proveedores": [
+            {
+              "name": "ELECTRIFICADORA DEL CAQUETÁ S.A. ESP",
+              "value": 18114661005.0
+            },
+            {
+              "name": "IKUSI REDES",
+              "value": 940024921.0
+            },
+            {
+              "name": "Alcala Arquitectura & Comunicaciones S.A.S.",
+              "value": 110370251.0
+            }
+          ]
+        },
+        {
+          "name": "Difusión de Tecnologías de Información y Telecomunicaciones",
+          "value": 14895724201.0,
+          "n_contratos": 42,
+          "top_proveedores": [
+            {
+              "name": "Heimcore SAS",
+              "value": 1614398550.0
+            },
+            {
+              "name": "DATASEC S.A.S.",
+              "value": 1602903000.0
+            },
+            {
+              "name": "GLOBAL TECHNOLOGY SERVICES GTS SA",
+              "value": 1313503655.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios Medioambientales",
+          "value": 14500905443.0,
+          "n_contratos": 24,
+          "top_proveedores": [
+            {
+              "name": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+              "value": 7835632215.0
+            },
+            {
+              "name": "UT INERCO - UNIVERSIDAD NACIONAL DE COLOMBIA",
+              "value": 1529784667.0
+            },
+            {
+              "name": "ORGANIZACIÓN NACIONAL INDÍGENA DE COLOMBIA - ONIC",
+              "value": 1200000000.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios Educativos y de Formación",
+          "value": 12930526663.0,
+          "n_contratos": 17,
+          "top_proveedores": [
+            {
+              "name": "SISTEMA UNIVERSITARIO DEL EJE CAFETERO",
+              "value": 9009738288.0
+            },
+            {
+              "name": "UPTC",
+              "value": 1290103651.0
+            },
+            {
+              "name": "C. Guardianes Mineros",
+              "value": 845987947.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "SECRETARIA DE EDUCACION DEL DISTRITO",
+      "children": [
+        {
+          "name": "Servicios de Edificación, Construcción de Instalaciones y Mantenimiento",
+          "value": 230023095280.0,
+          "n_contratos": 53,
+          "top_proveedores": [
+            {
+              "name": "UNION TEMPORAL EDUCARC SUBA",
+              "value": 16784417440.0
+            },
+            {
+              "name": "CONSORCIO HOGWARTS",
+              "value": 16171369549.0
+            },
+            {
+              "name": "CONSORCIO LMMM",
+              "value": 13052956491.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios de Gestión, Servicios Profesionales de Empresa y Servicios Administrativos",
+          "value": 227933205468.0,
+          "n_contratos": 111,
+          "top_proveedores": [
+            {
+              "name": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+              "value": 17583137091.0
+            },
+            {
+              "name": "UNIMINUTO",
+              "value": 16777124726.0
+            },
+            {
+              "name": "SECRETARÍA DISTRITAL DE MOVILIDAD",
+              "value": 13563603080.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios Educativos y de Formación",
+          "value": 206970545762.0,
+          "n_contratos": 84,
+          "top_proveedores": [
+            {
+              "name": "IDRD - ENTIDAD OFICIAL.",
+              "value": 34107225954.0
+            },
+            {
+              "name": "IDARTES",
+              "value": 24383492661.0
+            },
+            {
+              "name": "CAJA DE COMPENSACION FAMILIAR COMPENSAR",
+              "value": 23567000000.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios Basados en Ingeniería, Investigación y Tecnología",
+          "value": 143695330707.0,
+          "n_contratos": 164,
+          "top_proveedores": [
+            {
+              "name": "WEXLER S.A.S",
+              "value": 9334885760.0
+            },
+            {
+              "name": "Servisoft.S.A",
+              "value": 9232698913.0
+            },
+            {
+              "name": "SECRETARÍA DISTRITAL DE MOVILIDAD",
+              "value": 8766882874.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios de Defensa Nacional, Orden Publico, Seguridad y Vigilancia",
+          "value": 73759140856.0,
+          "n_contratos": 6,
+          "top_proveedores": [
+            {
+              "name": "UT AHS 2021",
+              "value": 25460574021.0
+            },
+            {
+              "name": "COOVIAM CTA",
+              "value": 21920316182.0
+            },
+            {
+              "name": "UNIÓN TEMPORAL SLPI 2024",
+              "value": 13699252574.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios Políticos y de Asuntos Cívicos",
+          "value": 67587590009.0,
+          "n_contratos": 37,
+          "top_proveedores": [
+            {
+              "name": "COLSUBSIDIO",
+              "value": 21062605997.0
+            },
+            {
+              "name": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+              "value": 13002997487.0
+            },
+            {
+              "name": "CONSORCIO IEW",
+              "value": 9992712097.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios Financieros y de Seguros",
+          "value": 29345988958.0,
+          "n_contratos": 24,
+          "top_proveedores": [
+            {
+              "name": "UNION TEMPORAL AXA COLPATRIA SEGUROS S.A.-SBS SEGUROS COLOMBIA S.A. -SEGUROS DEL ESTADO S.A.",
+              "value": 5578004179.0
+            },
+            {
+              "name": "UNIÓN TEMPORAL MAPFRE SEGUROS GENERALES DE COLOMBIA S.A.  LIBERTY SEGUROS S.A",
+              "value": 5543778390.0
+            },
+            {
+              "name": "CONSORCIO RUTAS ESCOLARES 2019",
+              "value": 4639362104.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios de Transporte, Almacenaje y Correo",
+          "value": 27298318337.0,
+          "n_contratos": 30,
+          "top_proveedores": [
+            {
+              "name": "UNION TEMPORAL CDT4",
+              "value": 4564661571.0
+            },
+            {
+              "name": "UNION TEMPORAL ALIANZA 2019 SED",
+              "value": 4537525130.0
+            },
+            {
+              "name": "UNION TEMPORAL VCT SED 2023",
+              "value": 3842037217.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DEPARTAMENTO DE SANTANDER",
+      "children": [
+        {
+          "name": "Servicios de Edificación, Construcción de Instalaciones y Mantenimiento",
+          "value": 406185238859.0,
+          "n_contratos": 199,
+          "top_proveedores": [
+            {
+              "name": "DELTHAC 1 SEGURIDAD LTDA",
+              "value": 17219108864.0
+            },
+            {
+              "name": "MUNICIPIO DE BETULIA+",
+              "value": 17167567213.0
+            },
+            {
+              "name": "UNION TEMPORAL UTS",
+              "value": 15813024965.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios de Gestión, Servicios Profesionales de Empresa y Servicios Administrativos",
+          "value": 119763772336.0,
+          "n_contratos": 1737,
+          "top_proveedores": [
+            {
+              "name": "INSTITUTO FINANCIERO PARA EL DESARROLLO DE SANTANDER",
+              "value": 20261628118.0
+            },
+            {
+              "name": "UPB",
+              "value": 9443099999.0
+            },
+            {
+              "name": "CORPORACIÓN SANTANDEREANA DE CULTURA Y TURISMO SOSTENIBLE",
+              "value": 8395689227.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios Basados en Ingeniería, Investigación y Tecnología",
+          "value": 58799232819.0,
+          "n_contratos": 92,
+          "top_proveedores": [
+            {
+              "name": "INSTITUTO FINANCIERO PARA EL DESARROLLO DE SANTANDER",
+              "value": 8474389026.0
+            },
+            {
+              "name": "ETB SA ESP",
+              "value": 6084358403.0
+            },
+            {
+              "name": "ALCALDIA DE BOLIVAR",
+              "value": 4999999451.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios Educativos y de Formación",
+          "value": 56025190211.0,
+          "n_contratos": 134,
+          "top_proveedores": [
+            {
+              "name": "UNIDADES TECNOLOGICAS DE SANTANDER",
+              "value": 12876850028.0
+            },
+            {
+              "name": "UNIVERSIDAD INDUSTRIAL DE SANTANDER",
+              "value": 8484247417.0
+            },
+            {
+              "name": "CCOC",
+              "value": 4179237244.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios Editoriales, de Diseño, de Artes Graficas y Bellas Artes",
+          "value": 47365435748.0,
+          "n_contratos": 51,
+          "top_proveedores": [
+            {
+              "name": "INSTITUTO FINANCIERO PARA EL DESARROLLO DE SANTANDER",
+              "value": 21569605178.0
+            },
+            {
+              "name": "CANAL TRO LTDA",
+              "value": 5821023333.0
+            },
+            {
+              "name": "CORPORACIÓN SANTANDEREANA DE CULTURA Y TURISMO SOSTENIBLE",
+              "value": 3365807300.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios Públicos y Servicios Relacionados con el Sector Público",
+          "value": 47078990714.0,
+          "n_contratos": 15,
+          "top_proveedores": [
+            {
+              "name": "EMTEL S.A. E.S.P.",
+              "value": 18902017017.0
+            },
+            {
+              "name": "E.S.P .PIEDECUESTANA DE SERVICIOS PUBLICOS",
+              "value": 17919807244.0
+            },
+            {
+              "name": "UT RLP 2026",
+              "value": 4206818047.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios de Transporte, Almacenaje y Correo",
+          "value": 39932868143.0,
+          "n_contratos": 394,
+          "top_proveedores": [
+            {
+              "name": "SERVICIOS POSTALES NACIONALES S.A.S",
+              "value": 4188360000.0
+            },
+            {
+              "name": "UT GESTIÓN DOCUMENTAL 2023",
+              "value": 4019560020.0
+            },
+            {
+              "name": "CONFORT EXPRESS S.A.S.",
+              "value": 2448278000.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios Políticos y de Asuntos Cívicos",
+          "value": 35850932285.0,
+          "n_contratos": 115,
+          "top_proveedores": [
+            {
+              "name": "CCOC",
+              "value": 8649165168.0
+            },
+            {
+              "name": "INSTITUTO FINANCIERO PARA EL DESARROLLO DE SANTANDER",
+              "value": 6430902773.0
+            },
+            {
+              "name": "UNION TEMPORAL INTERPAE SANTANDER 2022",
+              "value": 5177142450.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GOBERNACIÓN DE BOYACÁ",
+      "children": [
+        {
+          "name": "Servicios Políticos y de Asuntos Cívicos",
+          "value": 410147143117.0,
+          "n_contratos": 1119,
+          "top_proveedores": [
+            {
+              "name": "FONDO MIXTO PARA LA PROMOCION DE LA CULTURA Y LAS ARTES DE BOYACA",
+              "value": 29974695154.0
+            },
+            {
+              "name": "MUNICIPIO DE CHIQUINQUIRA+",
+              "value": 18249351179.0
+            },
+            {
+              "name": "ALCALDIA MUNICIPAL DE PUERTO BOYACA",
+              "value": 15742443495.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios de Edificación, Construcción de Instalaciones y Mantenimiento",
+          "value": 231697782155.0,
+          "n_contratos": 185,
+          "top_proveedores": [
+            {
+              "name": "TIERRASUA S.A.S.",
+              "value": 60103823105.0
+            },
+            {
+              "name": "MUNICIPIO DE DUITAMA",
+              "value": 13192376823.0
+            },
+            {
+              "name": "CONSORCIO PLAZA VILLA",
+              "value": 12508765789.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios de Gestión, Servicios Profesionales de Empresa y Servicios Administrativos",
+          "value": 62916521052.0,
+          "n_contratos": 213,
+          "top_proveedores": [
+            {
+              "name": "FONDO MIXTO PARA LA PROMOCION DE LA CULTURA Y LAS ARTES DE BOYACA",
+              "value": 18786609337.0
+            },
+            {
+              "name": "TIERRASUA S.A.S.",
+              "value": 6960685339.0
+            },
+            {
+              "name": "SEGUROS DEL  ESTADO  LA EQUIDAD SEGUROS GOBERNACIÓN BOYACA",
+              "value": 3413132784.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios Basados en Ingeniería, Investigación y Tecnología",
+          "value": 58933250917.0,
+          "n_contratos": 132,
+          "top_proveedores": [
+            {
+              "name": "EMPRESA SOCIAL DEL ESTADO HOSPITAL SAN RAFAEL DE TUNJA",
+              "value": 14221449660.0
+            },
+            {
+              "name": "Thomas Greg & Sons de Colombia S.A.",
+              "value": 6321977142.0
+            },
+            {
+              "name": "IGS INGENIERIA EU",
+              "value": 5148385948.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios de Salud",
+          "value": 43168466909.0,
+          "n_contratos": 625,
+          "top_proveedores": [
+            {
+              "name": "HOSPITAL REGIONAL II NIVEL DE ATENCIÓN VALLE DE TENZA E. S. E. Proveedor",
+              "value": 3407112477.0
+            },
+            {
+              "name": "EMPRESA SOCIAL DEL ESTADO HOSPITAL SAN ANTONIO DE SOATA",
+              "value": 3335562231.0
+            },
+            {
+              "name": "EMPRESA SOCIAL DEL ESTADO CENTRO DE REHABILITACION INTEGRAL DE BOYACA",
+              "value": 1380614908.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios de Defensa Nacional, Orden Publico, Seguridad y Vigilancia",
+          "value": 42576088584.0,
+          "n_contratos": 7,
+          "top_proveedores": [
+            {
+              "name": "TECNISEG DE COLOMBIA LTDA",
+              "value": 41800321292.0
+            },
+            {
+              "name": "FUNDACION CASA ROSADA HOGAR DE PASO",
+              "value": 775767292.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios de Transporte, Almacenaje y Correo",
+          "value": 14278858753.0,
+          "n_contratos": 35,
+          "top_proveedores": [
+            {
+              "name": "2 GROUP SAS",
+              "value": 7994670780.0
+            },
+            {
+              "name": "Almacen Auto Repuestos S.A.S",
+              "value": 2520835025.0
+            },
+            {
+              "name": "SERVICIOS POSTALES NACIONALES S.A.S",
+              "value": 773472075.0
+            }
+          ]
+        },
+        {
+          "name": "Difusión de Tecnologías de Información y Telecomunicaciones",
+          "value": 10971384783.0,
+          "n_contratos": 47,
+          "top_proveedores": [
+            {
+              "name": "Unión Temporal CR TECNOLOGÍA 2025.",
+              "value": 3000000000.0
+            },
+            {
+              "name": "COMWARE",
+              "value": 1921052000.0
+            },
+            {
+              "name": "EVOLUTION OUTSOURCING S.A.S.",
+              "value": 1172419405.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AGENCIA LOGISTICA DE LAS FUERZAS MILITARES",
+      "children": [
+        {
+          "name": "Alimentos, Bebidas y Tabaco ",
+          "value": 732470137615.0,
+          "n_contratos": 2484,
+          "top_proveedores": [
+            {
+              "name": "EDILBERTO DAZA GUERRERO",
+              "value": 46404922853.0
+            },
+            {
+              "name": "CBC COMERCIALIZAMOS S.A.S.",
+              "value": 44084060514.0
+            },
+            {
+              "name": "ELKIN ALONSO TOBON CAMPUZANO",
+              "value": 36279197779.0
+            }
+          ]
+        },
+        {
+          "name": "Materiales Combustibles, Aditivos para Combustibles, Lubricantes y Anticorrosivos",
+          "value": 43742153515.0,
+          "n_contratos": 334,
+          "top_proveedores": [
+            {
+              "name": "DISTRILUBRICANTES S.A.S",
+              "value": 5621154890.0
+            },
+            {
+              "name": "MARGARITA BUSTOS PEÑA",
+              "value": 4322300000.0
+            },
+            {
+              "name": "ESTACION DE SERVICIO EL PROGRESO",
+              "value": 3278150000.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios de Edificación, Construcción de Instalaciones y Mantenimiento",
+          "value": 35482741727.0,
+          "n_contratos": 449,
+          "top_proveedores": [
+            {
+              "name": "CONSORCIO ALFM 2020",
+              "value": 7504556032.0
+            },
+            {
+              "name": "CONSORCIO CAD 2PROY",
+              "value": 6052981429.0
+            },
+            {
+              "name": "CONSORCIO PFA31 BARRANCA",
+              "value": 4516663118.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios Basados en Ingeniería, Investigación y Tecnología",
+          "value": 24837774988.0,
+          "n_contratos": 262,
+          "top_proveedores": [
+            {
+              "name": "CODALTEC",
+              "value": 3810000000.0
+            },
+            {
+              "name": "Ernst & Young SAS",
+              "value": 2898840000.0
+            },
+            {
+              "name": "STS S.A.S",
+              "value": 2634502542.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios de Gestión, Servicios Profesionales de Empresa y Servicios Administrativos",
+          "value": 23091439833.0,
+          "n_contratos": 139,
+          "top_proveedores": [
+            {
+              "name": "FUNDACIÓN DE PROYECTOS SOCIALES Y ECONÓMICOS",
+              "value": 11249008772.0
+            },
+            {
+              "name": "CONSORCIO COREMA",
+              "value": 3168115291.0
+            },
+            {
+              "name": "Avance Organizacional Consultores BIC",
+              "value": 2055000000.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios de Defensa Nacional, Orden Publico, Seguridad y Vigilancia",
+          "value": 20657579113.0,
+          "n_contratos": 76,
+          "top_proveedores": [
+            {
+              "name": "UT ALBO-BLINK",
+              "value": 14387100000.0
+            },
+            {
+              "name": "MEGASEGURIDAD LTDA",
+              "value": 687500350.0
+            },
+            {
+              "name": "COLOMBIANA DE PROTECCION VIGILANCIA Y SERVICIOS PROVISER LTDA.",
+              "value": 672053662.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios de Transporte, Almacenaje y Correo",
+          "value": 19431874865.0,
+          "n_contratos": 290,
+          "top_proveedores": [
+            {
+              "name": "PORTES DE COLOMBIA SAS",
+              "value": 6297363495.0
+            },
+            {
+              "name": "PUENTES ORTEGA SAS",
+              "value": 2776250000.0
+            },
+            {
+              "name": "LOGÍSTICAS MARINA SA",
+              "value": 1591744399.0
+            }
+          ]
+        },
+        {
+          "name": "Difusión de Tecnologías de Información y Telecomunicaciones",
+          "value": 12313850819.0,
+          "n_contratos": 78,
+          "top_proveedores": [
+            {
+              "name": "Heimcore SAS",
+              "value": 3850000000.0
+            },
+            {
+              "name": "WEXLER S.A.S",
+              "value": 3248332052.0
+            },
+            {
+              "name": "OPENLINK SISTEMAS DE REDES DE DATOS SAS",
+              "value": 1417277862.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GOBERNACION DEL DEPARTAMENTO DEL CESAR",
+      "children": [
+        {
+          "name": "Servicios de Edificación, Construcción de Instalaciones y Mantenimiento",
+          "value": 314922454587.0,
+          "n_contratos": 62,
+          "top_proveedores": [
+            {
+              "name": "CONSORCIO CIBAO",
+              "value": 18013670506.0
+            },
+            {
+              "name": "CONSORCIO MULTIFUNCIONAL",
+              "value": 17243665761.0
+            },
+            {
+              "name": "CONSORCIO INSTITUCIONES EDUCATIVAS 2026",
+              "value": 17083708637.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios de Gestión, Servicios Profesionales de Empresa y Servicios Administrativos",
+          "value": 115656444491.0,
+          "n_contratos": 108,
+          "top_proveedores": [
+            {
+              "name": "CONSORCIO INTERCRECIMIENTO VIAL",
+              "value": 8414216300.0
+            },
+            {
+              "name": "COMFACESAR",
+              "value": 8215306981.0
+            },
+            {
+              "name": "CONSORCIO EDC ADULTO CESAR",
+              "value": 7995063699.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios Educativos y de Formación",
+          "value": 100063326366.0,
+          "n_contratos": 49,
+          "top_proveedores": [
+            {
+              "name": "RESGUARDO INDIGENA IROKA",
+              "value": 36293287551.0
+            },
+            {
+              "name": "Universidad Popular del Cesar",
+              "value": 12645114352.0
+            },
+            {
+              "name": "RESGUARDO INDIGENA SOKORHPA",
+              "value": 10885859284.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios Políticos y de Asuntos Cívicos",
+          "value": 68112444185.0,
+          "n_contratos": 73,
+          "top_proveedores": [
+            {
+              "name": "RESGUARDO INDIGENA IROKA",
+              "value": 9687225740.0
+            },
+            {
+              "name": "UNIÓN TEMPORAL ENVEJECIENDO CON AMOR",
+              "value": 6602457399.0
+            },
+            {
+              "name": "ASOCIACION DE AUTORIDADES ARHUACAS DE LA SIERRA NEVADA ASO-CIT",
+              "value": 4476391810.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios de Defensa Nacional, Orden Publico, Seguridad y Vigilancia",
+          "value": 55239243813.0,
+          "n_contratos": 12,
+          "top_proveedores": [
+            {
+              "name": "S.O.S. LTDA",
+              "value": 22711977286.0
+            },
+            {
+              "name": "INTERGLOBAL SEGURIDAD Y VIGILANCIA LTDA",
+              "value": 14624426312.0
+            },
+            {
+              "name": "DELTHAC 1 SEGURIDAD LTDA",
+              "value": 11197460508.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios Basados en Ingeniería, Investigación y Tecnología",
+          "value": 33595801083.0,
+          "n_contratos": 28,
+          "top_proveedores": [
+            {
+              "name": "INTERMUSEO VALLEDUPAR UNIÓN TEMPORAL",
+              "value": 7640611322.0
+            },
+            {
+              "name": "CONSORCIO TRAMO VIAL MVG",
+              "value": 4354785686.0
+            },
+            {
+              "name": "Consorcio Vias Equidad 08",
+              "value": 4314158322.0
+            }
+          ]
+        },
+        {
+          "name": "Vehículos Comerciales, Militares y Particulares, Accesorios y Componentes",
+          "value": 27382875067.0,
+          "n_contratos": 17,
+          "top_proveedores": [
+            {
+              "name": "ALVARO FELIPE MANTILLA",
+              "value": 7634415304.0
+            },
+            {
+              "name": "UNION TEMPORAL AMBULANCIAS DEL CESAR",
+              "value": 4904250000.0
+            },
+            {
+              "name": "UT CACIQUE",
+              "value": 4211784440.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios de Salud",
+          "value": 23188426969.0,
+          "n_contratos": 56,
+          "top_proveedores": [
+            {
+              "name": "CESAR ESE HOSPITAL REGIONAL SAN ANDRES - CHIRIGUANA",
+              "value": 3949324119.0
+            },
+            {
+              "name": "HOSPITAL REGIONAL JOSE DAVID PADILLA VILLAFAÑE ESE DE AGUACHICA",
+              "value": 3888605937.0
+            },
+            {
+              "name": "UNION TEMPORAL ATENCION INTEGRAL",
+              "value": 3514251498.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GOBERNACIÓN DE BOLÍVAR//",
+      "children": [
+        {
+          "name": "Servicios de Edificación, Construcción de Instalaciones y Mantenimiento",
+          "value": 406090797627.0,
+          "n_contratos": 121,
+          "top_proveedores": [
+            {
+              "name": "CONSORCIO INTERVIAL BOLIVAR",
+              "value": 17888804815.0
+            },
+            {
+              "name": "CONSORCIO COLISEO FERIAL ARJONA",
+              "value": 17746492885.0
+            },
+            {
+              "name": "CONSORCIO JARILLON BARBOSA SITIO NUEVO",
+              "value": 17128818610.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios de Gestión, Servicios Profesionales de Empresa y Servicios Administrativos",
+          "value": 115721670442.0,
+          "n_contratos": 120,
+          "top_proveedores": [
+            {
+              "name": "EMPRESA PROMOTORA DE BOLIVAR RUTA B",
+              "value": 19508591394.0
+            },
+            {
+              "name": "CONSORCIO ALIMENTOS PARA LA NIÑEZ 2024",
+              "value": 8329830144.0
+            },
+            {
+              "name": "UNIÓN TEMPORAL COBERTURA PAE",
+              "value": 7493588730.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios de Defensa Nacional, Orden Publico, Seguridad y Vigilancia",
+          "value": 73191060908.0,
+          "n_contratos": 21,
+          "top_proveedores": [
+            {
+              "name": "DELTHAC 1 SEGURIDAD LTDA",
+              "value": 51794447002.0
+            },
+            {
+              "name": "ESTATAL DE SEGURIDAD LTDA",
+              "value": 18591365386.0
+            },
+            {
+              "name": "UT BOL APICIS 2025",
+              "value": 1552891577.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios Políticos y de Asuntos Cívicos",
+          "value": 65835531214.0,
+          "n_contratos": 71,
+          "top_proveedores": [
+            {
+              "name": "CONSORCIO BOLIVAR SOCIAL",
+              "value": 6900300000.0
+            },
+            {
+              "name": "FOMINDETER",
+              "value": 6201335714.0
+            },
+            {
+              "name": "fundacion afrodescendiente esta es tu luz maria",
+              "value": 5200000000.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios Basados en Ingeniería, Investigación y Tecnología",
+          "value": 63768828323.0,
+          "n_contratos": 66,
+          "top_proveedores": [
+            {
+              "name": "CONSORCIO INFRASABANAS",
+              "value": 6789884450.0
+            },
+            {
+              "name": "CONSORCIO REDES RURALES SUR DE BOLIVAR 2020",
+              "value": 5333298353.0
+            },
+            {
+              "name": "INNOVATECH E.I.C.E.",
+              "value": 4869595144.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios Educativos y de Formación",
+          "value": 25155064622.0,
+          "n_contratos": 35,
+          "top_proveedores": [
+            {
+              "name": "UNITECNAR",
+              "value": 6993660000.0
+            },
+            {
+              "name": "CORPORACIÓN PROACTUAR CARIBE",
+              "value": 4707584829.0
+            },
+            {
+              "name": "ARQUIDIOCESIS DE CARTAGENA",
+              "value": 3420100222.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios de Transporte, Almacenaje y Correo",
+          "value": 18772552396.0,
+          "n_contratos": 25,
+          "top_proveedores": [
+            {
+              "name": "UNIÓN TEMPORAL GB 25",
+              "value": 3188530868.0
+            },
+            {
+              "name": "UNIÓN TEMPORAL TRANSPORTES BOLÍVAR 24",
+              "value": 3150000000.0
+            },
+            {
+              "name": "UT ALIANZA CARIBE 26",
+              "value": 2888862513.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios de Salud",
+          "value": 16919061290.0,
+          "n_contratos": 12,
+          "top_proveedores": [
+            {
+              "name": "ESE HOSPITAL SAN JUAN NEPOMUCENO",
+              "value": 5232200000.0
+            },
+            {
+              "name": "ESE HOSPITAL LOCAL MAHATES",
+              "value": 4358009922.0
+            },
+            {
+              "name": "EMPRESA SOCIAL DEL ESTADO SANTA MARIA DE MOMPOX",
+              "value": 4347161479.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gobernación Norte de Santander*",
+      "children": [
+        {
+          "name": "Servicios de Edificación, Construcción de Instalaciones y Mantenimiento",
+          "value": 283954687946.0,
+          "n_contratos": 162,
+          "top_proveedores": [
+            {
+              "name": "EMPRESA INDUSTRIAL Y COMERCIAL DEL ESTADO DEL NIVEL DEPARTAMENTAL FARO DEL CATATUMBO S.A.S.",
+              "value": 19107820733.0
+            },
+            {
+              "name": "UNIÓN TEMPORAL EDIVIAL-TROJA 2590",
+              "value": 16898027326.0
+            },
+            {
+              "name": "UT Vis-Rural 2025",
+              "value": 16891679662.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios de Gestión, Servicios Profesionales de Empresa y Servicios Administrativos",
+          "value": 153132134082.0,
+          "n_contratos": 255,
+          "top_proveedores": [
+            {
+              "name": "EMPRESA INDUSTRIAL Y COMERCIAL DEL ESTADO DEL NIVEL DEPARTAMENTAL FARO DEL CATATUMBO S.A.S.",
+              "value": 53549753875.0
+            },
+            {
+              "name": "ASOCIACION COLOMBIANA DE LA MICRO PEQUEÑA Y MEDIANA EMPRESA REGIONAL NDS",
+              "value": 10657951455.0
+            },
+            {
+              "name": "UNION TEMPORAL EMPRENDIENDO PAZ",
+              "value": 8493159400.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios Basados en Ingeniería, Investigación y Tecnología",
+          "value": 127452360767.0,
+          "n_contratos": 186,
+          "top_proveedores": [
+            {
+              "name": "SISTEMAS Y SERVICIOS DE APOYO A LA ADMINISTRACION PUBLICA Y PRIVADA S.A.S.",
+              "value": 36597716764.0
+            },
+            {
+              "name": "EICVIRO ESP",
+              "value": 6306182825.0
+            },
+            {
+              "name": "UT AGUAS DE PUERTO SANTANDER",
+              "value": 5772650517.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios Políticos y de Asuntos Cívicos",
+          "value": 79828087813.0,
+          "n_contratos": 92,
+          "top_proveedores": [
+            {
+              "name": "UNIVERSIDAD FRANCISCO DE PAULA SANTANDER",
+              "value": 10175262306.0
+            },
+            {
+              "name": "CORPORACIÓN IKIGAI",
+              "value": 8834546404.0
+            },
+            {
+              "name": "EMPRESA INDUSTRIAL Y COMERCIAL DEL ESTADO DEL NIVEL DEPARTAMENTAL FARO DEL CATATUMBO S.A.S.",
+              "value": 8483922037.0
+            }
+          ]
+        },
+        {
+          "name": "Maquinaria y Accesorios para Construcción y Edificación",
+          "value": 23330913900.0,
+          "n_contratos": 2,
+          "top_proveedores": [
+            {
+              "name": "ICOMMERCE SAS",
+              "value": 23330913900.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios de Defensa Nacional, Orden Publico, Seguridad y Vigilancia",
+          "value": 23286300641.0,
+          "n_contratos": 14,
+          "top_proveedores": [
+            {
+              "name": "EAGLE AMERICAN DE SEGURIDAD LTDA",
+              "value": 22552840641.0
+            },
+            {
+              "name": "DIRECCION REGIONAL ORIENTE - INPEC",
+              "value": 723000000.0
+            },
+            {
+              "name": "INSUCOMA OUTSOURCING S.A.S.",
+              "value": 10460000.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios Públicos y Servicios Relacionados con el Sector Público",
+          "value": 21513238395.0,
+          "n_contratos": 11,
+          "top_proveedores": [
+            {
+              "name": "CONSORCIO FORTALECIMIENTO AGRÍCOLA NORTE DE  SANTANDER",
+              "value": 14783248230.0
+            },
+            {
+              "name": "Unión Temporal Acue Gabarra",
+              "value": 3063153989.0
+            },
+            {
+              "name": "UNION TEMPORAL VILLA SANTA MARTA",
+              "value": 1422994006.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios Educativos y de Formación",
+          "value": 16549690082.0,
+          "n_contratos": 42,
+          "top_proveedores": [
+            {
+              "name": "CORPORACION PROYECTO SER HUMANO",
+              "value": 4303308777.0
+            },
+            {
+              "name": "Asociación de Autoridades Tradicionales del Pueblo Bari",
+              "value": 2877009701.0
+            },
+            {
+              "name": "CORPORACION FORMACION GLOBAL",
+              "value": 2275350000.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FONDO UNICO DE TECNOLOGÍAS DE LA INFORMACIÓN Y LAS COMUNICACIONES",
+      "children": [
+        {
+          "name": "Servicios de Gestión, Servicios Profesionales de Empresa y Servicios Administrativos",
+          "value": 280190200802.0,
+          "n_contratos": 1119,
+          "top_proveedores": [
+            {
+              "name": "CORPORACION AGENCIA NACIONAL DE GOBIERNO DIGITAL",
+              "value": 15665056028.0
+            },
+            {
+              "name": "C & M Asesoría y Consultoría S.A.S- BIC absorbida por C & M Consultores S.A.S.",
+              "value": 9774720000.0
+            },
+            {
+              "name": "FUNDACION PARA LA EDUCACION Y EL DESARROLLO SOCIAL FES",
+              "value": 9731030972.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios Basados en Ingeniería, Investigación y Tecnología",
+          "value": 193492252035.0,
+          "n_contratos": 121,
+          "top_proveedores": [
+            {
+              "name": "Heimcore SAS",
+              "value": 19022183545.0
+            },
+            {
+              "name": "MANAGEMENT AND QUALITY SAS",
+              "value": 11022268892.0
+            },
+            {
+              "name": "GRUPO ASD S.A.S",
+              "value": 9553886702.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios Educativos y de Formación",
+          "value": 108532820379.0,
+          "n_contratos": 32,
+          "top_proveedores": [
+            {
+              "name": "UNIVERSIDAD TECNOLÓGICA DE PEREIRA",
+              "value": 13835051797.0
+            },
+            {
+              "name": "INSTITUTO COLOMBIANO DE CREDITO EDUCATIVO Y ESTUDIO TÉCNICOS EN EL EXTERIOR MARIANO OSPINA PEREZ.",
+              "value": 13515000000.0
+            },
+            {
+              "name": "UT UTP - FACEIT",
+              "value": 8633000000.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios Públicos y Servicios Relacionados con el Sector Público",
+          "value": 106292547251.0,
+          "n_contratos": 47,
+          "top_proveedores": [
+            {
+              "name": "Consorcio Infraestructura Tecnológica",
+              "value": 21413868663.0
+            },
+            {
+              "name": "CANAL REGIONAL DE TELEVISION S.A.S",
+              "value": 17733000000.0
+            },
+            {
+              "name": "EMTEL S.A. E.S.P.",
+              "value": 14457757567.0
+            }
+          ]
+        },
+        {
+          "name": "Difusión de Tecnologías de Información y Telecomunicaciones",
+          "value": 29786385636.0,
+          "n_contratos": 21,
+          "top_proveedores": [
+            {
+              "name": "UNIÓN TEMPORAL INDEPRO BPM-LAT FTIC",
+              "value": 5281231946.0
+            },
+            {
+              "name": "UT GMW",
+              "value": 5182126476.0
+            },
+            {
+              "name": "UT INTEGRACIÓN BIG IA 2023",
+              "value": 3987246920.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios Políticos y de Asuntos Cívicos",
+          "value": 20317437675.0,
+          "n_contratos": 10,
+          "top_proveedores": [
+            {
+              "name": "UNIVERSIDAD AUTONOMA DE BUCARAMANGA - PERFIL PROVEEDOR",
+              "value": 7229789979.0
+            },
+            {
+              "name": "AICO POR LA PACHA MAMA",
+              "value": 2773770917.0
+            },
+            {
+              "name": "CONSEJO REGIONAL INDIGENA DEL CAUCA",
+              "value": 2700371875.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios de Defensa Nacional, Orden Publico, Seguridad y Vigilancia",
+          "value": 16422822340.0,
+          "n_contratos": 12,
+          "top_proveedores": [
+            {
+              "name": "UNION TEMPORAL FONCC 2023",
+              "value": 4937751274.0
+            },
+            {
+              "name": "UNIÓN TEMPORAL SECANBOL 2018",
+              "value": 3550084154.0
+            },
+            {
+              "name": "SEGURIDAD ACROPOLIS LTDA",
+              "value": 3037958583.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios Financieros y de Seguros",
+          "value": 12615393595.0,
+          "n_contratos": 19,
+          "top_proveedores": [
+            {
+              "name": "LA PREVISORA S.A. COMPAÑÍA DE SEGUROS",
+              "value": 4618328257.0
+            },
+            {
+              "name": "FONDO NACIONAL DE GARANTIAS S.A. - FNG",
+              "value": 2564207324.0
+            },
+            {
+              "name": "CONSORCIO RED POSTAL 4/72",
+              "value": 2326218905.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "MUNICIPIO DE MONTERIA",
+      "children": [
+        {
+          "name": "Servicios de Edificación, Construcción de Instalaciones y Mantenimiento",
+          "value": 457032146862.0,
+          "n_contratos": 125,
+          "top_proveedores": [
+            {
+              "name": "CONSORCIO MONTERIA ECOVIAL 024-24",
+              "value": 17431409862.0
+            },
+            {
+              "name": "CONSORCIO CORDOBA 020",
+              "value": 16860924080.0
+            },
+            {
+              "name": "CONSORCIO BAREM 9-10",
+              "value": 16479905103.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios de Gestión, Servicios Profesionales de Empresa y Servicios Administrativos",
+          "value": 179043572420.0,
+          "n_contratos": 249,
+          "top_proveedores": [
+            {
+              "name": "T EMPLEAMOS SAS",
+              "value": 14528984608.0
+            },
+            {
+              "name": "EDIS SAS",
+              "value": 13098239508.0
+            },
+            {
+              "name": "EMPRESA SOCIAL DEL ESTADO VIDASINU",
+              "value": 12748400127.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios Políticos y de Asuntos Cívicos",
+          "value": 25122478544.0,
+          "n_contratos": 57,
+          "top_proveedores": [
+            {
+              "name": "CONSORCIO BIENESTAR MAYOR",
+              "value": 6010360208.0
+            },
+            {
+              "name": "UNION TEMPORAL AGRODESARROLLO",
+              "value": 3995904996.0
+            },
+            {
+              "name": "CONSORCIO ADULTOS MAYORES",
+              "value": 2614399835.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios Basados en Ingeniería, Investigación y Tecnología",
+          "value": 17912290194.0,
+          "n_contratos": 51,
+          "top_proveedores": [
+            {
+              "name": "RB COMUNICACIONES Y MANTENIMIENTOS SAS",
+              "value": 6668858624.0
+            },
+            {
+              "name": "EMARCO S.A.S.",
+              "value": 1723000000.0
+            },
+            {
+              "name": "CONSORCIO INTERCANALES HVB",
+              "value": 1450140814.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios de Salud",
+          "value": 15764531512.0,
+          "n_contratos": 26,
+          "top_proveedores": [
+            {
+              "name": "Ut por el bienestar social 2025",
+              "value": 4979158590.0
+            },
+            {
+              "name": "FUNDACION SOCIAL ALTAGRACIA",
+              "value": 4658964535.0
+            },
+            {
+              "name": "CONSORCIO ADULTOS MAYORES 2024",
+              "value": 2571709296.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios Educativos y de Formación",
+          "value": 14391182473.0,
+          "n_contratos": 14,
+          "top_proveedores": [
+            {
+              "name": "CONSORCIO CENTROS DE VIDA 2024",
+              "value": 4866478019.0
+            },
+            {
+              "name": "UNION TEMPORAL FOMENTO PARA LA CALIDAD EDUCATIVA",
+              "value": 2751000000.0
+            },
+            {
+              "name": "CORPORACION EDUCATIVA SUPERATE",
+              "value": 1883669404.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios de Viajes, Alimentación, Alojamiento y Entretenimiento",
+          "value": 14027227438.0,
+          "n_contratos": 36,
+          "top_proveedores": [
+            {
+              "name": "CORAMIT",
+              "value": 3280000000.0
+            },
+            {
+              "name": "GRUPO MECEV S.A.S.",
+              "value": 2600000000.0
+            },
+            {
+              "name": "LINA MARCELA MEJIA GOMEZ",
+              "value": 1366422560.0
+            }
+          ]
+        },
+        {
+          "name": "Difusión de Tecnologías de Información y Telecomunicaciones",
+          "value": 13209129636.0,
+          "n_contratos": 26,
+          "top_proveedores": [
+            {
+              "name": "V. MAX TECHNOLOGY GROUP S.A.S.",
+              "value": 3841149355.0
+            },
+            {
+              "name": "UNION TEMPORAL MI META ES SABER",
+              "value": 2939061266.0
+            },
+            {
+              "name": "CONSORCIO BISINU",
+              "value": 1499347410.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ALCALDÍA DEL DISTRITO TURÍSTICO Y CULTURAL DE CARTAGENA DE INDIAS",
+      "children": [
+        {
+          "name": "Servicios de Edificación, Construcción de Instalaciones y Mantenimiento",
+          "value": 210280857912.0,
+          "n_contratos": 112,
+          "top_proveedores": [
+            {
+              "name": "CONSORCIO ZONAS RECREATIVAS",
+              "value": 17568245048.0
+            },
+            {
+              "name": "CONSORCIO NUEVA ESPERANZA",
+              "value": 16757438207.0
+            },
+            {
+              "name": "CONSORCIO CONSTRUCTORA BOMBEROS.",
+              "value": 16104267121.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios de Gestión, Servicios Profesionales de Empresa y Servicios Administrativos",
+          "value": 127925541343.0,
+          "n_contratos": 173,
+          "top_proveedores": [
+            {
+              "name": "EMPRESA DE DESARROLLO URBANO DE BOLIVAR SA",
+              "value": 26623333592.0
+            },
+            {
+              "name": "CONSORCIO INTER FELICIDAD CTG",
+              "value": 8523870945.0
+            },
+            {
+              "name": "CONSORCIO INTERCAMBIADOR TERNERA",
+              "value": 6775350998.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios de Defensa Nacional, Orden Publico, Seguridad y Vigilancia",
+          "value": 96244665644.0,
+          "n_contratos": 11,
+          "top_proveedores": [
+            {
+              "name": "DELTHAC 1 SEGURIDAD LTDA",
+              "value": 66399539918.0
+            },
+            {
+              "name": "ATALAYA 1 SECURITY GROUP LTDA.",
+              "value": 16976230804.0
+            },
+            {
+              "name": "correagro",
+              "value": 12427903749.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios Políticos y de Asuntos Cívicos",
+          "value": 84565270713.0,
+          "n_contratos": 102,
+          "top_proveedores": [
+            {
+              "name": "CONSORCIO ATENCIÓN INTEGRAL 2026",
+              "value": 9776525000.0
+            },
+            {
+              "name": "CONSORCIO ADULTOS CON BIENESTAR",
+              "value": 9226743492.0
+            },
+            {
+              "name": "UT UNIDOS PARA AVANZAR POR LOS ADULTOS MAYORES",
+              "value": 8387297492.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios Basados en Ingeniería, Investigación y Tecnología",
+          "value": 46764345597.0,
+          "n_contratos": 69,
+          "top_proveedores": [
+            {
+              "name": "CONSORCIO MITIGACIÓN 2025.",
+              "value": 8253771981.0
+            },
+            {
+              "name": "CP LA CAROLINA",
+              "value": 8052518104.0
+            },
+            {
+              "name": "CONSORCIO SUPERVISOR VIAL DEL NORTE",
+              "value": 3781115520.0
+            }
+          ]
+        },
+        {
+          "name": "Maquinaria y Accesorios para Construcción y Edificación",
+          "value": 39514853002.0,
+          "n_contratos": 3,
+          "top_proveedores": [
+            {
+              "name": "CONSORCIO COSS 2025",
+              "value": 19530000000.0
+            },
+            {
+              "name": "CONSORCIO ASEO INTEGRAL CANALES 2024",
+              "value": 11030977895.0
+            },
+            {
+              "name": "CONSORCIO NAVIDAD CARTAGENA",
+              "value": 8953875107.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios Educativos y de Formación",
+          "value": 17871183177.0,
+          "n_contratos": 41,
+          "top_proveedores": [
+            {
+              "name": "ESCUELA TALLER CARTAGENA DE INDIAS",
+              "value": 8803254741.0
+            },
+            {
+              "name": "UdeC (Proveedor)",
+              "value": 1867348663.0
+            },
+            {
+              "name": "CONSORCIO REACTIVATE CARTAGENA",
+              "value": 1499554950.0
+            }
+          ]
+        },
+        {
+          "name": "Vehículos Comerciales, Militares y Particulares, Accesorios y Componentes",
+          "value": 15937864763.0,
+          "n_contratos": 24,
+          "top_proveedores": [
+            {
+              "name": "Atv Premium sas",
+              "value": 9851750455.0
+            },
+            {
+              "name": "GESTIONES S.A.S.",
+              "value": 2965645700.0
+            },
+            {
+              "name": "ROTOFIBRA SAS",
+              "value": 1340000000.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "FUERZA AEROESPACIAL COLOMBIANA",
+      "children": [
+        {
+          "name": "Servicios de Edificación, Construcción de Instalaciones y Mantenimiento",
+          "value": 241112182166.0,
+          "n_contratos": 348,
+          "top_proveedores": [
+            {
+              "name": "MANTENIMIENTOS Y SERVICIOS DE AVIACIÓN S.A.S.",
+              "value": 15106540028.0
+            },
+            {
+              "name": "STROJIRNA SUCURSAL COLOMBIA",
+              "value": 12700000000.0
+            },
+            {
+              "name": "CONSTRUCTORA COMERCIAL LOS ALAMOS S.A.",
+              "value": 8931543321.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios Basados en Ingeniería, Investigación y Tecnología",
+          "value": 106405077755.0,
+          "n_contratos": 318,
+          "top_proveedores": [
+            {
+              "name": "ACRE COLOMBIA SAS",
+              "value": 7300357800.0
+            },
+            {
+              "name": "Maxar Intelligence Inc",
+              "value": 6931844975.0
+            },
+            {
+              "name": "COMPAÑIA INTERNACIONAL DE MANTENIMIENTO CIMA  S.A.S",
+              "value": 6642582187.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios de Transporte, Almacenaje y Correo",
+          "value": 94322013688.0,
+          "n_contratos": 175,
+          "top_proveedores": [
+            {
+              "name": "SATENA",
+              "value": 18603273426.0
+            },
+            {
+              "name": "CORPORACIÓN DE LA INDUSTRIA AERONÁUTICA COLOMBIANA S.A -PROVEEDOR",
+              "value": 18398119024.0
+            },
+            {
+              "name": "HELICENTRO S.A.S.",
+              "value": 18366887888.0
+            }
+          ]
+        },
+        {
+          "name": "Difusión de Tecnologías de Información y Telecomunicaciones",
+          "value": 60318056439.0,
+          "n_contratos": 113,
+          "top_proveedores": [
+            {
+              "name": "NEWSAT SAS",
+              "value": 12442488000.0
+            },
+            {
+              "name": "NOVOPANGEA GROUP SAS",
+              "value": 7239859165.0
+            },
+            {
+              "name": "Ona Systems S.A.S.",
+              "value": 5835901799.0
+            }
+          ]
+        },
+        {
+          "name": "Vehículos Comerciales, Militares y Particulares, Accesorios y Componentes",
+          "value": 52924271338.0,
+          "n_contratos": 55,
+          "top_proveedores": [
+            {
+              "name": "CORPORACIÓN DE LA INDUSTRIA AERONÁUTICA COLOMBIANA S.A -PROVEEDOR",
+              "value": 11681084282.0
+            },
+            {
+              "name": "FlightSafety International",
+              "value": 8100000000.0
+            },
+            {
+              "name": "ACRE COLOMBIA SAS",
+              "value": 4499997494.0
+            }
+          ]
+        },
+        {
+          "name": "Equipos y Suministros de Defensa, Orden Publico, Proteccion, Vigilancia y Seguridad",
+          "value": 42579954543.0,
+          "n_contratos": 88,
+          "top_proveedores": [
+            {
+              "name": "CORPORACIÓN DE LA INDUSTRIA AERONÁUTICA COLOMBIANA S.A -PROVEEDOR",
+              "value": 6136424500.0
+            },
+            {
+              "name": "EVER JOSE SALGADO SALGADO",
+              "value": 3544814110.0
+            },
+            {
+              "name": "UNION TEMPORAL WILCHES JEM",
+              "value": 3359421000.0
+            }
+          ]
+        },
+        {
+          "name": "Ropa, Maletas y Productos de Aseo Personal",
+          "value": 32125845451.0,
+          "n_contratos": 144,
+          "top_proveedores": [
+            {
+              "name": "INVERSIONES SARHEM DE COLOMBIA SAS",
+              "value": 3398366399.0
+            },
+            {
+              "name": "MILITARY INDUSTRIES SAS",
+              "value": 2467685866.0
+            },
+            {
+              "name": "INDUSTRIAS Y CONFECCIONES INDUCON SAS",
+              "value": 2273718409.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios Públicos y Servicios Relacionados con el Sector Público",
+          "value": 12772200604.0,
+          "n_contratos": 19,
+          "top_proveedores": [
+            {
+              "name": "ECOMIL SAS",
+              "value": 6908577378.0
+            },
+            {
+              "name": "MDA Systems ltd.",
+              "value": 2417999966.0
+            },
+            {
+              "name": "MEDIA COMMERCE S A S",
+              "value": 1749994000.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "DEPARTAMENTO DEL ATLANTICO**",
+      "children": [
+        {
+          "name": "Servicios de Gestión, Servicios Profesionales de Empresa y Servicios Administrativos",
+          "value": 169584490774.0,
+          "n_contratos": 168,
+          "top_proveedores": [
+            {
+              "name": "SID ONG",
+              "value": 16242857145.0
+            },
+            {
+              "name": "ASOCIACION COLOMBIANA DE LAS MICRO PEQUEÑAS Y MEDIANAS EMPRESAS ACOPI SECCIONAL ATLANTICO",
+              "value": 12881071427.0
+            },
+            {
+              "name": "FUNDACION SEMILLAS DE LA ARBOLEDA",
+              "value": 11512857143.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios de Edificación, Construcción de Instalaciones y Mantenimiento",
+          "value": 160668340113.0,
+          "n_contratos": 53,
+          "top_proveedores": [
+            {
+              "name": "CONSORCIO INSTITUCIONES ATLANTICO",
+              "value": 17588395107.0
+            },
+            {
+              "name": "CONSORCIO MEJORAMIENTO VIAL KCG",
+              "value": 16937647163.0
+            },
+            {
+              "name": "CONSORCIO AGUA POTABLE 2022",
+              "value": 11987238666.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios Políticos y de Asuntos Cívicos",
+          "value": 145001699443.0,
+          "n_contratos": 119,
+          "top_proveedores": [
+            {
+              "name": "Fundación Social El Renacer de la Costa Atlántica",
+              "value": 13945714285.0
+            },
+            {
+              "name": "Fundación Bienestar Social Sin Fronteras",
+              "value": 12202613572.0
+            },
+            {
+              "name": "CORPORACIÓN PROACTUAR CARIBE",
+              "value": 9446321429.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios de Defensa Nacional, Orden Publico, Seguridad y Vigilancia",
+          "value": 86437285198.0,
+          "n_contratos": 16,
+          "top_proveedores": [
+            {
+              "name": "DELTHAC 1 SEGURIDAD LTDA",
+              "value": 45063500385.0
+            },
+            {
+              "name": "UNION TEMPORAL S&S 2021",
+              "value": 17703620987.0
+            },
+            {
+              "name": "VP GLOBAL LTDA",
+              "value": 12777068828.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios Públicos y Servicios Relacionados con el Sector Público",
+          "value": 45029353308.0,
+          "n_contratos": 23,
+          "top_proveedores": [
+            {
+              "name": "Builder Company S.A.S",
+              "value": 14701678483.0
+            },
+            {
+              "name": "GLOBAL ENGINEERING AND DESIGN SAS",
+              "value": 10610196572.0
+            },
+            {
+              "name": "SAN CHARBEL ATL",
+              "value": 4965044394.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios Basados en Ingeniería, Investigación y Tecnología",
+          "value": 32336790936.0,
+          "n_contratos": 34,
+          "top_proveedores": [
+            {
+              "name": "CONSORCIO INTERVIAL ATLANTICO",
+              "value": 4480797614.0
+            },
+            {
+              "name": "INGENIERÍA Y GESTIÓN VIAL S.A.S.",
+              "value": 3393741927.0
+            },
+            {
+              "name": "GUIAS PROYECT S.A.S.  SIGLA GUIAS PROYECT S.A.S.",
+              "value": 3372802311.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios de Transporte, Almacenaje y Correo",
+          "value": 23732320888.0,
+          "n_contratos": 53,
+          "top_proveedores": [
+            {
+              "name": "JMA SAS",
+              "value": 6036000000.0
+            },
+            {
+              "name": "RENTING COLOMBIA SAS",
+              "value": 4971830000.0
+            },
+            {
+              "name": "TRANSPORBAQ SAS",
+              "value": 2272000000.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios Educativos y de Formación",
+          "value": 16120117445.0,
+          "n_contratos": 10,
+          "top_proveedores": [
+            {
+              "name": "Coruniamericana",
+              "value": 7386759582.0
+            },
+            {
+              "name": "FUNDACION POR UNA SONRISA",
+              "value": 2142857143.0
+            },
+            {
+              "name": "CORPORACION EDUCATIVA DEL LITORAL",
+              "value": 1571428572.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "INSTITUTO DE CAMINOS Y CONSTRUCCIONES DE CUNDINAMARCA - ICCU",
+      "children": [
+        {
+          "name": "Servicios de Edificación, Construcción de Instalaciones y Mantenimiento",
+          "value": 562002701729.0,
+          "n_contratos": 110,
+          "top_proveedores": [
+            {
+              "name": "CONSORCIO PASCA CNJ",
+              "value": 17862489434.0
+            },
+            {
+              "name": "CONSORCIO HV-VNF VILLETA",
+              "value": 17375189502.0
+            },
+            {
+              "name": "CONSORCIO SAN MARTÍN",
+              "value": 16439406404.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios Basados en Ingeniería, Investigación y Tecnología",
+          "value": 113115827993.0,
+          "n_contratos": 92,
+          "top_proveedores": [
+            {
+              "name": "UT ICCU RED VIAL 2022",
+              "value": 8283019595.0
+            },
+            {
+              "name": "CONSORCIO CUNDINAMARCA 044",
+              "value": 5914877823.0
+            },
+            {
+              "name": "CONSORCIO INTERVENTORIA GUAYABAL",
+              "value": 5789944822.0
+            }
+          ]
+        },
+        {
+          "name": "Terrenos, Edificios, Estructuras y Vías",
+          "value": 28964259488.0,
+          "n_contratos": 8,
+          "top_proveedores": [
+            {
+              "name": "CONSORCIO INCITECO IP",
+              "value": 10363640754.0
+            },
+            {
+              "name": "CONSORCIO PEAJES CUNDINAMARCA 24",
+              "value": 6284763104.0
+            },
+            {
+              "name": "UNION TEMPORAL REGIONAL",
+              "value": 4762218104.0
+            }
+          ]
+        },
+        {
+          "name": "Maquinaria y Accesorios para Construcción y Edificación",
+          "value": 24526393000.0,
+          "n_contratos": 8,
+          "top_proveedores": [
+            {
+              "name": "Comercial de Equipos y Maquinaria SAS",
+              "value": 11932815000.0
+            },
+            {
+              "name": "PARTEQUIPOS MAQUINARIA S.A.S",
+              "value": 5453000000.0
+            },
+            {
+              "name": "GECOLSA",
+              "value": 4788728000.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios de Gestión, Servicios Profesionales de Empresa y Servicios Administrativos",
+          "value": 18059482956.0,
+          "n_contratos": 27,
+          "top_proveedores": [
+            {
+              "name": "CONSORCIO ALIANZA CUNDINAMARCA",
+              "value": 5101973583.0
+            },
+            {
+              "name": "CONSORCIO INTERVIAS PEB-BB",
+              "value": 2400000000.0
+            },
+            {
+              "name": "CONSORCIO INTERVÍAL VELNEC",
+              "value": 1453956994.0
+            }
+          ]
+        },
+        {
+          "name": "Vehículos Comerciales, Militares y Particulares, Accesorios y Componentes",
+          "value": 3789445002.0,
+          "n_contratos": 6,
+          "top_proveedores": [
+            {
+              "name": "UT INFRA FERREA",
+              "value": 2488138682.0
+            },
+            {
+              "name": "MORARCI GROUP S.A.S",
+              "value": 923500320.0
+            },
+            {
+              "name": "SANAUTOS S. A.",
+              "value": 266506000.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios de Contratación Agrícola, Pesquera, Forestal y de Fauna",
+          "value": 2770278719.0,
+          "n_contratos": 1,
+          "top_proveedores": [
+            {
+              "name": "CONSORCIO VERDE ASOANDINO",
+              "value": 2770278719.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios de Transporte, Almacenaje y Correo",
+          "value": 2326011325.0,
+          "n_contratos": 11,
+          "top_proveedores": [
+            {
+              "name": "PARQUE DE MAQUINARIA SAS",
+              "value": 1910902500.0
+            },
+            {
+              "name": "HYUNDAUTOS S.A.S.",
+              "value": 304108825.0
+            },
+            {
+              "name": "Camionautos Service S.A.S.",
+              "value": 75000000.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GOBERNACION DE CALDAS",
+      "children": [
+        {
+          "name": "Servicios de Edificación, Construcción de Instalaciones y Mantenimiento",
+          "value": 366307756942.0,
+          "n_contratos": 686,
+          "top_proveedores": [
+            {
+              "name": "PROMUEVE MAS S.A.S.",
+              "value": 52187079934.0
+            },
+            {
+              "name": "HORIZONTE AZUL",
+              "value": 15179416313.0
+            },
+            {
+              "name": "EMPRESA DE OBRAS SANITARIAS DE CALDAS S.A E.S.P.",
+              "value": 14058238579.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios Políticos y de Asuntos Cívicos",
+          "value": 109922446725.0,
+          "n_contratos": 298,
+          "top_proveedores": [
+            {
+              "name": "UNION TEMPORAL NUTRIALIMENTOS",
+              "value": 9959523480.0
+            },
+            {
+              "name": "UNION TEMPORAL ALIMENTAR 2025",
+              "value": 9933567173.0
+            },
+            {
+              "name": "UT NUTRIALIMENTOSCALDAS 2024",
+              "value": 7199642563.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios Basados en Ingeniería, Investigación y Tecnología",
+          "value": 97455054147.0,
+          "n_contratos": 208,
+          "top_proveedores": [
+            {
+              "name": "SOCIEDAD DE TELEVISIÓN DE CALDAS QUINDÍO Y RISARALDA LTDA",
+              "value": 9879378665.0
+            },
+            {
+              "name": "UNION TEMPORAL VISR CALDAS 2022",
+              "value": 8106315582.0
+            },
+            {
+              "name": "INS APLICACIONES Y TECNOLOGIAS SAS",
+              "value": 6930709290.0
+            }
+          ]
+        },
+        {
+          "name": "Terrenos, Edificios, Estructuras y Vías",
+          "value": 40029681047.0,
+          "n_contratos": 143,
+          "top_proveedores": [
+            {
+              "name": "PROMUEVE MAS S.A.S.",
+              "value": 17783630140.0
+            },
+            {
+              "name": "CONSORCIO ESFUERZO VERTICAL CALDAS",
+              "value": 4490026802.0
+            },
+            {
+              "name": "FEDERACION NACIONAL DE CAFETEROS DE COLOMBIA",
+              "value": 3492500000.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios de Gestión, Servicios Profesionales de Empresa y Servicios Administrativos",
+          "value": 28679914797.0,
+          "n_contratos": 114,
+          "top_proveedores": [
+            {
+              "name": "SOCIEDAD DE TELEVISIÓN DE CALDAS QUINDÍO Y RISARALDA LTDA",
+              "value": 4000000000.0
+            },
+            {
+              "name": "MUNICIPIO DE PENSILVANIA",
+              "value": 1867450000.0
+            },
+            {
+              "name": "Ernst & Young SAS",
+              "value": 1522813121.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios de Limpieza, Descontaminación y Tratamiento de Residuos",
+          "value": 12440960213.0,
+          "n_contratos": 18,
+          "top_proveedores": [
+            {
+              "name": "SERVIESPECIALES S.A.S",
+              "value": 6389197271.0
+            },
+            {
+              "name": "BIOSERVICIOS",
+              "value": 2788826676.0
+            },
+            {
+              "name": "FASICAR S.A.S.",
+              "value": 1260000000.0
+            }
+          ]
+        },
+        {
+          "name": "Difusión de Tecnologías de Información y Telecomunicaciones",
+          "value": 10384104195.0,
+          "n_contratos": 86,
+          "top_proveedores": [
+            {
+              "name": "GTI ALBERTO ALVAREZ LOPEZ SAS",
+              "value": 1423037003.0
+            },
+            {
+              "name": "SISTEMA UNIVERSITARIO DEL EJE CAFETERO",
+              "value": 1006000000.0
+            },
+            {
+              "name": "DATA Y SERVICE SAS",
+              "value": 965746257.0
+            }
+          ]
+        },
+        {
+          "name": "Servicios de Viajes, Alimentación, Alojamiento y Entretenimiento",
+          "value": 9991714115.0,
+          "n_contratos": 27,
+          "top_proveedores": [
+            {
+              "name": "SOCIEDAD DE TELEVISIÓN DE CALDAS QUINDÍO Y RISARALDA LTDA",
+              "value": 3060000000.0
+            },
+            {
+              "name": "CORPOCARIBA",
+              "value": 1714285714.0
+            },
+            {
+              "name": "Fundacion Gota de Leche",
+              "value": 1680588820.0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

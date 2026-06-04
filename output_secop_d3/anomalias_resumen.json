@@ -1,0 +1,117 @@
+{
+  "total_alertas": 15383,
+  "contratos_unicos": 15168,
+  "pct_del_total": 3.3,
+  "por_tipo": [
+    {
+      "alerta": "Desviación de precio vs base",
+      "n_contratos": 61,
+      "valor_total": 22492420197,
+      "n_entidades": 36,
+      "n_proveedores": 57
+    },
+    {
+      "alerta": "Duración de tramitación atípica",
+      "n_contratos": 5092,
+      "valor_total": 2500474157180,
+      "n_entidades": 993,
+      "n_proveedores": 4005
+    },
+    {
+      "alerta": "Gasto per cápita atípico",
+      "n_contratos": 7237,
+      "valor_total": 14843340688093,
+      "n_entidades": 483,
+      "n_proveedores": 3519
+    },
+    {
+      "alerta": "Tasa de competencia atípica",
+      "n_contratos": 2993,
+      "valor_total": 1126262074659,
+      "n_entidades": 581,
+      "n_proveedores": 1724
+    }
+  ],
+  "top_10_contratos": [
+    {
+      "ID del Proceso": "CO1.REQ.1784278",
+      "Entidad": "SANTIAGO DE CALI DISTRITO ESPECIAL - DEPARTAMENTO ADMINISTRATIVO DE CONTRATACION PUBLICA",
+      "Nombre del Proveedor Adjudicado": "SEGURIDAD ATLAS LTDA.",
+      "Valor Total Adjudicacion": 27255027895,
+      "alerta": "Gasto per cápita atípico",
+      "direccion": "alto"
+    },
+    {
+      "ID del Proceso": "CO1.REQ.9045338",
+      "Entidad": "UNIDAD PARA LAS VÍCTIMAS - FONDO PARA LA REPARACIÓN DE LAS VÍCTIMAS",
+      "Nombre del Proveedor Adjudicado": "DETECCION SEGURIDAD PRIVADA LIMITADA",
+      "Valor Total Adjudicacion": 26992338286,
+      "alerta": "Gasto per cápita atípico",
+      "direccion": "alto"
+    },
+    {
+      "ID del Proceso": "CO1.REQ.10107695",
+      "Entidad": "SANTIAGO DE CALI DISTRITO ESPECIAL - DEPARTAMENTO ADMINISTRATIVO DE CONTRATACION PUBLICA",
+      "Nombre del Proveedor Adjudicado": "UNION TEMPORAL COP SEGURIDAD 2026",
+      "Valor Total Adjudicacion": 26867075042,
+      "alerta": "Gasto per cápita atípico",
+      "direccion": "alto"
+    },
+    {
+      "ID del Proceso": "CO1.REQ.8061192",
+      "Entidad": "SENA REGIONAL CALDAS Grupo de Apoyo Administrativo Mixto",
+      "Nombre del Proveedor Adjudicado": "UT SEGURIDAD 3P",
+      "Valor Total Adjudicacion": 26745222273,
+      "alerta": "Gasto per cápita atípico",
+      "direccion": "alto"
+    },
+    {
+      "ID del Proceso": "CO1.REQ.6205451",
+      "Entidad": "ALCALDÍA DEL DISTRITO TURÍSTICO Y CULTURAL DE CARTAGENA DE INDIAS",
+      "Nombre del Proveedor Adjudicado": "DELTHAC 1 SEGURIDAD LTDA",
+      "Valor Total Adjudicacion": 26732872846,
+      "alerta": "Gasto per cápita atípico",
+      "direccion": "alto"
+    },
+    {
+      "ID del Proceso": "CO1.REQ.5992698",
+      "Entidad": "CVC",
+      "Nombre del Proveedor Adjudicado": "UNIÓN TEMPORAL SN CVC 2024",
+      "Valor Total Adjudicacion": 26721827432,
+      "alerta": "Gasto per cápita atípico",
+      "direccion": "alto"
+    },
+    {
+      "ID del Proceso": "CO1.REQ.1939971",
+      "Entidad": "(Secretaría Distrital de Integración Social)",
+      "Nombre del Proveedor Adjudicado": "Unión Temporal RD 2021",
+      "Valor Total Adjudicacion": 26522451033,
+      "alerta": "Gasto per cápita atípico",
+      "direccion": "alto"
+    },
+    {
+      "ID del Proceso": "CO1.REQ.1073487",
+      "Entidad": "DISTRITO ESPECIAL DE CIENCIA TECNOLOGIA E INNOVACION DE MEDELLIN",
+      "Nombre del Proveedor Adjudicado": "ESU",
+      "Valor Total Adjudicacion": 26455625768,
+      "alerta": "Gasto per cápita atípico",
+      "direccion": "alto"
+    },
+    {
+      "ID del Proceso": "CO1.REQ.600037",
+      "Entidad": "UNP",
+      "Nombre del Proveedor Adjudicado": "NEOSTAR SEGURIDAD DE COLOMBIA LTDA",
+      "Valor Total Adjudicacion": 26160715980,
+      "alerta": "Gasto per cápita atípico",
+      "direccion": "alto"
+    },
+    {
+      "ID del Proceso": "CO1.REQ.944243",
+      "Entidad": "DAPRE",
+      "Nombre del Proveedor Adjudicado": "FUNDACION PANAMERICANA PARA EL DESARROLLO COLOMBIA",
+      "Valor Total Adjudicacion": 26000000000,
+      "alerta": "Gasto per cápita atípico",
+      "direccion": "alto"
+    }
+  ]
+}

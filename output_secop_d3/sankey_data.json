@@ -1,0 +1,797 @@
+{
+  "nodes": [
+    {
+      "id": "E::AEROCIVIL",
+      "name": "AEROCIVIL",
+      "type": "entidad"
+    },
+    {
+      "id": "E::AGENCIA LOGISTICA DE LAS FUERZAS MILITARES",
+      "name": "AGENCIA LOGISTICA DE LAS FUERZAS MILITARES",
+      "type": "entidad"
+    },
+    {
+      "id": "E::DEPARTAMENTO DE ANTIOQUIA//",
+      "name": "DEPARTAMENTO DE ANTIOQUIA//",
+      "type": "entidad"
+    },
+    {
+      "id": "E::DEPARTAMENTO DE SANTANDER",
+      "name": "DEPARTAMENTO DE SANTANDER",
+      "type": "entidad"
+    },
+    {
+      "id": "E::DISTRITO ESPECIAL DE CIENCIA TECNOLOGIA E INNOVACION DE MEDELLIN",
+      "name": "DISTRITO ESPECIAL DE CIENCIA TECNOLOGIA E INNOVACION DE MEDELLIN",
+      "type": "entidad"
+    },
+    {
+      "id": "E::GOBERNACION DEL DEPARTAMENTO DEL CESAR",
+      "name": "GOBERNACION DEL DEPARTAMENTO DEL CESAR",
+      "type": "entidad"
+    },
+    {
+      "id": "E::GOBERNACIÓN DE BOLÍVAR//",
+      "name": "GOBERNACIÓN DE BOLÍVAR//",
+      "type": "entidad"
+    },
+    {
+      "id": "E::GOBERNACIÓN DE BOYACÁ",
+      "name": "GOBERNACIÓN DE BOYACÁ",
+      "type": "entidad"
+    },
+    {
+      "id": "E::INSTITUTO DE DESARROLLO URBANO",
+      "name": "INSTITUTO DE DESARROLLO URBANO",
+      "type": "entidad"
+    },
+    {
+      "id": "E::INVIAS",
+      "name": "INVIAS",
+      "type": "entidad"
+    },
+    {
+      "id": "E::MINISTERIO DE MINAS Y ENERGIA",
+      "name": "MINISTERIO DE MINAS Y ENERGIA",
+      "type": "entidad"
+    },
+    {
+      "id": "E::SECRETARIA DE EDUCACION DEL DISTRITO",
+      "name": "SECRETARIA DE EDUCACION DEL DISTRITO",
+      "type": "entidad"
+    },
+    {
+      "id": "P::CONSORCIO ALFA",
+      "name": "CONSORCIO ALFA",
+      "type": "proveedor"
+    },
+    {
+      "id": "P::CONSORCIO CVS",
+      "name": "CONSORCIO CVS",
+      "type": "proveedor"
+    },
+    {
+      "id": "P::INDRA SISTEMAS S.A., SUCURSAL COLOMBIA",
+      "name": "INDRA SISTEMAS S.A., SUCURSAL COLOMBIA",
+      "type": "proveedor"
+    },
+    {
+      "id": "P::Otros proveedores",
+      "name": "Otros proveedores",
+      "type": "proveedor"
+    },
+    {
+      "id": "P::Rapidexxus S.A",
+      "name": "Rapidexxus S.A",
+      "type": "proveedor"
+    },
+    {
+      "id": "P::UNIÓN TEMPORAL 2026 AEROCIVIL",
+      "name": "UNIÓN TEMPORAL 2026 AEROCIVIL",
+      "type": "proveedor"
+    },
+    {
+      "id": "P::CBC COMERCIALIZAMOS S.A.S.",
+      "name": "CBC COMERCIALIZAMOS S.A.S.",
+      "type": "proveedor"
+    },
+    {
+      "id": "P::EDILBERTO DAZA GUERRERO",
+      "name": "EDILBERTO DAZA GUERRERO",
+      "type": "proveedor"
+    },
+    {
+      "id": "P::ELKIN ALONSO TOBON CAMPUZANO",
+      "name": "ELKIN ALONSO TOBON CAMPUZANO",
+      "type": "proveedor"
+    },
+    {
+      "id": "P::GRUPO EMPRESARIAL SUGA S.A.S",
+      "name": "GRUPO EMPRESARIAL SUGA S.A.S",
+      "type": "proveedor"
+    },
+    {
+      "id": "P::MACS COMERCIALIZADORA Y DISTRIBUIDORA S.A.S.",
+      "name": "MACS COMERCIALIZADORA Y DISTRIBUIDORA S.A.S.",
+      "type": "proveedor"
+    },
+    {
+      "id": "P::EMPRESA DE PARQUES Y EVENTOS DE ANTIOQUIA - ACTIVA",
+      "name": "EMPRESA DE PARQUES Y EVENTOS DE ANTIOQUIA - ACTIVA",
+      "type": "proveedor"
+    },
+    {
+      "id": "P::INSTITUTO PARA EL DESARROLLO DE ANTIOQUIA IDEA",
+      "name": "INSTITUTO PARA EL DESARROLLO DE ANTIOQUIA IDEA",
+      "type": "proveedor"
+    },
+    {
+      "id": "P::MUNICIPIO DE CAREPA",
+      "name": "MUNICIPIO DE CAREPA",
+      "type": "proveedor"
+    },
+    {
+      "id": "P::RENTING DE ANTIOQUIA",
+      "name": "RENTING DE ANTIOQUIA",
+      "type": "proveedor"
+    },
+    {
+      "id": "P::UNIVERSIDAD DE ANTIOQUIA",
+      "name": "UNIVERSIDAD DE ANTIOQUIA",
+      "type": "proveedor"
+    },
+    {
+      "id": "P::CCOC",
+      "name": "CCOC",
+      "type": "proveedor"
+    },
+    {
+      "id": "P::CORPORACION AUTONOMA REGIONAL DE SANTANDER+",
+      "name": "CORPORACION AUTONOMA REGIONAL DE SANTANDER+",
+      "type": "proveedor"
+    },
+    {
+      "id": "P::DETECCION SEGURIDAD PRIVADA LIMITADA",
+      "name": "DETECCION SEGURIDAD PRIVADA LIMITADA",
+      "type": "proveedor"
+    },
+    {
+      "id": "P::EMTEL S.A. E.S.P.",
+      "name": "EMTEL S.A. E.S.P.",
+      "type": "proveedor"
+    },
+    {
+      "id": "P::INSTITUTO FINANCIERO PARA EL DESARROLLO DE SANTANDER",
+      "name": "INSTITUTO FINANCIERO PARA EL DESARROLLO DE SANTANDER",
+      "type": "proveedor"
+    },
+    {
+      "id": "P::ESE METROSALUD",
+      "name": "ESE METROSALUD",
+      "type": "proveedor"
+    },
+    {
+      "id": "P::ESU",
+      "name": "ESU",
+      "type": "proveedor"
+    },
+    {
+      "id": "P::INSTITUCIÓN UNIVERSITARIA ITM",
+      "name": "INSTITUCIÓN UNIVERSITARIA ITM",
+      "type": "proveedor"
+    },
+    {
+      "id": "P::PLAZA MAYOR MEDELLÍN S.A. - PROVEEDOR",
+      "name": "PLAZA MAYOR MEDELLÍN S.A. - PROVEEDOR",
+      "type": "proveedor"
+    },
+    {
+      "id": "P::CONSORCIO CIBAO",
+      "name": "CONSORCIO CIBAO",
+      "type": "proveedor"
+    },
+    {
+      "id": "P::CONSORCIO INSTITUCIONES EDUCATIVAS 2026",
+      "name": "CONSORCIO INSTITUCIONES EDUCATIVAS 2026",
+      "type": "proveedor"
+    },
+    {
+      "id": "P::CONSORCIO MULTIFUNCIONAL",
+      "name": "CONSORCIO MULTIFUNCIONAL",
+      "type": "proveedor"
+    },
+    {
+      "id": "P::RESGUARDO INDIGENA IROKA",
+      "name": "RESGUARDO INDIGENA IROKA",
+      "type": "proveedor"
+    },
+    {
+      "id": "P::S.O.S. LTDA",
+      "name": "S.O.S. LTDA",
+      "type": "proveedor"
+    },
+    {
+      "id": "P::CONSORCIO COLISEO FERIAL ARJONA",
+      "name": "CONSORCIO COLISEO FERIAL ARJONA",
+      "type": "proveedor"
+    },
+    {
+      "id": "P::CONSORCIO INTERVIAL BOLIVAR",
+      "name": "CONSORCIO INTERVIAL BOLIVAR",
+      "type": "proveedor"
+    },
+    {
+      "id": "P::DELTHAC 1 SEGURIDAD LTDA",
+      "name": "DELTHAC 1 SEGURIDAD LTDA",
+      "type": "proveedor"
+    },
+    {
+      "id": "P::EMPRESA PROMOTORA DE BOLIVAR RUTA B",
+      "name": "EMPRESA PROMOTORA DE BOLIVAR RUTA B",
+      "type": "proveedor"
+    },
+    {
+      "id": "P::ESTATAL DE SEGURIDAD LTDA",
+      "name": "ESTATAL DE SEGURIDAD LTDA",
+      "type": "proveedor"
+    },
+    {
+      "id": "P::FONDO MIXTO PARA LA PROMOCION DE LA CULTURA Y LAS ARTES DE BOYACA",
+      "name": "FONDO MIXTO PARA LA PROMOCION DE LA CULTURA Y LAS ARTES DE BOYACA",
+      "type": "proveedor"
+    },
+    {
+      "id": "P::MUNICIPIO DE CHIQUINQUIRA+",
+      "name": "MUNICIPIO DE CHIQUINQUIRA+",
+      "type": "proveedor"
+    },
+    {
+      "id": "P::MUNICIPIO DE DUITAMA",
+      "name": "MUNICIPIO DE DUITAMA",
+      "type": "proveedor"
+    },
+    {
+      "id": "P::TECNISEG DE COLOMBIA LTDA",
+      "name": "TECNISEG DE COLOMBIA LTDA",
+      "type": "proveedor"
+    },
+    {
+      "id": "P::TIERRASUA S.A.S.",
+      "name": "TIERRASUA S.A.S.",
+      "type": "proveedor"
+    },
+    {
+      "id": "P::BELZCON SAS",
+      "name": "BELZCON SAS",
+      "type": "proveedor"
+    },
+    {
+      "id": "P::BYR CONSTRUCCIONES SAS",
+      "name": "BYR CONSTRUCCIONES SAS",
+      "type": "proveedor"
+    },
+    {
+      "id": "P::CIVILES MECANICOS ELECTRICOS INGENIEROS SAS",
+      "name": "CIVILES MECANICOS ELECTRICOS INGENIEROS SAS",
+      "type": "proveedor"
+    },
+    {
+      "id": "P::CONSORCIO VIAS ICH 2024",
+      "name": "CONSORCIO VIAS ICH 2024",
+      "type": "proveedor"
+    },
+    {
+      "id": "P::GLOBAL TECHNOLOGY SERVICES GTS SA",
+      "name": "GLOBAL TECHNOLOGY SERVICES GTS SA",
+      "type": "proveedor"
+    },
+    {
+      "id": "P::DUMAR INGENIEROS SAS",
+      "name": "DUMAR INGENIEROS SAS",
+      "type": "proveedor"
+    },
+    {
+      "id": "P::FEDERACION NACIONAL DE CAFETEROS DE COLOMBIA",
+      "name": "FEDERACION NACIONAL DE CAFETEROS DE COLOMBIA",
+      "type": "proveedor"
+    },
+    {
+      "id": "P::INGDECOL S.A.S.",
+      "name": "INGDECOL S.A.S.",
+      "type": "proveedor"
+    },
+    {
+      "id": "P::RYE S.A.",
+      "name": "RYE S.A.",
+      "type": "proveedor"
+    },
+    {
+      "id": "P::AIR-E S.A.S. E.S.P.",
+      "name": "AIR-E S.A.S. E.S.P.",
+      "type": "proveedor"
+    },
+    {
+      "id": "P::CEDENAR S.A. E.S.P.",
+      "name": "CEDENAR S.A. E.S.P.",
+      "type": "proveedor"
+    },
+    {
+      "id": "P::ELECTRIFICADORA DEL CAQUETÁ S.A. ESP",
+      "name": "ELECTRIFICADORA DEL CAQUETÁ S.A. ESP",
+      "type": "proveedor"
+    },
+    {
+      "id": "P::EMPRESA DISTRIBUIDORA DEL PACIFICO S.A. E.S.P",
+      "name": "EMPRESA DISTRIBUIDORA DEL PACIFICO S.A. E.S.P",
+      "type": "proveedor"
+    },
+    {
+      "id": "P::PROVISERVICIOS SA ESP",
+      "name": "PROVISERVICIOS SA ESP",
+      "type": "proveedor"
+    },
+    {
+      "id": "P::CAFAM",
+      "name": "CAFAM",
+      "type": "proveedor"
+    },
+    {
+      "id": "P::IDARTES",
+      "name": "IDARTES",
+      "type": "proveedor"
+    },
+    {
+      "id": "P::IDRD - ENTIDAD OFICIAL.",
+      "name": "IDRD - ENTIDAD OFICIAL.",
+      "type": "proveedor"
+    },
+    {
+      "id": "P::UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "name": "UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "type": "proveedor"
+    },
+    {
+      "id": "P::UT AHS 2021",
+      "name": "UT AHS 2021",
+      "type": "proveedor"
+    }
+  ],
+  "links": [
+    {
+      "source": "E::AEROCIVIL",
+      "target": "P::CONSORCIO ALFA",
+      "value": 17343684816.0,
+      "n_contratos": 2
+    },
+    {
+      "source": "E::AEROCIVIL",
+      "target": "P::CONSORCIO CVS",
+      "value": 15672650713.0,
+      "n_contratos": 1
+    },
+    {
+      "source": "E::AEROCIVIL",
+      "target": "P::INDRA SISTEMAS S.A., SUCURSAL COLOMBIA",
+      "value": 23096502228.0,
+      "n_contratos": 4
+    },
+    {
+      "source": "E::AEROCIVIL",
+      "target": "P::Otros proveedores",
+      "value": 1340147861636.0,
+      "n_contratos": 3565
+    },
+    {
+      "source": "E::AEROCIVIL",
+      "target": "P::Rapidexxus S.A",
+      "value": 36443931837.0,
+      "n_contratos": 17
+    },
+    {
+      "source": "E::AEROCIVIL",
+      "target": "P::UNIÓN TEMPORAL 2026 AEROCIVIL",
+      "value": 17260636050.0,
+      "n_contratos": 1
+    },
+    {
+      "source": "E::AGENCIA LOGISTICA DE LAS FUERZAS MILITARES",
+      "target": "P::CBC COMERCIALIZAMOS S.A.S.",
+      "value": 44412343093.0,
+      "n_contratos": 103
+    },
+    {
+      "source": "E::AGENCIA LOGISTICA DE LAS FUERZAS MILITARES",
+      "target": "P::EDILBERTO DAZA GUERRERO",
+      "value": 46404922853.0,
+      "n_contratos": 95
+    },
+    {
+      "source": "E::AGENCIA LOGISTICA DE LAS FUERZAS MILITARES",
+      "target": "P::ELKIN ALONSO TOBON CAMPUZANO",
+      "value": 36279197779.0,
+      "n_contratos": 67
+    },
+    {
+      "source": "E::AGENCIA LOGISTICA DE LAS FUERZAS MILITARES",
+      "target": "P::GRUPO EMPRESARIAL SUGA S.A.S",
+      "value": 34557337097.0,
+      "n_contratos": 116
+    },
+    {
+      "source": "E::AGENCIA LOGISTICA DE LAS FUERZAS MILITARES",
+      "target": "P::MACS COMERCIALIZADORA Y DISTRIBUIDORA S.A.S.",
+      "value": 36112283604.0,
+      "n_contratos": 144
+    },
+    {
+      "source": "E::AGENCIA LOGISTICA DE LAS FUERZAS MILITARES",
+      "target": "P::Otros proveedores",
+      "value": 816248548338.0,
+      "n_contratos": 5548
+    },
+    {
+      "source": "E::DEPARTAMENTO DE ANTIOQUIA//",
+      "target": "P::EMPRESA DE PARQUES Y EVENTOS DE ANTIOQUIA - ACTIVA",
+      "value": 51413522449.0,
+      "n_contratos": 21
+    },
+    {
+      "source": "E::DEPARTAMENTO DE ANTIOQUIA//",
+      "target": "P::INSTITUTO PARA EL DESARROLLO DE ANTIOQUIA IDEA",
+      "value": 47679112662.0,
+      "n_contratos": 22
+    },
+    {
+      "source": "E::DEPARTAMENTO DE ANTIOQUIA//",
+      "target": "P::MUNICIPIO DE CAREPA",
+      "value": 34422357237.0,
+      "n_contratos": 18
+    },
+    {
+      "source": "E::DEPARTAMENTO DE ANTIOQUIA//",
+      "target": "P::Otros proveedores",
+      "value": 2601816281948.0,
+      "n_contratos": 3615
+    },
+    {
+      "source": "E::DEPARTAMENTO DE ANTIOQUIA//",
+      "target": "P::RENTING DE ANTIOQUIA",
+      "value": 113581518062.0,
+      "n_contratos": 23
+    },
+    {
+      "source": "E::DEPARTAMENTO DE ANTIOQUIA//",
+      "target": "P::UNIVERSIDAD DE ANTIOQUIA",
+      "value": 75317036068.0,
+      "n_contratos": 51
+    },
+    {
+      "source": "E::DEPARTAMENTO DE SANTANDER",
+      "target": "P::CCOC",
+      "value": 25654880080.0,
+      "n_contratos": 32
+    },
+    {
+      "source": "E::DEPARTAMENTO DE SANTANDER",
+      "target": "P::CORPORACION AUTONOMA REGIONAL DE SANTANDER+",
+      "value": 40432711635.0,
+      "n_contratos": 15
+    },
+    {
+      "source": "E::DEPARTAMENTO DE SANTANDER",
+      "target": "P::DETECCION SEGURIDAD PRIVADA LIMITADA",
+      "value": 27624440441.0,
+      "n_contratos": 2
+    },
+    {
+      "source": "E::DEPARTAMENTO DE SANTANDER",
+      "target": "P::EMTEL S.A. E.S.P.",
+      "value": 22801969325.0,
+      "n_contratos": 2
+    },
+    {
+      "source": "E::DEPARTAMENTO DE SANTANDER",
+      "target": "P::INSTITUTO FINANCIERO PARA EL DESARROLLO DE SANTANDER",
+      "value": 63481374884.0,
+      "n_contratos": 64
+    },
+    {
+      "source": "E::DEPARTAMENTO DE SANTANDER",
+      "target": "P::Otros proveedores",
+      "value": 873614814676.0,
+      "n_contratos": 3635
+    },
+    {
+      "source": "E::DISTRITO ESPECIAL DE CIENCIA TECNOLOGIA E INNOVACION DE MEDELLIN",
+      "target": "P::ESE METROSALUD",
+      "value": 332681214949.0,
+      "n_contratos": 115
+    },
+    {
+      "source": "E::DISTRITO ESPECIAL DE CIENCIA TECNOLOGIA E INNOVACION DE MEDELLIN",
+      "target": "P::ESU",
+      "value": 414758655885.0,
+      "n_contratos": 108
+    },
+    {
+      "source": "E::DISTRITO ESPECIAL DE CIENCIA TECNOLOGIA E INNOVACION DE MEDELLIN",
+      "target": "P::INSTITUCIÓN UNIVERSITARIA ITM",
+      "value": 638267392398.0,
+      "n_contratos": 257
+    },
+    {
+      "source": "E::DISTRITO ESPECIAL DE CIENCIA TECNOLOGIA E INNOVACION DE MEDELLIN",
+      "target": "P::Otros proveedores",
+      "value": 3343249757110.0,
+      "n_contratos": 2490
+    },
+    {
+      "source": "E::DISTRITO ESPECIAL DE CIENCIA TECNOLOGIA E INNOVACION DE MEDELLIN",
+      "target": "P::PLAZA MAYOR MEDELLÍN S.A. - PROVEEDOR",
+      "value": 291341231425.0,
+      "n_contratos": 154
+    },
+    {
+      "source": "E::DISTRITO ESPECIAL DE CIENCIA TECNOLOGIA E INNOVACION DE MEDELLIN",
+      "target": "P::UNIVERSIDAD DE ANTIOQUIA",
+      "value": 430401484174.0,
+      "n_contratos": 268
+    },
+    {
+      "source": "E::GOBERNACION DEL DEPARTAMENTO DEL CESAR",
+      "target": "P::CONSORCIO CIBAO",
+      "value": 18013670506.0,
+      "n_contratos": 1
+    },
+    {
+      "source": "E::GOBERNACION DEL DEPARTAMENTO DEL CESAR",
+      "target": "P::CONSORCIO INSTITUCIONES EDUCATIVAS 2026",
+      "value": 17083708637.0,
+      "n_contratos": 1
+    },
+    {
+      "source": "E::GOBERNACION DEL DEPARTAMENTO DEL CESAR",
+      "target": "P::CONSORCIO MULTIFUNCIONAL",
+      "value": 17243665761.0,
+      "n_contratos": 1
+    },
+    {
+      "source": "E::GOBERNACION DEL DEPARTAMENTO DEL CESAR",
+      "target": "P::Otros proveedores",
+      "value": 782722622888.0,
+      "n_contratos": 804
+    },
+    {
+      "source": "E::GOBERNACION DEL DEPARTAMENTO DEL CESAR",
+      "target": "P::RESGUARDO INDIGENA IROKA",
+      "value": 47360010887.0,
+      "n_contratos": 11
+    },
+    {
+      "source": "E::GOBERNACION DEL DEPARTAMENTO DEL CESAR",
+      "target": "P::S.O.S. LTDA",
+      "value": 22711977286.0,
+      "n_contratos": 6
+    },
+    {
+      "source": "E::GOBERNACIÓN DE BOLÍVAR//",
+      "target": "P::CONSORCIO COLISEO FERIAL ARJONA",
+      "value": 17746492885.0,
+      "n_contratos": 1
+    },
+    {
+      "source": "E::GOBERNACIÓN DE BOLÍVAR//",
+      "target": "P::CONSORCIO INTERVIAL BOLIVAR",
+      "value": 17888804815.0,
+      "n_contratos": 1
+    },
+    {
+      "source": "E::GOBERNACIÓN DE BOLÍVAR//",
+      "target": "P::DELTHAC 1 SEGURIDAD LTDA",
+      "value": 51794447002.0,
+      "n_contratos": 8
+    },
+    {
+      "source": "E::GOBERNACIÓN DE BOLÍVAR//",
+      "target": "P::EMPRESA PROMOTORA DE BOLIVAR RUTA B",
+      "value": 21987861202.0,
+      "n_contratos": 15
+    },
+    {
+      "source": "E::GOBERNACIÓN DE BOLÍVAR//",
+      "target": "P::ESTATAL DE SEGURIDAD LTDA",
+      "value": 18720093412.0,
+      "n_contratos": 7
+    },
+    {
+      "source": "E::GOBERNACIÓN DE BOLÍVAR//",
+      "target": "P::Otros proveedores",
+      "value": 767045654702.0,
+      "n_contratos": 707
+    },
+    {
+      "source": "E::GOBERNACIÓN DE BOYACÁ",
+      "target": "P::FONDO MIXTO PARA LA PROMOCION DE LA CULTURA Y LAS ARTES DE BOYACA",
+      "value": 55932434761.0,
+      "n_contratos": 31
+    },
+    {
+      "source": "E::GOBERNACIÓN DE BOYACÁ",
+      "target": "P::MUNICIPIO DE CHIQUINQUIRA+",
+      "value": 19447151179.0,
+      "n_contratos": 10
+    },
+    {
+      "source": "E::GOBERNACIÓN DE BOYACÁ",
+      "target": "P::MUNICIPIO DE DUITAMA",
+      "value": 17445158149.0,
+      "n_contratos": 6
+    },
+    {
+      "source": "E::GOBERNACIÓN DE BOYACÁ",
+      "target": "P::Otros proveedores",
+      "value": 819984155763.0,
+      "n_contratos": 2896
+    },
+    {
+      "source": "E::GOBERNACIÓN DE BOYACÁ",
+      "target": "P::TECNISEG DE COLOMBIA LTDA",
+      "value": 41800321292.0,
+      "n_contratos": 6
+    },
+    {
+      "source": "E::GOBERNACIÓN DE BOYACÁ",
+      "target": "P::TIERRASUA S.A.S.",
+      "value": 68652800520.0,
+      "n_contratos": 25
+    },
+    {
+      "source": "E::INSTITUTO DE DESARROLLO URBANO",
+      "target": "P::BELZCON SAS",
+      "value": 21023352204.0,
+      "n_contratos": 2
+    },
+    {
+      "source": "E::INSTITUTO DE DESARROLLO URBANO",
+      "target": "P::BYR CONSTRUCCIONES SAS",
+      "value": 17840112189.0,
+      "n_contratos": 1
+    },
+    {
+      "source": "E::INSTITUTO DE DESARROLLO URBANO",
+      "target": "P::CIVILES MECANICOS ELECTRICOS INGENIEROS SAS",
+      "value": 26794934752.0,
+      "n_contratos": 2
+    },
+    {
+      "source": "E::INSTITUTO DE DESARROLLO URBANO",
+      "target": "P::CONSORCIO VIAS ICH 2024",
+      "value": 17928740065.0,
+      "n_contratos": 1
+    },
+    {
+      "source": "E::INSTITUTO DE DESARROLLO URBANO",
+      "target": "P::GLOBAL TECHNOLOGY SERVICES GTS SA",
+      "value": 19234694397.0,
+      "n_contratos": 27
+    },
+    {
+      "source": "E::INSTITUTO DE DESARROLLO URBANO",
+      "target": "P::Otros proveedores",
+      "value": 1327822354747.0,
+      "n_contratos": 646
+    },
+    {
+      "source": "E::INVIAS",
+      "target": "P::BELZCON SAS",
+      "value": 20447402957.0,
+      "n_contratos": 2
+    },
+    {
+      "source": "E::INVIAS",
+      "target": "P::DUMAR INGENIEROS SAS",
+      "value": 18406696039.0,
+      "n_contratos": 11
+    },
+    {
+      "source": "E::INVIAS",
+      "target": "P::FEDERACION NACIONAL DE CAFETEROS DE COLOMBIA",
+      "value": 33104024858.0,
+      "n_contratos": 5
+    },
+    {
+      "source": "E::INVIAS",
+      "target": "P::INGDECOL S.A.S.",
+      "value": 18185843128.0,
+      "n_contratos": 34
+    },
+    {
+      "source": "E::INVIAS",
+      "target": "P::Otros proveedores",
+      "value": 2775575744559.0,
+      "n_contratos": 4484
+    },
+    {
+      "source": "E::INVIAS",
+      "target": "P::RYE S.A.",
+      "value": 27538161126.0,
+      "n_contratos": 3
+    },
+    {
+      "source": "E::MINISTERIO DE MINAS Y ENERGIA",
+      "target": "P::AIR-E S.A.S. E.S.P.",
+      "value": 229844031321.0,
+      "n_contratos": 102
+    },
+    {
+      "source": "E::MINISTERIO DE MINAS Y ENERGIA",
+      "target": "P::CEDENAR S.A. E.S.P.",
+      "value": 175626795438.0,
+      "n_contratos": 19
+    },
+    {
+      "source": "E::MINISTERIO DE MINAS Y ENERGIA",
+      "target": "P::ELECTRIFICADORA DEL CAQUETÁ S.A. ESP",
+      "value": 58553977649.0,
+      "n_contratos": 5
+    },
+    {
+      "source": "E::MINISTERIO DE MINAS Y ENERGIA",
+      "target": "P::EMPRESA DISTRIBUIDORA DEL PACIFICO S.A. E.S.P",
+      "value": 59159569822.0,
+      "n_contratos": 6
+    },
+    {
+      "source": "E::MINISTERIO DE MINAS Y ENERGIA",
+      "target": "P::Otros proveedores",
+      "value": 718449913655.0,
+      "n_contratos": 693
+    },
+    {
+      "source": "E::MINISTERIO DE MINAS Y ENERGIA",
+      "target": "P::PROVISERVICIOS SA ESP",
+      "value": 98719509800.0,
+      "n_contratos": 20
+    },
+    {
+      "source": "E::SECRETARIA DE EDUCACION DEL DISTRITO",
+      "target": "P::CAFAM",
+      "value": 27708839123.0,
+      "n_contratos": 11
+    },
+    {
+      "source": "E::SECRETARIA DE EDUCACION DEL DISTRITO",
+      "target": "P::IDARTES",
+      "value": 26341565527.0,
+      "n_contratos": 14
+    },
+    {
+      "source": "E::SECRETARIA DE EDUCACION DEL DISTRITO",
+      "target": "P::IDRD - ENTIDAD OFICIAL.",
+      "value": 34107225954.0,
+      "n_contratos": 6
+    },
+    {
+      "source": "E::SECRETARIA DE EDUCACION DEL DISTRITO",
+      "target": "P::Otros proveedores",
+      "value": 940808933710.0,
+      "n_contratos": 647
+    },
+    {
+      "source": "E::SECRETARIA DE EDUCACION DEL DISTRITO",
+      "target": "P::UNIVERSIDAD NACIONAL DE COLOMBIA",
+      "value": 48010340550.0,
+      "n_contratos": 25
+    },
+    {
+      "source": "E::SECRETARIA DE EDUCACION DEL DISTRITO",
+      "target": "P::UT AHS 2021",
+      "value": 25460574021.0,
+      "n_contratos": 1
+    }
+  ],
+  "meta": {
+    "top_entidades": 12,
+    "top_proveedores_por_entidad": 5
+  }
+}
